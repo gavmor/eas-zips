@@ -29,7 +29,10 @@ uv run python -m pytest
 
 ## Web app (`web/`)
 
-pnpm + Vite + Preact + Vega-Lite. Paste a list of ZIPs (one per person); they are
+pnpm + Vite + Preact + Mantine 8 + Vega-Lite. Paste a list of ZIPs (one per person); they are
 parsed, joined to `data/zcta_eas.csv`, and drawn in the browser. Nothing is uploaded.
+The "Contiguous diffusion" switch warps the map so area follows your headcount: it tiles
+the map in 28 px cells, runs go-cart-wasm (Gastner–Seguy–More flow-based cartogram) in a
+Web Worker (~25 s), and places each dot by bilinear interpolation inside its warped cell.
 `pnpm install && pnpm dev` / `pnpm test` / `pnpm build`. Pushes to `main` deploy via
 `.github/workflows/pages.yml`.

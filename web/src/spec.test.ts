@@ -23,7 +23,7 @@ describe("buildSpec", () => {
     expect(s.matched).toBe(sample.length);
     expect(sample.length).toBeGreaterThan(16000);
 
-    const vg = compile(buildSpec(rows, airports, s.counts, 900)).spec;
+    const vg = compile(buildSpec(rows, airports, s.counts, { width: 900, dark: false })).spec;
     if (process.env.DUMP_VEGA) writeFileSync(process.env.DUMP_VEGA, JSON.stringify(vg));
     const svg = await new View(parse(vg), { renderer: "none" }).toSVG();
     expect(svg).toContain("<svg");
