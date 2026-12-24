@@ -26,3 +26,10 @@ uv run python -m pytest
   access, so the DOT primary lists are not yet used. **The former list is likely
   incomplete** against DOT's "terminated since 1989" PDF, and the page contains unsourced-looking rows; verify before publishing.
 - The map shows airports and proximity, not actual route lines or driving distance.
+
+## Web app (`web/`)
+
+pnpm + Vite + Preact + Vega-Lite. Paste a list of ZIPs (one per person); they are
+parsed, joined to `data/zcta_eas.csv`, and drawn in the browser. Nothing is uploaded.
+`pnpm install && pnpm dev` / `pnpm test` / `pnpm build`. Pushes to `main` deploy via
+`.github/workflows/pages.yml`.
