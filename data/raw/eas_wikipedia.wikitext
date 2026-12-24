@@ -1,0 +1,3306 @@
+{{Short description|Program providing flights to rural US}}
+{{Use American English|date=March 2025}}
+{{Use mdy dates|date=December 2024}}
+'''Essential Air Service''' ('''EAS''') is a [[U.S. government]] program enacted to guarantee that small communities in the United States, which had been served by [[Air operator's certificate|certificated]] [[Airline|airlines]] prior to [[Airline Deregulation Act|deregulation in 1978]], maintain commercial service. Its aim is to maintain a minimal level of scheduled air service to these communities that otherwise would not be profitable.<ref name="DOT">{{cite web |title=Essential Air Service |url=https://www.transportation.gov/policy/aviation-policy/small-community-rural-air-service/essential-air-service |access-date=October 1, 2014 |publisher=U.S. Department of Transportation (DOT)}}</ref>  The program is codified at {{USC|49|41731|41748}}.
+
+The [[United States Department of Transportation]] (USDOT) subsidizes airlines to serve communities across the country that otherwise would not receive scheduled air service.<ref name="DOT" /> As of June 1, 2015, 159 communities in the US received EAS subsidies, of which 44 were in Alaska, two in Hawaii, and one in [[Puerto Rico]].<ref name="CRS_R44176">{{cite web |last=Tang |first=Rachel Y. |date=September 3, 2015 |title=Essential Air Service (EAS) |url=https://fas.org/sgp/crs/misc/R44176.pdf |access-date=March 15, 2017 |publisher=Congressional Research Service}}</ref> The decision as to what degree of subsidized service a community requires is made based on identifying a specific [[Airline hub|hub]] for the community and from there determining the number of trips, seats, and type of aircraft that are necessary to serve that hub.<ref name="DOT" />
+
+These increases occurred despite numerous Congressional measures to contain program spending.<ref name="CRS_R44176" /> The [[Presidency of George W. Bush|George W. Bush administration]] sought to reduce the cost of the program to $50 million by stricter eligibility criteria and requiring the local governments of the areas served to contribute to the cost.<ref>{{Cite web |last=Cataldo |first=Rosie |date=May 1, 2003 |title=Clipped wings for Essential Air Service? |url=https://www.minneapolisfed.org/article/2003/clipped-wings-for-essential-air-service |access-date=2025-11-17 |website=Federal Reserve Bank of Minneapolis |language=en}}</ref> As of October 2024, subsidies for the program amounted $550 million.<ref>{{Cite web |last=Karabaic |first=Lillian |date=Oct 10, 2025 |title=As Congress weighs rural air subsidies ... what about rural bus service? |url=https://www.marketplace.org/story/2025/10/10/could-bus-service-replace-rural-air-subsidies |access-date=2025-11-17 |website=Marketplace |language=en}}</ref>
+[[File:Essential_Air_Service_Counties_Lower48.png|alt=|thumb|500x500px|Counties in the contiguous U.S. hosting Essential Air Service destinations, as of June 2023]]
+{{clear}}
+== Community eligibility criteria ==
+[[File:EAS_chart.png|thumb|440x440px|EAS subsidies have increased by more than 500% since 1997.]]
+Pursuant to the Department of Transportation and Related Agencies Appropriations Act of 2000, no community within the 48 contiguous states may receive a subsidy greater than $200 per passenger unless the community is more than {{convert|210|mi|km}} from the nearest large or medium hub airport. Pursuant to the FAA Modernization and Reform Act of 2012, to be eligible for the program, a community in the contiguous 48 states must either maintain an average of 10 or more enplanements per service day or be located more than {{convert|175|mi}} from the nearest large or medium hub airport. The criteria for 10 or more enplanements can be waived by the Secretary of Transportation, on an annual basis, if a community can demonstrate that it is due to a temporary decline.<ref name="EAS">{{cite web |title=Essential Air Service |url=https://www.transportation.gov/policy/aviation-policy/small-community-rural-air-service/essential-air-service |access-date=March 15, 2017 |website=Transportation.gov |publisher=US Department of Transportation}}</ref>
+
+The Department of Transportation, pursuant to the Consolidated and Further Appropriations Act of 2015, is required to negotiate a local cost share with communities located less than {{convert|40|mi|km}} from a small hub airport.<ref name="EAS" />
+
+== Controversy ==
+Critics question the economic and environmental efficiency of the service.<ref name="auto">{{cite web |date=November 18, 2009 |title=Federal Subsidies Keep Small-Town Airports Flying |url=https://www.npr.org/templates/transcript/transcript.php?storyId=120126620 |publisher=[[NPR]]}}</ref> According to a 2006 ''[[New York Times]]'' article on the program, the subsidy per passenger, averaged across the entire program excluding [[Alaska]], is approximately $74, and much higher on some particularly poorly patronized flights<ref>{{cite news |last=Bailey |first=Jeff |date=October 6, 2006 |title=Subsidies Keep Airlines Flying to Small Towns |url=https://www.nytimes.com/2006/10/06/business/06boonies.htm |access-date=October 6, 2006 |work=The New York Times}}</ref> where subsidies are as high as $801 per passenger.<ref name="busa">{{cite web |date=September 2011 |title=Comparison of Essential Air Service Program to Alternative Coach Bus Service |url=http://www.buses.org/files/Foundation/EAS%20Study%20Final%20Report%20FINALv2%20%2012sep11.pdf |url-status=unfit |archive-url=https://web.archive.org/web/20120202212318/http://www.buses.org/files/Foundation/EAS%20Study%20Final%20Report%20FINALv2%20%2012sep11.pdf |archive-date=February 2, 2012 |publisher=[[American Bus Association]]}} Archived as of February 2, 2012</ref>
+
+The program is politically popular in the cities receiving the subsidized flights, many of which use an airport with scheduled service as a selling point to attract industry to their regions. Several subsidized airports are within an hour's drive from an unsubsidized airport.<ref name="auto" />
+
+== Report tables ==
+The following tables list all Essential Air Service communities under the various funding programs. This is based on the most recent reports issued by the U.S. Department of Transportation (DOT),<ref>{{cite web |title=Essential Air Service Reports |url=https://www.transportation.gov/office-policy/aviation-policy/essential-air-service-reports |access-date=December 26, 2015 |publisher=U.S. Department of Transportation}}</ref><ref name="Non-Alaska Oct 2015">{{cite web |date=October 2015 |title=US Non-Alaskan Subsidized EAS Report |url=https://www.transportation.gov/office-policy/aviation-policy/us-subsidized-eas-report-october-2015 |access-date=December 26, 2015 |publisher=U.S. Department of Transportation}}</ref><ref name="Alaska Oct 2015">{{cite web |date=October 2015 |title=US Alaskan Subsidized EAS Report |url=https://www.transportation.gov/office-policy/aviation-policy/alaskan-subsidized-eas-report-october-2015 |access-date=December 26, 2015 |publisher=U.S. Department of Transportation}}</ref> and updated to reflect changes based on DOT orders. Docket and order numbers link to their respective pages on the docket management site, which typically includes the original files in [[PDF]] and other formats.  The hubs are designated using the three-letter [[IATA airport code]] assigned by the [[International Air Transport Association]].<ref name="IATA">{{cite web |title=Airline and Airport Code Search |url=http://www.iata.org/publications/Pages/code-search.aspx |access-date=June 29, 2018 |publisher=International Air Transport Association (IATA)}}</ref>
+
+=== Subsidized EAS communities ===
+
+==== Areas excluding Alaska ====
+{| class="wikitable sortable"
+!Jurisdiction
+!Community
+!Airport
+!Destinations
+!Air carrier
+!Aircraft / 
+maximum seats
+!Annual subsidy
+!Docket
+!Order
+!Expires
+|-
+|[[Arizona|AZ]]
+|[[Prescott, Arizona|Prescott]]
+|[[Ernest A. Love Field]]
+|[[Denver International Airport|Denver]] (DEN)
+----[[Los Angeles International Airport|Los Angeles]] (LAX)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,879,690 {{nowrap|(year 1)}}
+----$6,291,268 {{nowrap|(year 2)}}
+----$6,731,657 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-1996-1899 1996-1899]
+|[https://www.regulations.gov/document/DOT-OST-1996-1899-0297 2024-08-12]
+|{{dts|2027|Aug|31|format=mdy}}
+|-
+|[[Arkansas|AR]]
+|[[Harrison, Arkansas|Harrison]]
+|[[Boone County Airport (Arkansas)|Boone County Airport]]
+|[[Dallas Fort Worth International Airport|Dallas/Fort Worth]] (DFW)
+----[[Memphis International Airport|Memphis]] (MEM)
+|[[Southern Airways Express]]
+|[[Cessna 208 Caravan]] / 9
+| align="right" |$3,789,614 {{nowrap|(year 1)}}
+----$3,884,355 {{nowrap|(year 2)}}
+----$3,981,464 {{nowrap|(year 3)}}
+----$4,081,000 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2935 1997-2935]
+|[https://www.regulations.gov/document/DOT-OST-1997-2935-0443 2023-01-10]
+|{{dts|2027|Feb|28|format=mdy}}
+|-
+|[[Arkansas|AR]]
+|[[Hot Springs, Arkansas|Hot Springs]]
+|[[Memorial Field Airport]]
+|[[Dallas Fort Worth International Airport|Dallas/Fort Worth]] (DFW)
+----[[Memphis International Airport|Memphis]] (MEM)
+|[[Southern Airways Express]]
+|[[Cessna 208 Caravan]] / 9
+| align="right" |$2,936,106 {{nowrap|(year 1)}}
+----$3,009,509 {{nowrap|(year 2)}}
+----$3,084,747 {{nowrap|(year 3)}}
+----$3,161,866 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2935 1997-2935]
+|[https://www.regulations.gov/document/DOT-OST-1997-2935-0443 2023-01-10]
+|{{dts|2027|Feb|28|format=mdy}}
+|-
+|[[Arkansas|AR]]
+|[[Jonesboro, Arkansas|Jonesboro]]
+|[[Jonesboro Municipal Airport]]
+|[[Nashville International Airport|Nashville]] (BNA)
+----[[St. Louis Lambert International Airport|St. Louis]] (STL)
+|[[Southern Airways Express]]
+|[[Cessna 208 Caravan|Cessna 208B Caravan]] / 9
+| align="right" |$4,530,458 {{nowrap|(year 1)}}
+----$4,643,668 (year 2)
+|[https://www.regulations.gov/docket/DOT-OST-1997-2935 1997-2935]
+|[https://www.regulations.gov/document/DOT-OST-1997-2935-0489 2026-03-16]
+|{{dts|2028|Feb|29|format=mdy}}
+|-
+|[[California|CA]]
+|[[El Centro]]
+|[[Imperial County Airport]]
+|[[Hawthorne Municipal Airport (California)|Hawthorne]] (HHR)
+----[[Phoenix Sky Harbor International Airport|Phoenix]] (PHX)
+|[[Advanced Air]]
+|[[King Air 350]] / 9
+| align="right" |$5,355,138 {{nowrap|(year 1)}}
+----$5,676,446 {{nowrap|(year 2)}}
+----$6,017,033 {{nowrap|(year 3)}}
+----$6,378,055 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2008-0299 2008-0299]
+|[https://www.regulations.gov/document/DOT-OST-2008-0299-0228 2026-09-13]
+|{{dts|2030|Oct|31|format=mdy}}
+|-
+|[[California|CA]]
+|[[Merced]]
+|[[Merced Regional Airport]]
+|[[Harry Reid International Airport|Las Vegas]] (LAS)
+----[[Los Angeles International Airport|Los Angeles]] (LAX)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Embraer ERJ-135]] / 30
+| align="right" |$5,908,551 {{nowrap|(year 1)}}
+----$6,203,979 {{nowrap|(year 2)}}
+----$6,514,178 {{nowrap|(year 3)}}
+----$6,839,886 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1998-3521 1998-3521]
+|[https://www.regulations.gov/document/DOT-OST-1998-3521-0285 2026-03-19]
+|{{dts|2030|Jun|30|format=mdy}}
+|-
+|[[Colorado|CO]]
+|[[Alamosa]]
+|[[San Luis Valley Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[Key Lime Air]] d.b.a. [[Denver Air Connection]]
+|[[Dornier 328JET]] / 30 ''or''
+----[[Embraer ERJ family|Embraer ERJ-145]] / 50
+| align="right" |$4,992,596 {{nowrap|(year 1)}}
+----$5,142,374 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2960 1997-2960]
+|[https://www.regulations.gov/document/DOT-OST-1997-2960-0229 2026-06-16]
+|{{dts|2028|Jun|30|format=mdy}}
+|-
+|[[Colorado|CO]]
+|[[Cortez, Colorado|Cortez]]
+|[[Cortez Municipal Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+----[[Phoenix Sky Harbor International Airport|Phoenix]] (PHX)
+|[[Key Lime Air]] d.b.a. [[Denver Air Connection]]
+|[[Fairchild Swearingen Metroliner|Metroliner 23]] / 9
+| align="right" |$6,876,394 {{nowrap|(year 1)}}
+----$7,357,741 {{nowrap|(year 2)}}
+----$7,872,783 {{nowrap|(year 3)}}
+----$8,423,878 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1998-3508 1998-3508]
+|[https://www.regulations.gov/document/DOT-OST-1998-3508-0082 2024-08-08]
+|{{dts|2028|Sep|30|format=mdy}}
+|-
+|[[Colorado|CO]]
+|[[Pueblo, Colorado|Pueblo]]
+|[[Pueblo Memorial Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[Key Lime Air]] d.b.a. [[Denver Air Connection]]
+|[[Dornier 328JET]] / 30 ''or''
+----[[Embraer ERJ family|Embraer ERJ-145]] / 50
+| align="right" |$6,449,526 {{nowrap|(year 1)}}
+----$6,836,498 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-1999-6589 1999-6589]
+|[https://www.regulations.gov/document/DOT-OST-1999-6589-0206 2025-03-07]
+|{{dts|2027|Mar|31|format=mdy}}
+|-
+|[[Hawaii|HI]]
+|[[Hana, Hawaii|Hana]]
+|[[Hana Airport]]
+|[[Kahului Airport|Kahului]] (OGG)
+|[[Southern Airways Express]] d.b.a. [[Mokulele Airlines]]
+|[[Cessna 208 Caravan]] / 9
+| align="right" |$956,792 {{nowrap|(year 1)}}
+----$995,064 {{nowrap|(year 2)}}
+----$1,034,866 {{nowrap|(year 3)}}
+----$1,076,261 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1999-6502 1999-6502]
+|[https://www.regulations.gov/document/DOT-OST-1999-6502-0102 2024-01-14]
+|{{dts|2028|Jan|31|format=mdy}}
+|-
+|[[Hawaii|HI]]
+|[[Kamuela]]
+|[[Waimea-Kohala Airport]]
+|[[Kahului Airport|Kahului]] (OGG)
+|[[Southern Airways Express]] d.b.a. [[Mokulele Airlines]]
+|[[Cessna 208 Caravan]] / 9
+| align="right" |$1,006,986 {{nowrap|(year 1)}}
+----$1,032,161 {{nowrap|(year 2)}}
+----$1,057,965 {{nowrap|(year 3)}}
+----$1,084,414 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2833 1997-2833]
+|[https://www.regulations.gov/document/DOT-OST-1997-2833-0182 2025-07-03]
+|{{dts|2029|Jun|30|format=mdy}}
+|-
+|[[Hawaii|HI]]
+|[[Kalaupapa]]
+|[[Kalaupapa Airport]]
+|[[Daniel K. Inouye International Airport|Honolulu]] (HNL)
+----[[Molokai Airport|Molokai]] (MKK)
+|[[Southern Airways Express]] d.b.a. [[Mokulele Airlines]]
+|[[Cessna 208 Caravan]] / 9
+| align="right" |$2,380,027 {{nowrap|(year 1)}}
+----$2,439,528 {{nowrap|(year 2)}}
+----$2,500,516 {{nowrap|(year 3)}}
+----$2,563,029 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-6773 2000-6773]
+|[https://www.regulations.gov/document/DOT-OST-2000-6773-0317 2021-05-02]
+|{{dts|2029|Apr|30|format=mdy}}
+|-
+|[[Hawaii|HI]]
+|[[Lānaʻi]]
+|[[Lanai Airport]]
+|[[Daniel K. Inouye International Airport|Honolulu]] (HNL)
+----[[Kahului Airport|Kahului]] (OGG)
+|[[Southern Airways Express]] d.b.a. [[Mokulele Airlines]]
+|[[Cessna 208 Caravan]] / 9
+| align="right" |$4,682,056 {{nowrap|(year 1)}}
+----$4,799,107 {{nowrap|(year 2)}}
+----$4,919,085 {{nowrap|(year 3)}}
+----$5,042,062 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2023-0186 2023-0183]
+|[https://www.regulations.gov/document/DOT-OST-2023-0186-0052 2026-09-08]
+|{{dts|2030|Aug|31|format=mdy}}
+|-
+|[[Iowa|IA]]
+|[[Fort Dodge]]
+|[[Fort Dodge Regional Airport]]
+|[[Chicago-O'Hare]] (ORD)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$6,471,432 {{nowrap|(year 1)}}
+----$6,924,432 {{nowrap|(year 2)}}
+----$7,409,142 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2001-10682 2001-10682]
+|[https://www.regulations.gov/document/DOT-OST-2001-10682-0301 2024-03-06]
+|{{dts|2027|Mar|31|format=mdy}}
+|-
+|[[Iowa|IA]]
+|[[Mason City, Iowa|Mason City]]
+|[[Mason City Municipal Airport]]
+|[[Chicago-O'Hare]] (ORD)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$6,537,921 {{nowrap|(year 1)}}
+----$6,995,575 {{nowrap|(year 2)}}
+----$7,485,266 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2001-10684 2001-10684]
+|[https://www.regulations.gov/document/DOT-OST-2001-10684-0208 2024-03-06]
+|{{dts|2027|Mar|31|format=mdy}}
+|-
+|[[Iowa|IA]]
+|[[Sioux City]]
+|[[Sioux Gateway Airport]]
+|[[Chicago-O'Hare]] (ORD)
+----[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,358,880 {{nowrap|(year 1)}}
+----$5,734,001 {{nowrap|(year 2)}}
+----$6,135,381 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2011-0131 2011-0131]
+|[https://www.regulations.gov/document/DOT-OST-2011-0131-0170 2023-12-20]
+|{{dts|2026|Dec|31|format=mdy}}
+|-
+|[[Iowa|IA]]
+|[[Waterloo, Iowa|Waterloo]]
+|[[Waterloo Regional Airport]]
+|[[Chicago-O'Hare]] (ORD)
+|[[SkyWest Airlines]]  (as [[American Eagle (airline brand)|American Eagle]])
+|[[Bombardier CRJ700 series|Bombardier CRJ700]] / 65 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ900]] / 76
+| align="right" |$5,999,431 {{nowrap|(year 1)}}
+----$6,179,414 {{nowrap|(year 2)}}
+----$6,364,796 {{nowrap|(year 3)}}
+----$6,555,740 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2011-0132 2011-0132]
+|[https://www.regulations.gov/document/DOT-OST-2011-0132-0082 2026-03-12]
+|{{dts|2030|Apr|30|format=mdy}}
+|-
+|[[Illinois|IL]]
+|[[Decatur, Illinois|Decatur]]
+|[[Decatur Airport]]
+|[[Chicago-O'Hare]] (ORD)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$6,120,951 {{nowrap|(year 1)}}
+----$6,426,999 {{nowrap|(year 2)}}
+----$6,748,349 {{nowrap|(year 3)}}
+----$7,085,766 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2006-23929 2006-23929]
+|[https://www.regulations.gov/document/DOT-OST-2006-23929-0178 2024-12-12]
+|{{dts|2028|Dec|31|format=mdy}}
+|-
+|[[Illinois|IL]]
+|[[Marion, Illinois|Marion]] / [[Herrin, Illinois|Herrin]]
+|[[Veterans Airport of Southern Illinois]]
+|[[Chicago-O'Hare]] (ORD)
+|[[American Airlines Group]] (as [[American Eagle (airline brand)|American Eagle]])
+|[[Bombardier CRJ700 series|Bombardier CRJ700]] / 65 ''or''
+----[[Embraer E170]] / 65
+| align="right" |$4,957,031 {{nowrap|(year 1)}}
+----$5,105,742 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-7881 2000-7881]
+|[https://www.regulations.gov/document/DOT-OST-2000-7881-0138 2026-05-14]
+|{{dts|2028|Jul|31|format=mdy}}
+|-
+|[[Kansas|KS]]
+|[[Dodge City]]
+|[[Dodge City Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$6,880,125 {{nowrap|(year 1)}}
+----$7,361,734 {{nowrap|(year 2)}}
+----$7,877,055 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-1998-3502 1998-3502]
+|[https://www.regulations.gov/document/DOT-OST-1998-3502-0169 2024-05-04]
+|{{dts|2027|Apr|30|format=mdy}}
+|-
+|[[Kansas|KS]]
+|[[Garden City, Kansas|Garden City]]
+|[[Garden City Regional Airport]]
+|[[Dallas Fort Worth International Airport|Dallas/Fort Worth]] (DFW)
+|[[American Airlines Group]] (as [[American Eagle (airline brand)|American Eagle]])
+|[[Bombardier CRJ700 series|Bombardier CRJ700]] / 65 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ900]] / 76
+| align="right" |$4,795,324 {{nowrap|(year 1)}}
+----$4,939,183 {{nowrap|(year 2)}}
+----$5,087,359 {{nowrap|(year 3)}}
+----$5,239,980 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1998-3503 1998-3503]
+|[https://www.regulations.gov/document/DOT-OST-1998-3503-0119 2026-05-15]
+|{{dts|2030|Jul|31|format=mdy}}
+|-
+|[[Kansas|KS]]
+|[[Hays, Kansas|Hays]]
+|[[Hays Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$6,022,964 {{nowrap|(year 1)}}
+----$6,444,571 {{nowrap|(year 2)}}
+----$6,895,691 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-1998-3497 1998-3497]
+|[https://www.regulations.gov/document/DOT-OST-1998-3497-0147 2024-05-01]
+|{{dts|2027|Apr|30|format=mdy}}
+|-
+|[[Kansas|KS]]
+|[[Liberal, KS]] / [[Guymon, OK]]
+|[[Liberal Mid-America Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$6,524,077 {{nowrap|(year 1)}}
+----$6,980,762 {{nowrap|(year 2)}}
+----$7,469,415 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-1998-3498 1998-3498]
+|[https://www.regulations.gov/document/DOT-OST-1998-3498-0159 2024-05-04]
+|{{dts|2027|Apr|30|format=mdy}}
+|-
+|[[Kansas|KS]]
+|[[Salina, Kansas|Salina]]
+|[[Salina Regional Airport]]
+|[[Chicago-O'Hare]] (ORD)
+----[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,958,376 {{nowrap|(year 1)}}
+----$6,375,463 {{nowrap|(year 2)}}
+----$6,821,745 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2002-11376 2002-11376]
+|[https://www.regulations.gov/document/DOT-OST-2002-11376-0244 2023-12-18]
+|{{dts|2026|Dec|31|format=mdy}}
+|-
+|[[Kentucky|KY]]
+|[[Owensboro]]
+|[[Owensboro–Daviess County Regional Airport]]
+|[[Chicago-O'Hare]] (ORD)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,521,400 {{nowrap|(year 1)}}
+----$5,687,042 {{nowrap|(year 2)}}
+----$5,857,654 {{nowrap|(year 3)}}
+----$6,033,383 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-7855 2000-7855]
+|[https://www.regulations.gov/document/DOT-OST-2000-7855-0262 2023-05-30]
+|{{dts|2030|Jul|31|format=mdy}}
+|-
+|[[Kentucky|KY]]
+|[[Paducah]]
+|[[Barkley Regional Airport]]
+|[[Chicago-O'Hare]] (ORD)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$4,549,562 {{nowrap|(year 1)}}
+----$4,686,049 {{nowrap|(year 2)}}
+----$4,826,631 {{nowrap|(year 3)}}
+----$4,971,429 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2009-0299 2009-0299]
+|[https://www.regulations.gov/document/DOT-OST-2009-0299-0085 2025-09-19]
+|{{dts|2029|Nov|30|format=mdy}}
+|-
+|[[Maine|ME]]
+|[[Augusta, Maine|Augusta]] / [[Waterville, Maine|Waterville]]
+|[[Augusta State Airport]]
+|[[Logan International Airport|Boston]] (BOS)
+|[[Hyannis Air Service]] d.b.a. [[Cape Air]]
+|[[Tecnam P2012 Traveller]] / 9
+| align="right" |$3,021,655 {{nowrap|(year 1)}}
+----$3,263,388 {{nowrap|(year 2)}}
+----$3,524,459 {{nowrap|(year 3)}}
+----$3,806,416 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2784 1997-2784]
+|[https://www.regulations.gov/document/DOT-OST-1997-2784-0219 2022-09-19]
+|{{dts|2026|Oct|31|format=mdy}}
+|-
+|[[Maine|ME]]
+|[[Bar Harbor]]
+|[[Hancock County–Bar Harbor Airport]]
+|[[Logan International Airport|Boston]] (BOS)
+|[[Hyannis Air Service]] d.b.a. [[Cape Air]]
+|[[Cessna 402C]] / 9 ''or''
+----[[Tecnam P2012 Traveller]] / 9
+| align="right" |$4,268,633 {{nowrap|(year 1)}}
+----$4,396,693 {{nowrap|(year 2)}}
+----$4,528,593 {{nowrap|(year 3)}}
+----$4,664,452 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2011-0185 2011-0185]
+|[https://www.regulations.gov/document/DOT-OST-2011-0185-0093 2024-09-06]
+|{{dts|2028|Oct|14|format=mdy}}
+|-
+|[[Maine|ME]]
+|[[Presque Isle, Maine|Presque Isle]]
+|[[Presque Isle International Airport]]
+|[[Logan International Airport|Boston]] (BOS)
+|[[JetBlue]]
+|[[Airbus A220#A220-300|Airbus A220-300]] / 140
+| align="right" |$8,700,000 {{nowrap|(year 1)}}
+----$8,700,000 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-8012 2000-8012]
+|[https://www.regulations.gov/document/DOT-OST-2000-8012-0371 2026-07-23]
+|{{dts|2028|Aug|31|format=mdy}}
+|-
+|[[Maine|ME]]
+|[[Rockland, Maine|Rockland]]
+|[[Knox County Regional Airport]]
+|[[Logan International Airport|Boston]] (BOS)
+|[[Hyannis Air Service]] d.b.a. [[Cape Air]]
+|[[Tecnam P2012 Traveller]] / 9
+| align="right" |$3,303,476 {{nowrap|(year 1)}}
+----$3,567,755 {{nowrap|(year 2)}}
+----$3,853,175 {{nowrap|(year 3)}}
+----$4,161,429 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2784 1997-2784]
+|[https://www.regulations.gov/document/DOT-OST-1997-2784-0219 2022-09-19]
+|{{dts|2026|Oct|31|format=mdy}}
+|-
+|[[Michigan|MI]]
+|[[Alpena, Michigan|Alpena]]
+|[[Alpena County Regional Airport]]
+|[[Detroit Metropolitan Airport|Detroit]] (DTW)
+|[[SkyWest Airlines]] (as [[Delta Connection]])
+|[[Bombardier CRJ700 series|Bombardier CRJ550]] / 50 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ700]] / 65/69 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ900]] / 76
+| align="right" |$6,750,234 {{nowrap|(year 1)}}
+----$7,222,751 {{nowrap|(year 2)}}
+----$7,728,343 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2009-0300 2009-0300]
+|[https://www.regulations.gov/document/DOT-OST-2009-0300-0158 2024-5-14]
+|{{dts|2027|Sep|30|format=mdy}}
+|-
+|[[Michigan|MI]]
+|[[Escanaba]]
+|[[Delta County Airport]]
+|[[Detroit Metropolitan Airport|Detroit]] (DTW)
+----[[Minneapolis–Saint Paul International Airport|Minneapolis/Saint Paul]] (MSP)
+|[[SkyWest Airlines]] (as [[Delta Connection]])
+|[[Bombardier CRJ700 series|Bombardier CRJ550]] / 50
+| align="right" |$5,361,460 {{nowrap|(year 1)}}
+----$5,522,304 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-2003-15128 2003-15128]
+|[https://www.regulations.gov/document/DOT-OST-2003-15128-0177 2026-01-09]
+|{{dts|2027|Dec|31|format=mdy}}
+|-
+|[[Michigan|MI]]
+|[[Hancock, Michigan|Hancock]] / [[Houghton, Michigan|Houghton]]
+|[[Houghton County Memorial Airport]]
+|[[Chicago-O'Hare]] (ORD)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$6,513,688 {{nowrap|(year 1)}}
+----$6,969,646 {{nowrap|(year 2)}}
+----$7,457,521 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2009-0302 2009-0302]
+|[https://www.regulations.gov/document/DOT-OST-2009-0302-0096 2024-12-09]
+|{{dts|2028|Jan|31|format=mdy}}
+|-
+|[[Michigan|MI]]
+|[[Iron Mountain, Michigan|Iron Mountain]] / [[Kingsford, Michigan|Kingsford]]
+|[[Ford Airport (Iron Mountain)|Ford Airport]]
+|[[Detroit Metropolitan Airport|Detroit]] (DTW)
+----[[Minneapolis–Saint Paul International Airport|Minneapolis/Saint Paul]] (MSP)
+|[[SkyWest Airlines]] (as [[Delta Connection]])
+|[[Bombardier CRJ700 series|Bombardier CRJ550]] / 50
+| align="right" |$5,015,812 {{nowrap|(year 1)}}
+----$5,166,286 {{nowrap|(year 2)}}
+----$5,321,275 {{nowrap|(year 3)}}
+----$5,480,913 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1999-5175 1999-5175]
+|[https://www.regulations.gov/document/DOT-OST-1999-5175-0192 2026-01-15]
+|{{dts|2030|Jan|31|format=mdy}}
+|-
+|[[Michigan|MI]]
+|[[Ironwood, MI]] / [[Ashland, WI]]
+|[[Gogebic–Iron County Airport]]
+|[[Chicago-O'Hare]] (ORD)
+----[[Minneapolis–Saint Paul International Airport|Minneapolis/Saint Paul]] (MSP)
+|[[Key Lime Air]] d.b.a. [[Denver Air Connection]]
+|[[Dornier 328JET]] / 30 ''or''
+----[[Embraer ERJ family|Embraer ERJ-145]] / 50
+| align="right" |$7,204,867 {{nowrap|(year 1)}}
+----$7,709,208 {{nowrap|(year 2)}}
+----$7,709,208 {{nowrap|(year 3)}}
+----$7,709,208 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1996-1266 1996-1266]
+|[https://www.regulations.gov/document/DOT-OST-1996-1266-0220 2023-06-18]
+|{{dts|2027|Sep|30|format=mdy}}
+|-
+|[[Michigan|MI]]
+|[[Muskegon]]
+|[[Muskegon County Airport]]
+|[[Chicago-O'Hare]] (ORD)
+|[[Key Lime Air]] d.b.a. [[Denver Air Connection]]
+|[[Dornier 328JET]] / 30 ''or''
+----[[Embraer ERJ family|Embraer ERJ-145]] / 50
+| align="right" |$6,805,487 {{nowrap|(year 1)}}
+----$7,281,872 {{nowrap|(year 2)}}
+----$7,791,603 {{nowrap|(year 3)}}
+----$8,337,015 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2009-0301 2009-0301]
+|[https://www.regulations.gov/document/DOT-OST-2009-0301-0058 2022-08-25]
+|{{dts|2028|Oct|31|format=mdy}}
+|-
+|[[Michigan|MI]]
+|[[Pellston]]
+|[[Pellston Regional Airport]]
+|[[Detroit Metropolitan Airport|Detroit]] (DTW)
+|[[SkyWest Airlines]] (as [[Delta Connection]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+----[[Bombardier CRJ700 series|Bombardier CRJ550]] / 50
+----[[Bombardier CRJ700 series|Bombardier CRJ700]] / 65/69
+----[[Bombardier CRJ700 series|Bombardier CRJ900]] / 76
+| align="right" |$4,219,848 {{nowrap|(year 1)}}
+----$4,430,840 {{nowrap|(year 2)}}
+----$4,652,382 {{nowrap|(year 3)}}
+----$4,885,001 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2011-0133 2011-0133]
+|[https://www.regulations.gov/document/DOT-OST-2011-0133-0067 2024-12-07]
+|{{dts|2029|Jan|31|format=mdy}}
+|-
+|[[Michigan|MI]]
+|[[Sault Ste. Marie, Michigan|Sault Ste. Marie]]
+|[[Chippewa County International Airport]]
+|[[Detroit Metropolitan Airport|Detroit]] (DTW)
+----[[Minneapolis–Saint Paul International Airport|Minneapolis/Saint Paul]] (MSP)
+|[[SkyWest Airlines]] (as [[Delta Connection]])
+|[[Bombardier CRJ700 series|Bombardier CRJ550]] / 50
+| align="right" |$4,984,855 {{nowrap|(year 1)}}
+----$5,134,401 {{nowrap|(year 2)}}
+----$5,288,433 {{nowrap|(year 3)}}
+----$5,447,086 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2009-0303 2009-0303]
+|[https://www.regulations.gov/document/DOT-OST-1999-5175-0192 2026-01-15]
+|{{dts|2030|Jan|31|format=mdy}}
+|-
+|[[Minnesota|MN]]
+|[[Bemidji]]
+|[[Bemidji Regional Airport]]
+|[[Minneapolis–Saint Paul International Airport|Minneapolis/Saint Paul]] (MSP)
+|[[SkyWest Airlines]] (as [[Delta Connection]])
+|[[Bombardier CRJ700 series|Bombardier CRJ550]] / 50 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ700]] / 65/69 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ900]] / 76
+| align="right" |$4,227,249 {{nowrap|(year 1)}}
+----$4,438,611 {{nowrap|(year 2)}}
+----$4,660,542 {{nowrap|(year 3)}}
+----$4,893,569 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2011-0134 2011-0134]
+|[https://www.regulations.gov/document/DOT-OST-2011-0134-0064 2025-01-08]
+|{{dts|2029|Feb|28|format=mdy}}
+|-
+|[[Minnesota|MN]]
+|[[Brainerd, Minnesota|Brainerd]]
+|[[Brainerd Lakes Regional Airport]]
+|[[Minneapolis–Saint Paul International Airport|Minneapolis/Saint Paul]] (MSP)
+|[[SkyWest Airlines]] (as [[Delta Connection]])
+|[[Bombardier CRJ700 series|Bombardier CRJ550]] / 50
+| align="right" |$5,055,895 {{nowrap|(year 1)}}
+----$5,207,571 {{nowrap|(year 2)}}
+----$5,363,799 {{nowrap|(year 3)}}
+----$5,524,713 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2011-0135 2011-0135]
+|[https://www.regulations.gov/document/DOT-OST-1999-5175-0192 2026-01-15]
+|{{dts|2030|Jan|31|format=mdy}}
+|-
+|[[Minnesota|MN]]
+|[[Chisholm, Minnesota|Chisholm]] / [[Hibbing]]
+|[[Range Regional Airport]]
+|[[Minneapolis–Saint Paul International Airport|Minneapolis/Saint Paul]] (MSP)
+|[[SkyWest Airlines]] (as [[Delta Connection]])
+|[[Bombardier CRJ700 series|Bombardier CRJ550]] / 50 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ700]] / 65/69 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ900]] / 76
+| align="right" |$6,992,582 {{nowrap|(year 1)}}
+----$7,482,063 {{nowrap|(year 2)}}
+----$8,005,808 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2003-15796 2003-15796]
+|[https://www.regulations.gov/document/DOT-OST-2003-15796-0100 2024-05-13]
+|{{dts|2027|May|31|format=mdy}}
+|-
+|[[Minnesota|MN]]
+|[[International Falls]]
+|[[Falls International Airport]]
+|[[Minneapolis–Saint Paul International Airport|Minneapolis/Saint Paul]] (MSP)
+|[[SkyWest Airlines]] (as [[Delta Connection]])
+|[[Bombardier CRJ700 series|Bombardier CRJ550]] / 50
+| align="right" |$5,652,073 {{nowrap|(year 1)}}
+----$5,821,635 {{nowrap|(year 2)}}
+----$5,996,284 {{nowrap|(year 3)}}
+----$6,176,173 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2009-0304 2009-0304]
+|[https://www.regulations.gov/document/DOT-OST-1999-5175-0192 2026-01-15]
+|{{dts|2030|Jan|31|format=mdy}}
+|-
+|[[Minnesota|MN]]
+|[[Thief River Falls]]
+|[[Thief River Falls Regional Airport]]
+|[[Minneapolis–Saint Paul International Airport|Minneapolis/Saint Paul]] (MSP)
+|[[Key Lime Air]] d.b.a. [[Denver Air Connection]]
+|[[Dornier 328JET]] / 30 ''or''
+----[[Embraer ERJ family|Embraer ERJ-145]] / 50
+| align="right" |$5,801,556 {{nowrap|(year 1)}}
+----$5,975,603 {{nowrap|(year 2)}}
+----$6,154,871 {{nowrap|(year 3)}}
+----$6,339,517 {{nowrap|(year 4)}}
+----$6,529,702 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-2001-10642 2001-10642]
+|[https://www.regulations.gov/document/DOT-OST-2001-10642-0154 2022-02-21]
+|{{dts|2027|May|31|format=mdy}}
+|-
+|[[Missouri|MO]]
+|[[Cape Girardeau]] / [[Sikeston]]
+|[[Cape Girardeau Regional Airport]]
+|[[Charlotte Douglas International Airport|Charlotte]] (CLT)
+----[[Chicago-O'Hare]] (ORD)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 30
+----[[Embraer ERJ-135]] / 30
+| align="right" |$5,927,496 {{nowrap|(year 1)}}
+----$6,223,871 {{nowrap|(year 2)}}
+----$6,535,064 {{nowrap|(year 3)}}
+----$6,861,818 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1996-1559 1996-1559]
+|[https://www.regulations.gov/document/DOT-OST-1996-1559-0156 2025-09-21]
+|{{dts|2029|Sep|30|format=mdy}}
+|-
+|[[Missouri|MO]]
+|[[Fort Leonard Wood]]
+|[[Waynesville–St. Robert Regional Airport]]
+|[[Chicago-O'Hare]] (ORD)
+----[[Dallas Fort Worth International Airport|Dallas/Fort Worth]] (DFW)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Embraer ERJ-135]] / 30
+| align="right" |$5,727,896 {{nowrap|(year 1)}}
+----$6,014,291 {{nowrap|(year 2)}}
+----$6,315,005 {{nowrap|(year 3)}}
+----$6,630,755 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1996-1167 1996-1167]
+|[https://www.regulations.gov/document/DOT-OST-1996-1167-0188 2025-08-04]
+|{{dts|2029|Sep|30|format=mdy}}
+|-
+|[[Missouri|MO]]
+|[[Joplin, Missouri|Joplin]]
+|[[Joplin Regional Airport]]
+|[[Chicago-O'Hare]] (ORD)
+----[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,459,372 {{nowrap|(year 1)}}
+----$5,841,528 {{nowrap|(year 2)}}
+----$6,250,434 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2006-23932 2006-23932]
+|[https://www.regulations.gov/document/DOT-OST-2006-23932-0129 2024-03-11]
+|{{dts|2027|Apr|30|format=mdy}}
+|-
+|[[Missouri|MO]]
+|[[Kirksville]]
+|[[Kirksville Regional Airport]]
+|[[Chicago-O'Hare]] (ORD)
+----[[Dallas Fort Worth International Airport|Dallas/Fort Worth]] (DFW)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Embraer ERJ-135]] / 30
+| align="right" |$5,971,060 {{nowrap|(year 1)}}
+----$6,269,613 {{nowrap|(year 2)}}
+----$6,583,094 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2515 1997-2515]
+|[https://www.regulations.gov/document/DOT-OST-1997-2515-0134 2026-06-10]
+|{{dts|2029|Jul|31|format=mdy}}
+|-
+|[[Mississippi|MS]]
+|[[Greenville, Mississippi|Greenville]]
+|[[Greenville Mid-Delta Airport]]
+|[[Hartsfield–Jackson Atlanta International Airport|Atlanta]] (ATL)
+----[[Dallas Fort Worth International Airport|Dallas/Fort Worth]] (DFW)
+|[[Key Lime Air]] d.b.a. [[Denver Air Connection]]
+|[[Dornier 328JET]] / 30 ''or''
+----[[Embraer ERJ family|Embraer ERJ-145]] / 50
+| align="right" |$6,398,108 {{nowrap|(year 1)}}
+----$6,718,014 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-2008-0209 2008-0209]
+|[https://www.regulations.gov/document/DOT-OST-2008-0209-0161 2025-07-06]
+|{{dts|2027|Sep|30|format=mdy}}
+|-
+|[[Mississippi|MS]]
+|[[Hattiesburg]] / [[Laurel, Mississippi|Laurel]]
+|[[Hattiesburg–Laurel Regional Airport]]
+|[[Houston-Intercontinental]] (IAH)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,987,253 {{nowrap|(year 1)}}
+----$6,406,361 {{nowrap|(year 2)}}
+----$6,854,806 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2001-10685 2001-10685]
+|[https://www.regulations.gov/document/DOT-OST-2001-10685-0203 2024-03-03]
+|{{dts|2027|Mar|31|format=mdy}}
+|-
+|[[Mississippi|MS]]
+|[[Meridian, Mississippi|Meridian]]
+|[[Meridian Regional Airport]]
+|[[Houston-Intercontinental]] (IAH)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,275,337 {{nowrap|(year 1)}}
+----$5,644,610 {{nowrap|(year 2)}}
+----$6,039,733 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2008-0112 2008-0112]
+|[https://www.regulations.gov/document/DOT-OST-2008-0112-0102 2024-03-03]
+|{{dts|2027|Mar|31|format=mdy}}
+|-
+|[[Montana|MT]]
+|[[Butte, Montana|Butte]]
+|[[Bert Mooney Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+----[[Salt Lake City International Airport|Salt Lake City]] (SLC)
+|[[SkyWest Airlines]] (as [[Delta Connection]] and [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+----[[Bombardier CRJ550]] / 50
+| align="right" |$6,354,635 {{nowrap|(year 1)}}
+----$6,799,459 {{nowrap|(year 2)}}
+----$7,275,421 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2011-0136 2011-0136]
+|[https://www.regulations.gov/document/DOT-OST-2011-0136-0073 2024-10-10]
+|{{dts|2027|Dec|31|format=mdy}}
+|-
+|[[Montana|MT]]
+|[[Glasgow, Montana|Glasgow]]
+|[[Glasgow Valley County Airport]]
+|[[Billings Logan International Airport|Billings]] (BIL)
+|[[Hyannis Air Service]] d.b.a. [[Cape Air]]
+|[[Cessna 402C]] / 9 ''or''
+----[[Tecnam P2012 Traveller]] / 9
+| align="right" |$2,719,975 {{nowrap|(year 1)}}
+----$2,855,974 {{nowrap|(year 2)}}
+----$2,998,773 {{nowrap|(year 3)}}
+----$3,148,711 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2605 1997-2605]
+|[https://www.regulations.gov/document/DOT-OST-1997-2605-0293 2023-08-13]
+|{{dts|2027|Dec|31|format=mdy}}
+|-
+|[[Montana|MT]]
+|[[Glendive]]
+|[[Dawson Community Airport]]
+|[[Billings Logan International Airport|Billings]] (BIL)
+|[[Hyannis Air Service]] d.b.a. [[Cape Air]]
+|[[Cessna 402C]] / 9 ''or''
+----[[Tecnam P2012 Traveller]] / 9
+| align="right" |$2,874,243 {{nowrap|(year 1)}}
+----$3,017,955 {{nowrap|(year 2)}}
+----$3,168,853 {{nowrap|(year 3)}}
+----$3,327,295 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2605 1997-2605]
+|[https://www.regulations.gov/document/DOT-OST-1997-2605-0293 2023-08-13]
+|{{dts|2027|Dec|31|format=mdy}}
+|-
+|[[Montana|MT]]
+|[[Havre, Montana|Havre]]
+|[[Havre City–County Airport]]
+|[[Billings Logan International Airport|Billings]] (BIL)
+|[[Hyannis Air Service]] d.b.a. [[Cape Air]]
+|[[Cessna 402C]] / 9 ''or''
+----[[Tecnam P2012 Traveller]] / 9
+| align="right" |$2,849,018 {{nowrap|(year 1)}}
+----$2,991,468 {{nowrap|(year 2)}}
+----$3,141,042 {{nowrap|(year 3)}}
+----$3,298,094 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2605 1997-2605]
+|[https://www.regulations.gov/document/DOT-OST-1997-2605-0293 2023-08-13]
+|{{dts|2027|Dec|31|format=mdy}}
+|-
+|[[Montana|MT]]
+|[[Sidney, Montana|Sidney]]
+|[[Sidney–Richland Municipal Airport]]
+|[[Billings Logan International Airport|Billings]] (BIL)
+|[[Hyannis Air Service]] d.b.a. [[Cape Air]]
+|[[Cessna 402C]] / 9 ''or''
+----[[Tecnam P2012 Traveller]] / 9
+| align="right" |$6,002,320 {{nowrap|(year 1)}}
+----$6,302,436 {{nowrap|(year 2)}}
+----$6,617,558 {{nowrap|(year 3)}}
+----$6,948,436 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2605 1997-2605]
+|[https://www.regulations.gov/document/DOT-OST-1997-2605-0293 2023-08-13]
+|{{dts|2027|Dec|31|format=mdy}}
+|-
+|[[Montana|MT]]
+|[[West Yellowstone]]
+|[[Yellowstone Airport]]
+|[[Denver International Airport|Denver]] (DEN) - ''Seasonal''
+----[[Salt Lake City International Airport|Salt Lake City]] (SLC) - ''Seasonal''
+|[[SkyWest Airlines]] (as [[Delta Connection]] and [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+----[[Bombardier CRJ700 series|Bombardier CRJ550]] / 50 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ700]] / 65/69 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ900]] / 76
+| align="right" |$3,101,601 {{nowrap|(year 1)}}
+----$3,318,713 {{nowrap|(year 2)}}
+----$3,551,023 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2003-14626 2003-14626]
+|[https://www.regulations.gov/document/DOT-OST-2003-14626-0099 2024-02-19]
+|{{dts|2026|Oct|15|format=mdy}}
+|-
+|[[Montana|MT]]
+|[[Wolf Point]]
+|[[L. M. Clayton Airport]]
+|[[Billings Logan International Airport|Billings]] (BIL)
+|[[Hyannis Air Service]] d.b.a. [[Cape Air]]
+|[[Cessna 402C]] / 9 ''or''
+----[[Tecnam P2012 Traveller]] / 9
+| align="right" |$2,902,953 {{nowrap|(year 1)}}
+----$3,048,100 {{nowrap|(year 2)}}
+----$3,200,505 {{nowrap|(year 3)}}
+----$3,360,530 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2605 1997-2605]
+|[https://www.regulations.gov/document/DOT-OST-1997-2605-0293 2023-08-13]
+|{{dts|2027|Dec|31|format=mdy}}
+|-
+|[[North Dakota|ND]]
+|[[Devils Lake, North Dakota|Devils Lake]]
+|[[Devils Lake Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$7,749,051 {{nowrap|(year 1)}}
+----$8,291,485 {{nowrap|(year 2)}}
+----$8,871,889 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2785 1997-2785]
+|[https://www.regulations.gov/document/DOT-OST-1997-2785-0291 2024-07-02]
+|{{dts|2027|Jun|30|format=mdy}}
+|-
+|[[North Dakota|ND]]
+|[[Dickinson, North Dakota|Dickinson]]
+|[[Dickinson Theodore Roosevelt Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,451,987 {{nowrap|(year 1)}}
+----$5,833,626 {{nowrap|(year 2)}}
+----$6,241,980 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-1995-697 1995-697]
+|[https://www.regulations.gov/document/DOT-OST-1995-697-0140 2024-08-13]
+|{{dts|2027|Sep|30|format=mdy}}
+|-
+|[[North Dakota|ND]]
+|[[Jamestown, North Dakota|Jamestown]]
+|[[Jamestown Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$7,443,767 {{nowrap|(year 1)}}
+----$7,964,830 {{nowrap|(year 2)}}
+----$8,522,369 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2785 1997-2785]
+|[https://www.regulations.gov/document/DOT-OST-1997-2785-0291 2024-07-02]
+|{{dts|2027|Jun|30|format=mdy}}
+|-
+|[[Nebraska|NE]]
+|[[Alliance, Nebraska|Alliance]]
+|[[Alliance Municipal Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[Key Lime Air]] d.b.a. [[Denver Air Connection]]
+|[[Fairchild Swearingen Metroliner|Metroliner 23]] / 9
+| align="right" |$4,179,971 (year 1)
+----$4,472,569 (year 2)
+----$4,785,649 (year 3)
+----$5,120,645 (year 4)
+|[https://www.regulations.gov/docket/DOT-OST-2000-8322 8322-0200]
+|[https://www.regulations.gov/document/DOT-OST-2000-8322-0200 2025-08-16]
+|{{dts|2029|August|31|format=mdy}}
+|-
+|[[Nebraska|NE]]
+|[[Chadron, Nebraska|Chadron]]
+|[[Chadron Municipal Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[Key Lime Air]] d.b.a. [[Denver Air Connection]]
+|[[Fairchild Swearingen Metroliner|Metroliner 23]] / 9
+| align="right" |$4,185,771 (year 1)
+----$4,478,775 (year 2)
+----$4,792,290 (year 3)
+----$5,127,750 (year 4)
+|[https://www.regulations.gov/docket/DOT-OST-2000-8322 2000-8322]
+|[https://www.regulations.gov/document/DOT-OST-2000-8322-0199 2025-07-07]
+|{{dts|2029|August|31|format=mdy}}
+|-
+|[[Nebraska|NE]]
+|[[Grand Island, Nebraska|Grand Island]]
+|[[Central Nebraska Regional Airport]]
+|[[Dallas Fort Worth International Airport|Dallas/Fort Worth]] (DFW)
+|[[SkyWest Airlines]] (as [[American Eagle (airline brand)|American Eagle]])
+|[[Bombardier CRJ700 series|Bombardier CRJ700]] / 65 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ900]] / 76
+| align="right" |$4,997,598 (year 1)
+----$5,247,478 (year 2)
+|[https://www.regulations.gov/docket/DOT-OST-2002-13983 2002-13983]
+|[https://www.regulations.gov/document/DOT-OST-2002-13983-0166 2025-03-14]
+|{{dts|2027|Jun|30|format=mdy}}
+|-
+|[[Nebraska|NE]]
+|[[Kearney, Nebraska|Kearney]]
+|[[Kearney Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,894,232 {{nowrap|(year 1)}}
+----$6,306,828 {{nowrap|(year 2)}}
+----$6,748,306 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-1996-1715 1996-1715]
+|[https://www.regulations.gov/document/DOT-OST-1996-1715-0177 2024-08-07]
+|{{dts|2027|Oct|31|format=mdy}}
+|-
+|[[Nebraska|NE]]
+|[[McCook, Nebraska|McCook]]
+|[[McCook Ben Nelson Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[Key Lime Air]] d.b.a. [[Denver Air Connection]]
+|[[Fairchild Swearingen Metroliner|Metroliner 23]] / 9
+| align="right" |$3,567,084 {{nowrap|(year 1)}}
+----$3,816,780 {{nowrap|(year 2)}}
+----$4,083,955 {{nowrap|(year 3)}}
+----$4,369,831 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-3005 1997-3005]
+|[https://www.regulations.gov/document/DOT-OST-1997-3005-0125 2024-06-06]
+|{{dts|2028|May|31|format=mdy}}
+|-
+|[[Nebraska|NE]]
+|[[North Platte]]
+|[[North Platte Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,119,465 {{nowrap|(year 1)}}
+----$5,477,828 {{nowrap|(year 2)}}
+----$5,861,276 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-1999-5173 1999-5173]
+|[https://www.regulations.gov/document/DOT-OST-1999-5173-0176 2023-12-18]
+|{{dts|2026|Dec|31|format=mdy}}
+|-
+|[[Nebraska|NE]]
+|[[Scottsbluff]]
+|[[Western Nebraska Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$4,732,229 {{nowrap|(year 1)}}
+----$5,063,485 {{nowrap|(year 2)}}
+----$5,417,929 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2003-14535 2003-14535]
+|[https://www.regulations.gov/document/DOT-OST-2003-14535-0211 2023-12-18]
+|{{dts|2026|Dec|31|format=mdy}}
+|-
+|[[New Hampshire|NH]]
+|[[Lebanon, NH]] / [[White River Junction, VT]]
+|[[Lebanon Municipal Airport (New Hampshire)|Lebanon Municipal Airport]]
+|[[Logan International Airport|Boston]] (BOS)
+----[[Westchester County Airport|White Plains]] (HPN)
+|[[Hyannis Air Service]] d.b.a. [[Cape Air]]
+|[[Tecnam P2012 Traveller]] / 9
+| align="right" |$5,226,722 {{nowrap|(year 1)}}
+----$5,644,860 {{nowrap|(year 2)}}
+----$6,096,449 {{nowrap|(year 3)}}
+----$6,584,164 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2003-14822 2003-14822]
+|[https://www.regulations.gov/document/DOT-OST-2003-14822-0090 2022-11-31]
+|{{dts|2026|Nov|30|format=mdy}}
+|-
+|[[New Mexico|NM]]
+|[[Carlsbad, New Mexico|Carlsbad]]
+|[[Cavern City Air Terminal]]
+|[[Albuquerque International Sunport|Albuquerque]] (ABQ)
+----[[Denver International Airport|Denver]] (DEN)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Embraer ERJ family|Embraer ERJ-135 or 145]] / 30
+| align="right" |$5,814,921 {{nowrap|(year 1)}}
+----$6,105,667 {{nowrap|(year 2)}}
+----$6,410,950 {{nowrap|(year 3)}}
+----$6,731,498 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2002-12802 2002-12802]
+|[https://www.regulations.gov/document/DOT-OST-2002-12802-0182 2026-02-05]
+|{{dts|2030|Feb|28|format=mdy}}
+|-
+|[[New Mexico|NM]]
+|[[Clovis, New Mexico|Clovis]]
+|[[Clovis Regional Airport]]
+|[[Dallas Fort Worth International Airport|Dallas/Fort Worth]] (DFW)
+----[[Denver International Airport|Denver]] (DEN)
+|[[Key Lime Air]] d.b.a. [[Denver Air Connection]]
+|[[Dornier 328JET]] / 30 ''or''
+----[[Embraer ERJ family|Embraer ERJ-145]] / 50
+| align="right" |$4,960,369 {{nowrap|(year 1)}}
+----$5,109,180 {{nowrap|(year 2)}}
+----$5,262,455 {{nowrap|(year 3)}}
+----$5,420,329 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1996-1902 1996-1902]
+|[https://www.regulations.gov/document/DOT-OST-1996-1902-0151 2026-05-06]
+|{{dts|2030|Apr|30|format=mdy}}
+|-
+|[[New Mexico|NM]]
+|[[Silver City, New Mexico|Silver City]] / [[Hurley, New Mexico|Hurley]] / [[Deming, New Mexico|Deming]]
+|[[Grant County Airport (New Mexico)|Grant County Airport]]
+|[[Albuquerque International Sunport|Albuquerque]] (ABQ)
+----[[Phoenix Sky Harbor International Airport|Phoenix]] (PHX)
+|[[Advanced Air]]
+|[[King Air 350]] / 9
+| align="right" |$6,996,030 {{nowrap|(year 1)}}
+----$7,485,752 {{nowrap|(year 2)}}
+----$8,009,755 {{nowrap|(year 3)}}
+----$8,570,438 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1996-1903 1996-1903]
+|[https://www.regulations.gov/document/DOT-OST-1996-1903-0442 2025-03-01]
+|{{dts|2029|Jan|31|format=mdy}}
+|-
+|[[New York (state)|NY]]
+|[[Massena (village), New York|Massena]]
+|[[Massena International Airport]]
+|[[Logan International Airport|Boston]] (BOS)
+|[[Boutique Air]]
+|[[Pilatus PC-12]] / 8
+| align="right" |$5,756,644 {{nowrap|(year 1)}}
+----$6,044,477 {{nowrap|(year 2)}}
+----$6,225,811 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2012-0163 2012-0163]
+|[https://www.regulations.gov/document/DOT-OST-2012-0163-0286 2025-03-23]
+|{{dts|2028|Mar|31|format=mdy}}
+|-
+|[[New York (state)|NY]]
+|[[Ogdensburg, New York|Ogdensburg]]
+|[[Ogdensburg International Airport]]
+|[[Washington-Dulles]] (IAD)
+|[[Breeze Airways]]
+|[[Airbus A220]] / 137
+| align="right" |$4,996,757 {{nowrap|(year 1)}}
+----$5,196,627 {{nowrap|(year 2)}}
+----$5,404,492 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2842 1997-2842]
+|[https://www.regulations.gov/document/DOT-OST-1997-2842-0623 2026-7-9]
+|{{dts|2029|Sep|30|format=mdy}}
+|-
+|[[New York (state)|NY]]
+|[[Saranac Lake, New York|Saranac Lake]] / [[Lake Placid, New York|Lake Placid]]
+|[[Adirondack Regional Airport]]
+|[[Logan International Airport|Boston]] (BOS)
+----[[New York-JFK]] (JFK)
+|[[Hyannis Air Service]] d.b.a. [[Cape Air]]
+|[[Cessna 402C]] / 8 or 9 ''or''
+----[[Tecnam P2012 Traveller]] / 8 or 9
+| align="right" |$4,496,758 {{nowrap|(year 1)}}
+----$4,744,080 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-8025 2000-8025]
+|[https://www.regulations.gov/document/DOT-OST-2000-8025-0438 2026-02-11]
+|{{dts|2028|Feb|29|format=mdy}}
+|-
+|[[New York (state)|NY]]
+|[[Watertown, New York|Watertown]]
+|[[Watertown International Airport]]
+|[[Philadelphia International Airport|Philadelphia]] (PHL)
+|[[American Airlines Group]] (as [[American Eagle (airline brand)|American Eagle]])
+|[[Embraer ERJ family|Embraer ERJ-145]] / 50
+| align="right" |$4,370,897 {{nowrap|(year 1)}}
+----$4,589,442 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-2013-0188 2013-0188]
+|[https://www.regulations.gov/document/DOT-OST-2013-0188-0049 2025-09-22]
+|{{dts|2028|Jan|31|format=mdy}}
+|-
+|[[Oregon|OR]]
+|[[Pendleton, Oregon|Pendleton]]
+|[[Eastern Oregon Regional Airport]]
+|[[Portland International Airport|Portland]] (PDX)
+|[[Boutique Air]]
+|[[Pilatus PC-12]] / 8 or 9
+| align="right" |$4,794,536 (year 1)
+----$5,130,153 (year 2)
+----$5,386,661 (year 3)
+----$5,655,994 (year 4)
+|[https://www.regulations.gov/docket/DOT-OST-2004-19934 2004-19934]
+|[https://www.regulations.gov/document/DOT-OST-2004-19934-0327 2026-05-16]
+|{{dts|2030|May|31|format=mdy}}
+|-
+|[[Pennsylvania|PA]]
+|[[Bradford, Pennsylvania|Bradford]]
+|[[Bradford Regional Airport]]
+|[[Pittsburgh International Airport|Pittsburgh]] (PIT)
+----[[Washington-Dulles]] (IAD)
+|[[Southern Airways Express]]
+|[[Cessna 208 Caravan]] / 9
+| align="right" |$2,888,123 (year 1)
+----$2,960,326 (year 2)
+----$3,034,334 (year 3)
+----$3,110,192 (year 4)
+|[https://www.regulations.gov/docket/DOT-OST-2003-14528 2003-14528]
+|[https://www.regulations.gov/document/DOT-OST-2003-14528-0199 2022-09-18]
+|{{dts|2026|Oct|31|format=mdy}}
+|-
+|[[Pennsylvania|PA]]
+|[[DuBois, Pennsylvania|DuBois]]
+|[[DuBois Regional Airport]]
+|[[Pittsburgh International Airport|Pittsburgh]] (PIT)
+----[[Washington-Dulles]] (IAD)
+|[[Southern Airways Express]]
+|[[Cessna 208 Caravan]] / 9
+| align="right" |$5,145,108 {{nowrap|(year 1)}}
+----$5,273,736 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-2004-17617 2004-17617]
+|[https://www.regulations.gov/document/DOT-OST-2004-17617-0207 2024-12-05]
+|{{dts|2026|Oct|31|format=mdy}}
+|-
+|[[Pennsylvania|PA]]
+|[[Johnstown, Pennsylvania|Johnstown]]
+|[[Johnstown–Cambria County Airport]]
+|[[Chicago-O'Hare]] (ORD)
+----[[Washington-Dulles]] (IAD)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,673,281 {{nowrap|(year 1)}}
+----$5,843,480 {{nowrap|(year 2)}}
+----$6,018,784 {{nowrap|(year 3)}}
+----$6,199,384 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2002-11451 2002-11451]
+|[https://www.regulations.gov/document/DOT-OST-2002-11451-0215 2025-08-05]
+|{{dts|2029|Oct|31|format=mdy}}
+|-
+|[[Pennsylvania|PA]]
+|[[Lancaster, Pennsylvania|Lancaster]]
+|[[Lancaster Airport (Pennsylvania)|Lancaster Airport]]
+|[[Chicago-O'Hare]] (ORD)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,173,875 {{nowrap|(year 1)}}
+----$5,329,091 {{nowrap|(year 2)}}
+----$5,488,964 {{nowrap|(year 3)}}
+----$5,653,633 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2002-11450 2002-11450]
+|[https://www.regulations.gov/document/DOT-OST-2002-11450-0194 2026-01-18]
+|{{dts|2029|Dec|31|format=mdy}}
+|-
+|[[Puerto Rico|PR]]
+|[[Mayagüez]]
+|[[Eugenio María de Hostos Airport]]
+|[[Luis Muñoz Marín International Airport|San Juan]] (SJU)
+|[[Hyannis Air Service]] d.b.a. [[Cape Air]]
+|[[Cessna 402C]] - 8 or 9
+----[[Britten-Norman Islander]] - 8 or 9
+----[[Tecnam P2012 Traveller]] - 8 or 9
+| align="right" |$2,030,765 {{nowrap|(year 1)}}
+----$2,142,458 {{nowrap|(year 2)}}
+----$2,260,293 {{nowrap|(year 3)}}
+----$2,384,609 {{nowrap|(year 4)}}
+----$2,515,762 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-2004-19622 2004-19622]
+|[https://www.regulations.gov/document/DOT-OST-2004-19622-0082 2026-02-10]
+|{{dts|2031|Apr|30|format=mdy}}
+|-
+|[[South Dakota|SD]]
+|[[Aberdeen, South Dakota|Aberdeen]]
+|[[Aberdeen Regional Airport]]
+|[[Minneapolis–Saint Paul International Airport|Minneapolis/Saint Paul]] (MSP)
+|[[SkyWest Airlines]] (as [[Delta Connection]])
+|[[Bombardier CRJ700 series|Bombardier CRJ550]] / 50 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ700]] / 65 or 69 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ900]] / 76
+| align="right" |$5,097,827 {{nowrap|(year 1)}}
+----$5,352,718 {{nowrap|(year 2)}}
+----$5,620,354 {{nowrap|(year 3)}}
+----$5,901,372 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2011-0137 2011-0137]
+|[https://www.regulations.gov/document/DOT-OST-2011-0134-0064 2025-01-08]
+|{{dts|2029|Feb|28|format=mdy}}
+|-
+|[[South Dakota|SD]]
+|[[Pierre, South Dakota|Pierre]]
+|[[Pierre Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,481,736 {{nowrap|(year 1)}}
+----$5,646,188 {{nowrap|(year 2)}}
+----$5,815,573 {{nowrap|(year 3)}}
+----$5,990,041 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2011-0138 2011-0138]
+|[https://www.regulations.gov/document/DOT-OST-2011-0138-0150 2025-04-01]
+|{{dts|2029|May|31|format=mdy}}
+|-
+|[[South Dakota|SD]]
+|[[Watertown, South Dakota|Watertown]]
+|[[Watertown Regional Airport]]
+|[[Chicago-O'Hare]] (ORD)
+----[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$6,301,661 {{nowrap|(year 1)}}
+----$6,490,711 {{nowrap|(year 2)}}
+----$6,685,433 {{nowrap|(year 3)}}
+----$6,885,996 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2001-10644 2001-10644]
+|[https://www.regulations.gov/document/DOT-OST-2011-0138-0150 2025-04-01]
+|{{dts|2029|May|31|format=mdy}}
+|-
+|[[Tennessee|TN]]
+|[[Jackson, Tennessee|Jackson]]
+|[[Jackson Regional Airport]]
+|[[Hartsfield–Jackson Atlanta International Airport|Atlanta]] (ATL)
+----[[Chicago–O'Hare]] (ORD)
+|[[Key Lime Air]] d.b.a. [[Denver Air Connection]]
+|[[Dornier 328JET]] / 30 ''or''
+----[[Embraer ERJ family|Embraer ERJ-145]] / 50
+| align="right" |$7,954,117 {{nowrap|(year 1)}}
+----$8,510,905 {{nowrap|(year 2)}}
+----$9,106,668 {{nowrap|(year 3)}}
+----$9,744,135 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-7857 2000-7857]
+|[https://www.regulations.gov/document/DOT-OST-2000-7857-0313 2024-08-04]
+|{{dts|2028|Nov|30|format=mdy}}
+|-
+|[[Texas|TX]]
+|[[Victoria, Texas|Victoria]]
+|[[Victoria Regional Airport]]
+|[[Houston-Intercontinental]] (IAH)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,956,029 {{nowrap|(year 1)}}
+----$6,372,951 {{nowrap|(year 2)}}
+----$6,819,058 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2005-20454 2005-20454]
+|[https://www.regulations.gov/document/DOT-OST-2005-20454-0174 2024-01-13]
+|{{dts|2027|Feb|28|format=mdy}}
+|-
+|[[Utah|UT]]
+|[[Cedar City]]
+|[[Cedar City Regional Airport]]
+|[[Salt Lake City International Airport|Salt Lake City]] (SLC)
+|[[SkyWest Airlines]] (as [[Delta Connection]])
+|[[Bombardier CRJ700 series|Bombardier CRJ550]] / 50
+| align="right" |$6,426,743 {{nowrap|(year 1)}}
+----$6,876,615 {{nowrap|(year 2)}}
+----$7,357,979 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2003-16395 2003-16395]
+|[https://www.regulations.gov/document/DOT-OST-2003-16395-0112 2024-12-06]
+|{{dts|2027|Dec|31|format=mdy}}
+|-
+|[[Utah|UT]]
+|[[Moab, Utah|Moab]]
+|[[Canyonlands Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+----[[Salt Lake City International Airport|Salt Lake City]] (SLC)
+|[[SkyWest Airlines]] (as  [[Delta Connection]] and[[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+''or'' [[Bombardier CRJ700 series|Bombardier CRJ550]] / 50
+| align="right" |$5,424,337 {{nowrap|(year 1)}}
+----$5,587,068 {{nowrap|(year 2)}}
+----$5,754,680 {{nowrap|(year 3)}}
+----$5,927,320 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2827 1997-2827]
+|[https://www.regulations.gov/document/DOT-OST-1997-2827-0242 2026-06-13]
+|{{dts|2030|Sep|30|format=mdy}}
+|-
+|[[Utah|UT]]
+|[[Vernal, Utah|Vernal]]
+|[[Vernal Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+----[[Phoenix Sky Harbor International Airport|Phoenix]] (PHX)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Embraer ERJ-135]] ''or'' [[ERJ 145|145]] / 30
+| align="right" |$5,447,040 {{nowrap|(year 1)}}
+----$5,719,392 {{nowrap|(year 2)}}
+----$6,005,362 {{nowrap|(year 3)}}
+----$6,305,630 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2706 1997-2706]
+|[https://www.regulations.gov/document/DOT-OST-1997-2706-0379 2026-07-10]
+|{{dts|2030|Sep|30|format=mdy}}
+|-
+|[[Vermont|VT]]
+|[[Rutland (city), Vermont|Rutland]]
+|[[Rutland–Southern Vermont Regional Airport]]
+|[[Logan International Airport|Boston]] (BOS)
+|[[Hyannis Air Service]] d.b.a. [[Cape Air]]
+|[[Cessna 402C]] / 9 ''or''
+----[[Tecnam P2012 Traveller]] / 9
+| align="right" |$3,369,473 {{nowrap|(year 1)}}
+----$3,554,794 {{nowrap|(year 2)}}
+----$3,750,308 {{nowrap|(year 3)}}
+----$3,956,575 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2005-21681 2005-21681]
+|[https://www.regulations.gov/document/DOT-OST-2005-21681-0076 2023-08-14]
+|{{dts|2027|Oct|31|format=mdy}}
+|-
+|[[Virginia|VA]]
+|[[Staunton, Virginia|Staunton]]
+|[[Shenandoah Valley Regional Airport]]
+|[[Charlotte Douglas International Airport|Charlotte]] (CLT)
+----[[Chicago-O'Hare]] (ORD)
+|[[SkyWest Airlines]] (as [[American Eagle (airline brand)|American Eagle]])
+|[[CRJ200|Bombardier CRJ200]] / 50 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ700]] / 65 ''or''
+----[[CRJ900|Bombardier CRJ900]] / 76
+| align="right" |$6,020,730 {{nowrap|(year 1)}}
+----$6,201,352 {{nowrap|(year 2)}}
+----$6,387,392 {{nowrap|(year 3)}}
+----$6,579,014 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2002-11378 2002-11378]
+|[https://www.regulations.gov/document/DOT-OST-2002-11378-0151 2025-09-14]
+|{{dts|2029|Oct|31|format=mdy}}
+|-
+|[[Wisconsin|WI]]
+|[[Eau Claire, Wisconsin|Eau Claire]]
+|[[Chippewa Valley Regional Airport]]
+|[[Chicago-O'Hare]] (ORD)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,906,038 {{nowrap|(year 1)}}
+----$6,319,461 {{nowrap|(year 2)}}
+----$6,761,823 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2009-0306 2009-0306]
+|[https://www.regulations.gov/document/DOT-OST-2009-0306-0075 2024-09-05]
+|{{dts|2027|Nov|30|format=mdy}}
+|-
+|[[Wisconsin|WI]]
+|[[Rhinelander, Wisconsin|Rhinelander]]
+|[[Rhinelander–Oneida County Airport]]
+|[[Minneapolis–Saint Paul International Airport|Minneapolis/Saint Paul]] (MSP)
+|[[SkyWest Airlines]] (as [[Delta Connection]])
+|[[Bombardier CRJ700 series|Bombardier CRJ550]] / 50
+| align="right" |$4,755,240 {{nowrap|(year 1)}}
+----$4,897,897 {{nowrap|(year 2)}}
+----$5,044,834 {{nowrap|(year 3)}}
+----$5,447,086 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2011-0109 2011-01-09]
+|[https://www.regulations.gov/document/DOT-OST-1999-5175-0192 2026-01-15]
+|{{dts|2030|Jan|31|format=mdy}}
+|-
+|[[WV]]
+|[[Clarksburg, West Virginia|Clarksburg]] / [[Fairmont, West Virginia|Fairmont]]
+|[[North Central West Virginia Airport]]
+|[[Chicago-O'Hare]] (ORD)
+----[[Washington-Dulles]] (IAD)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$4,590,084 {{nowrap|(year 1)}}
+----$4,727,787 {{nowrap|(year 2)}}
+----$4,869,621 {{nowrap|(year 3)}}
+----$5,015,709 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2005-20736 2005-20736]
+|[https://www.regulations.gov/document/DOT-OST-2005-20736-0204 2025-11-13]
+|{{dts|2029|Nov|30|format=mdy}}
+|-
+|[[WV]]
+|[[Lewisburg, West Virginia|Lewisburg]]
+|[[Greenbrier Valley Airport]]
+|[[Charlotte Douglas International Airport|Charlotte]] (CLT)
+----[[Chicago-O'Hare]] (ORD)
+|[[SkyWest Airlines]] (as [[American Eagle (airline brand)|American Eagle]])
+|[[CRJ200|Bombardier CRJ200]] / 50 ''or''
+----[[Bombardier CRJ700 series|Bombardier CRJ700]] / 65 ''or''
+----[[CRJ900|Bombardier CRJ900]] / 76
+| align="right" |$6,042,750 {{nowrap|(year 1)}}
+----$6,224,032 {{nowrap|(year 2)}}
+----$6,410,753 {{nowrap|(year 3)}}
+----$6,603,076 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2003-15553 2003-15553]
+|[https://www.regulations.gov/document/DOT-OST-2003-15553-0218 2025-09-14]
+|{{dts|2029|Oct|31|format=mdy}}
+|-
+|[[WV]]
+|[[Morgantown, West Virginia|Morgantown]]
+|[[Morgantown Municipal Airport]]
+|[[Chicago-O'Hare]] (ORD)
+----[[Washington-Dulles]] (IAD)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,992,164 {{nowrap|(year 1)}}
+----$6,411,615 {{nowrap|(year 2)}}
+----$6,860,428 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2005-20735 2005-20735]
+|[https://www.regulations.gov/document/DOT-OST-2005-20735-0174 2024-09-18]
+|{{dts|2027|Oct|31|format=mdy}}
+|-
+|[[WV]]
+|[[Parkersburg, WV]] / [[Marietta, OH]]
+|[[Mid-Ohio Valley Regional Airport]]
+|[[Charlotte Douglas International Airport|Charlotte]] (CLT)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Embraer ERJ-135]] / 30
+| align="right" |$5,784,370 {{nowrap|(year 1)}}
+----$6,073,588 {{nowrap|(year 2)}}
+----$6,377,268 {{nowrap|(year 3)}}
+----$6,696,131 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2005-20734 2005-20734]
+|[https://www.regulations.gov/document/DOT-OST-2005-20734-0268 2026-05-13]
+|{{dts|2030|Apr|30|format=mdy}}
+|-
+|[[Wyoming|WY]]
+|[[Cody, Wyoming|Cody]]
+|[[Yellowstone Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN) - ''Seasonal''
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$3,461,368 {{nowrap|(year 1)}}
+----$3,703,664 {{nowrap|(year 2)}}
+----$3,962,920 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2011-0121 2011-0121]
+|[https://www.regulations.gov/document/DOT-OST-2011-0121-0093 2024-05-12]
+|{{dts|2027|May|31|format=mdy}}
+|-
+|[[Wyoming|WY]]
+|[[Laramie]]
+|[[Laramie Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[SkyWest Airlines]] (as [[United Express]])
+|[[Bombardier CRJ100/200|Bombardier CRJ200]] / 50
+| align="right" |$5,052,740 {{nowrap|(year 1)}}
+----$5,406,432 {{nowrap|(year 2)}}
+----$5,784,882 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2958 1997-2958]
+|[https://www.regulations.gov/document/DOT-OST-1997-2958-0120 2024-08-14]
+|{{dts|2027|Sep|30|format=mdy}}
+|}
+
+==== Alaska ====
+{| class="wikitable sortable"
+!Community
+!Airport
+!Destinations
+!Carrier
+!Aircraft
+!Annual
+subsidy
+!Docket
+!Order
+!Expires
+|-
+|[[Adak, Alaska|Adak]]
+|[[Adak Airport]]
+|[[Ted Stevens Anchorage International Airport|Anchorage]] (ANC)
+|[[Alaska Airlines]]
+|[[Boeing 737 Next Generation|Boeing 737-700]] / 124
+| align="right" |$3,613,465 (year 1)
+----$3,875,430 (year 2)
+|[https://www.regulations.gov/docket/DOT-OST-2000-8556 2000-8556]
+|[https://www.regulations.gov/document/DOT-OST-2000-8556-0284 2025-08-01]
+|{{dts|2027|Sep|30|format=mdy}}
+|-
+|[[Akutan, Alaska|Akutan]]
+|Grant Aviation [[Akutan Airport]]
+----Maritime Helicopters
+[[Akutan Seaplane Base|Akutan Seplane Base]]
+|Grant Aviation [[Unalaska Airport|Unalaska/Dutch Harbor]] (DUT)
+----Maritime Helicopters
+[[Akun Island]] (7AK)
+|[[Grant Aviation]]
+----Maritime Helicopters
+|Grant Aviation [[Beechcraft King Air 200]] / 9 ''or''
+----[[Piper Navajo]] / 9
+----Maritime Helicopters
+[[Bell 206 Long Ranger|Bell 206 Long Ranger 4]] / 6
+| align="right" |Grant Aviation $1,828,640 {{nowrap|(year 1)}}
+----$1,933,518 {{nowrap|(year 2)}}
+----$2,043,909 {{nowrap|(year 3)}}
+----Maritime Helicopters $1,613,950 (year 1)
+----$1,692,502 (year 2)
+----$1,777,652 (year 3)
+|[https://www.regulations.gov/docket/DOT-OST-2000-7068 2000-7068]
+|[https://www.regulations.gov/document/DOT-OST-2000-7068-0121 2026-06-20]
+|{{dts|2029|Jun|30|format=mdy}}
+|-
+|[[Alitak]]
+|[[Alitak Seaplane Base]]
+|[[Kodiak Airport|Kodiak]] (ADQ)'''*'''
+|Redemption Inc. d.b.a.Island Air Service
+|[[Cessna 206]] / 5 ''or''
+----[[De Havilland Beaver|De Havilland DHC-2 Beaver]] / 6
+| align="right" |20% of $830,367 {{nowrap|(year 1)}}
+----$861,052 {{nowrap|(year 2)}}
+----$892,850 {{nowrap|(year 3)}}
+----$925,805 {{nowrap|(year 4)}}
+----$959,960 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-6945 2000-6945]
+|[https://www.regulations.gov/document/DOT-OST-2000-6945-0180 2025-10-08]
+|{{dts|2030|Oct|31|format=mdy}}
+|-
+|[[Amook Bay, Alaska|Amook Bay]]
+|[[Amook Bay Seaplane Base]]
+|[[Kodiak Airport|Kodiak]] (ADQ)*
+|Redemption Inc. d.b.a.Island Air Service
+|[[Cessna 206]] / 5 ''or''
+----[[De Havilland Beaver|De Havilland DHC-2 Beaver]] / 6
+| align="right" |2.5% of $830,367 {{nowrap|(year 1)}}
+----$861,052 {{nowrap|(year 2)}}
+----$892,850 {{nowrap|(year 3)}}
+----$925,805 {{nowrap|(year 4)}}
+----$959,960 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-6945 2000-6945]
+|[https://www.regulations.gov/document/DOT-OST-2000-6945-0180 2025-10-08]
+|{{dts|2030|Oct|31|format=mdy}}
+|-
+|[[Angoon]]
+|[[Angoon Seaplane Base]]
+|[[Juneau International Airport|Juneau]] (JNU)
+|Alaska Seaplanes
+|[[Cessna 208 Caravan]] / 9
+----[[Cessna 206]] / 4
+----[[de Havilland Beaver]] / 6
+| align="right" |$142,843 {{nowrap|(year 1)}}
+----$221,313 {{nowrap|(year 2)}}
+----$319,097 {{nowrap|(year 3)}}
+----$440,619 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2006-25542 2006-25542]
+|[https://www.regulations.gov/document/DOT-OST-2006-25542-0067 2022-12-11]
+|{{dts|2027|Jan|31|format=mdy}}
+|-
+|[[Atka, Alaska|Atka]]
+|[[Atka Airport]]
+|[[Unalaska Airport|Unalaska/Dutch Harbor]] (DUT)
+|[[Grant Aviation]]
+|[[Beechcraft King Air]] / 9
+| align="right" |$2,328,111 {{nowrap|(year 1)}}
+----$2,458,764 {{nowrap|(year 2)}}
+----$2,596,235 (year 3)
+|[https://www.regulations.gov/docket/DOT-OST-1995-363 1995-363]
+|[https://www.regulations.gov/document/DOT-OST-1995-363-0141 2025-10-05]
+|{{dts|2028|Sep|30|format=mdy}}
+|-
+|[[Central, Alaska|Central]]
+|[[Central Airport]]
+|[[Fairbanks International Airport|Fairbanks]] (FAI)
+----[[Circle City Airport|Circle]] (CRC)
+|[[Warbelow's Air Ventures]]
+|[[Piper Navajo]] / 8
+| align="right" |$256,801
+|[https://www.regulations.gov/docket/DOT-OST-1998-3621 1998-3621]
+|[https://www.regulations.gov/document/DOT-OST-1998-3621-0100 2025-11-10]
+|{{dts|2027|Nov|30|format=mdy}}
+|-
+|[[Chisana]]
+|[[Chisana Airport]]
+|[[Tok Junction Airport|Tok]] (TKJ)
+|40-Mile Air
+|[[Cessna 185]] / 3 ''or''
+----[[Cessna 206|Cessna 206 and 207]] / 4
+| align="right" |$229,880
+|[https://www.regulations.gov/docket/DOT-OST-1998-4574 1998-4574]
+|[https://www.regulations.gov/document/DOT-OST-1998-4574-0161 2025-06-08]
+|{{dts|2027|May|31|format=mdy}}
+|-
+|[[Circle, Alaska|Circle]]
+|[[Circle City Airport]]
+|[[Fairbanks International Airport|Fairbanks]] (FAI)
+----[[Central Airport|Central]] (CEM)
+|[[Warbelow's Air Ventures]]
+|[[Piper Navajo]] / 8
+| align="right" |$256,801
+|[https://www.regulations.gov/docket/DOT-OST-1998-3621 1998-3621]
+|[https://www.regulations.gov/document/DOT-OST-1998-3621-0100 2025-11-10]
+|{{dts|2027|Nov|30|format=mdy}}
+|-
+|[[Cordova, Alaska|Cordova]]
+|[[Merle K. (Mudhole) Smith Airport]]
+|[[Ted Stevens Anchorage International Airport|Anchorage]] (ANC)
+----[[Juneau International Airport|Juneau]] (JNU)
+|[[Alaska Airlines]]
+|[[Boeing 737 Next Generation|Boeing 737-700]] / 124
+| align="right" |$5,718,676 (''passenger'')
+----$27,600 (''freighter'')
+|[https://www.regulations.gov/docket/DOT-OST-1998-4899 1998-4899]
+|[https://www.regulations.gov/document/DOT-OST-1998-4899-0331 2025-03-16]
+|{{dts|2027|Apr|30|format=mdy}}
+|-
+|[[Diomede, Alaska|Diomede]]
+|[[Diomede Heliport]]
+|[[Nome Airport|Nome]] (OME)
+|Pathfinder Aviation
+|[[Bell 212]] / 9
+| align="right" |$1,081,600 {{nowrap|(year 1)}}
+----$1,135,680 {{nowrap|(year 2)}}
+----$1,192,464 {{nowrap|(year 3)}}
+----$1,252,096 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2009-0260 2009-0260]
+|[https://www.regulations.gov/document/DOT-OST-2020-0020-0023 2026-07-11]
+|{{dts|2030|Jun|30|format=mdy}}
+|-
+|[[Elfin Cove]]
+|[[Elfin Cove Seaplane Base]]
+|[[Juneau International Airport|Juneau]] (JNU)
+|Alaska Seaplanes
+|[[Cessna 208 Caravan]] / 9
+----[[Cessna 206]] / 4
+----[[de Havilland Beaver]] / 6
+| align="right" |$329,352 {{nowrap|(year 1)}}
+----$388,744 {{nowrap|(year 2)}}
+----$460,787 {{nowrap|(year 3)}}
+----$548,306 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2002-11586 2002-11586]
+|[https://www.regulations.gov/document/DOT-OST-2006-25542-0067 2022-12-11]
+|{{dts|2027|Jan|31|format=mdy}}
+|-
+|[[Excursion Inlet]]
+|[[Excursion Inlet Seaplane Base]]
+|[[Juneau International Airport|Juneau]] (JNU)
+|Ward Air
+|Ward Air [[Cessna 206]] / 3
+----[[Cessna 206|Cessna 207]] / 4
+| align="right" |$54,308 {{nowrap|(year 1)}}
+----$60,288 {{nowrap|(year 2)}}
+----$67,578 {{nowrap|(year 3)}}
+----$78,388 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2002-12014 2002-12014]
+|[https://www.regulations.gov/document/DOT-OST-2002-12014-0095 2026-08-09]
+|{{dts|2030|Sep|30|format=mdy}}
+|-
+|[[Gulkana, Alaska|Gulkana]]
+|[[Gulkana Airport]]
+|[[Ted Stevens Anchorage International Airport|Anchorage]] (ANC)
+|Reeve Air Alaska
+|[[Beechcraft King Air 200]] / 9
+| align="right" |$424,775 {{nowrap|(year 1)}}
+----$450,261 {{nowrap|(year 2)}}
+----$477,277 {{nowrap|(year 3)}}
+----$505,913 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1995-492 1995-492]
+|[https://www.regulations.gov/document/DOT-OST-1995-492-0132 2022-02-15]
+|{{dts|2029|Jan|31|format=mdy}}
+|-
+|[[Gustavus, Alaska|Gustavus]]
+|[[Gustavus Airport]]
+|[[Juneau International Airport|Juneau]] (JNU) - ''Seasonal''
+|[[Alaska Airlines]]
+|[[Boeing 737 Next Generation|Boeing 737-700]] / 124
+| align="right" |$506,894
+|[https://www.regulations.gov/docket/DOT-OST-1998-4899 1998-4899]
+|[https://www.regulations.gov/document/DOT-OST-1998-4899-0331 2025-03-16]
+|{{dts|2027|Apr|30|format=mdy}}
+|-
+|[[Healy Lake]]
+|[[Healy Lake Airport]]
+|[[Fairbanks International Airport|Fairbanks]] (FAI)
+|[[Wright Air Service]]
+|[[Cessna 206]] / 5 ''or''
+----[[Cessna 208 Caravan]] / 9
+| align="right" |$240,860
+|[https://www.regulations.gov/docket/DOT-OST-1998-3546 1998-3546]
+|[https://www.regulations.gov/document/DOT-OST-1998-3546-0071 2024-08-19]
+|{{dts|2028|Aug|31|format=mdy}}
+|-
+|[[Hydaburg]]
+|[[Hydaburg Seaplane Base]]
+|[[Ketchikan Harbor Seaplane Base|Ketchikan Harbor]] (WFB)
+|[[Taquan Air]]
+|[[de Havilland Beaver]] / 6 ''or''
+----[[de Havilland Otter]] / 7
+| align="right" |$309,441 {{nowrap|(year 1)}}
+----$341,029 {{nowrap|(year 2)}}
+----$374,110 {{nowrap|(year 3)}}
+----$411,623 {{nowrap|(year 4)}}
+----$450,968 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-1999-6245 1999-6245]
+|[https://www.regulations.gov/document/DOT-OST-1999-6245-0078 2025-11-11]
+|{{dts|2030|Oct|31|format=mdy}}
+|-
+|[[Kake, Alaska|Kake]]
+|[[Kake Seaplane Base]]
+|[[Juneau International Airport|Juneau]] (JNU)
+|Kalinin Aviation LLC d.b.a. Alaska Seaplanes
+|[[Cessna 208 Caravan]] / 9
+----[[Pilatus PC-12]] / 9
+| align="right" |$958,621 {{nowrap|(year 1)}}
+----$1,075,887 {{nowrap|(year 2)}}
+----$1,203,649 {{nowrap|(year 3)}}
+----$1,343,575 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2008-0217 2008-0217]
+|[https://www.regulations.gov/document/DOT-OST-2002-12014-0095 2026-08-09]
+|{{dts|2030|Sep|30|format=mdy}}
+|-
+|[[Kitoi Bay, Alaska|Kitoi Bay]]
+|[[Kitoi Bay Seaplane Base]]
+|[[Kodiak Airport|Kodiak]] (ADQ)
+|Redemption Inc. d.b.a.Island Air Service
+|[[Cessna 206]] / 5 ''or''
+----[[De Havilland Beaver|De Havilland DHC-2 Beaver]] / 6
+| align="right" |2.5% of $830,367 {{nowrap|(year 1)}}
+----$861,052 {{nowrap|(year 2)}}
+----$892,850 {{nowrap|(year 3)}}
+----$925,805 {{nowrap|(year 4)}}
+----$959,960 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-6945 2000-6945]
+|[https://www.regulations.gov/document/DOT-OST-2000-6945-0180 2025-10-08]
+|{{dts|2030|Oct|31|format=mdy}}
+|-
+|[[Lake Minchumina]]
+|[[Minchumina Airport]]
+|[[Fairbanks International Airport|Fairbanks]] (FAI)
+|[[Wright Air Service]]
+|[[Cessna 208 Caravan]] / 9 ''or''
+----[[Cessna 206]] / 4
+| align="right" |$213,600
+|[https://www.regulations.gov/docket/DOT-OST-2008-0237 2008-0237]
+|[https://www.regulations.gov/document/DOT-OST-2008-0237-0085 2022-11-14]
+|{{dts|2026|Oct|31|format=mdy}}
+|-
+|[[Manley Hot Springs]]
+|[[Manley Hot Springs Airport]]
+|[[Fairbanks International Airport|Fairbanks]] (FAI)
+|[[Wright Air Service]]
+|[[Cessna 208 Caravan]] / 9
+| align="right" |$124,300
+|[https://www.regulations.gov/docket/DOT-OST-2004-17563 2004-17563]
+|[https://www.regulations.gov/document/DOT-OST-2004-17563-0104 2026-09-03]
+|{{dts|2028|Aug|31|format=mdy}}
+|-
+|[[May Creek, Alaska|May Creek]]
+|[[May Creek Airport]]
+|[[Gulkana Airport|Gulkana]] (GKN)
+|Copper Valley Air Service
+|[[Cessna 185]] / 3 (Winter)
+----[[Cessna 206]] / 5 (Summer)
+| align="right" |$512,147 {{nowrap|(year 1)}}
+----$542,876 {{nowrap|(year 2)}}
+----$575,448 {{nowrap|(year 3)}}
+----$609,975 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1995-492 1995-492]
+|[https://www.regulations.gov/document/DOT-OST-1995-492-0132 2025-02-15]
+|{{dts|2029|Jan|31|format=mdy}}
+|-
+|[[McCarthy, Alaska|McCarthy]]
+|[[McCarthy Airport]]
+|[[Gulkana Airport|Gulkana]] (GKN)
+|Copper Valley Air Service
+|[[Cessna 185]] / 3 (Winter)
+----[[Cessna 206]] / 5 (Summer)
+| align="right" |$512,147 {{nowrap|(year 1)}}
+----$542,876 {{nowrap|(year 2)}}
+----$575,448 {{nowrap|(year 3)}}
+----$609,975 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1995-492 1995-492]
+|[https://www.regulations.gov/document/DOT-OST-1995-492-0132 2025-02-15]
+|{{dts|2029|Jan|31|format=mdy}}
+|-
+|[[McGrath, Alaska|McGrath]]
+|[[McGrath Airport]]
+|[[Merrill Field|Anchorage-Merrill Field]] (MRI)
+|[[Alaska Air Transit]]
+|[[Pilatus PC-12]] / 9
+| align="right" |$563,895 {{nowrap|(year 1)}}
+----$585,786 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-2017-0108 2017-0108]
+|[https://www.regulations.gov/document/DOT-OST-2017-0108-0163 2024-08-18]
+|{{dts|2026|Nov|30|format=mdy}}
+|-
+|[[Minto, Alaska|Minto]]
+|[[Minto Al Wright Airport]]
+|[[Fairbanks International Airport|Fairbanks]] (FAI)
+|[[Wright Air Service]]
+|[[Cessna 208 Caravan]] / 9
+| align="right" |$124,300
+|[https://www.regulations.gov/docket/DOT-OST-2004-17563 2004-17563]
+|[https://www.regulations.gov/document/DOT-OST-2004-17563-0104 2026-09-03]
+|{{dts|2028|Aug|31|format=mdy}}
+|-
+|[[Moser Bay, Alaska|Moser Bay]]
+|[[Moser Bay Seaplane Base]]
+|[[Kodiak Airport|Kodiak]] (ADQ)*
+|Redemption Inc. d.b.a.Island Air Service
+|[[Cessna 206]] / 5 ''or''
+----[[De Havilland Beaver|De Havilland DHC-2 Beaver]] / 6
+| align="right" |10% of $830,367 {{nowrap|(year 1)}}
+----$861,052 {{nowrap|(year 2)}}
+----$892,850 {{nowrap|(year 3)}}
+----$925,805 {{nowrap|(year 4)}}
+----$959,960 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-6945 2000-6945]
+|[https://www.regulations.gov/document/DOT-OST-2000-6945-0180 2025-10-08]
+|{{dts|2030|Oct|31|format=mdy}}
+|-
+|[[Nikolski, Alaska|Nikolski]]
+|[[Nikolski Air Station]]
+|[[Unalaska Airport|Unalaska/Dutch Harbor]] (DUT)
+|[[Grant Aviation]]
+|[[Beechcraft King Air]] / 9 ''or''
+----[[Piper Navajo]] / 9
+| align="right" |$521,893 {{nowrap|(year 1)}}
+----$554,697 {{nowrap|(year 2)}}
+----$589,275 (year 3)
+|[https://www.regulations.gov/docket/DOT-OST-1995-363 1995-363]
+|[https://www.regulations.gov/document/DOT-OST-1995-363-0141 2025-10-05]
+|{{dts|2029|Sep|30|format=mdy}}
+|-
+|[[Olga Bay, Alaska|Olga Bay]]
+|[[Olga Bay Seaplane Base]]
+|[[Kodiak Airport|Kodiak]] (ADQ)*
+|Redemption Inc. d.b.a.Island Air Service
+|[[Cessna 206]] / 5 ''or''
+----[[De Havilland Beaver|De Havilland DHC-2 Beaver]] / 6
+| align="right" |10% of $830,367 {{nowrap|(year 1)}}
+----$861,052 {{nowrap|(year 2)}}
+----$892,850 {{nowrap|(year 3)}}
+----$925,805 {{nowrap|(year 4)}}
+----$959,960 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-6945 2000-6945]
+|[https://www.regulations.gov/document/DOT-OST-2000-6945-0180 2025-10-08]
+|{{dts|2030|Oct|31|format=mdy}}
+|-
+|[[Pelican, Alaska|Pelican]]
+|[[Pelican Seaplane Base]]
+|[[Juneau International Airport|Juneau]] (JNU)
+|Alaska Seaplanes
+|[[Cessna 208 Caravan]] / 9
+----[[Cessna 206]] / 4
+----[[de Havilland Beaver]] / 6
+| align="right" |$578,820 {{nowrap|(year 1)}}
+----$700,936 {{nowrap|(year 2)}}
+----$853,751 {{nowrap|(year 3)}}
+----$1,040,497 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2002-11586 2002-11586]
+|[https://www.regulations.gov/document/DOT-OST-2006-25542-0067 2022-12-11]
+|{{dts|2027|Jan|31|format=mdy}}
+|-
+|[[Petersburg, Alaska|Petersburg]]
+|[[Petersburg James A. Johnson Airport]]
+|[[Juneau International Airport|Juneau]] (JNU)
+----[[Ketchikan International Airport|Ketchikan]] (KTN)
+----[[Seattle–Tacoma International Airport|Seattle]] (SEA) - ''Freighter''
+|[[Alaska Airlines]]
+|[[Boeing 737 Next Generation|Boeing 737-700]] / 124
+| align="right" |$2,395,607 (''passenger'')
+----$308,343 (''freighter'')
+|[https://www.regulations.gov/docket/DOT-OST-1998-4899 1998-4899]
+|[https://www.regulations.gov/document/DOT-OST-1998-4899-0331 2025-03-16]
+|{{dts|2027|Apr|30|format=mdy}}
+|-
+|[[Port Alexander]]
+|[[Port Alexander Seaplane Base]]
+|[[Sitka Seaplane Base|Sitka]] (SIT)
+|Harris Aircraft Services|Baranautica Air Service
+|[[Cessna 185]] / 3
+| align="right" |$148,000 {{nowrap|(year 1)}}
+----$151,700 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-1999-6244 1999-6244]
+|[https://www.regulations.gov/document/DOT-OST-1999-6244-0096 2025-10-06]
+|{{dts|2027|Sep|30|format=mdy}}
+|-
+|[[Port Bailey, Alaska|Port Bailey]]
+|[[Port Bailey Seaplane Base]]
+|[[Kodiak Airport|Kodiak]] (ADQ)*
+|Redemption Inc. d.b.a.Island Air Service
+|[[Cessna 206]] / 5 ''or''
+----[[De Havilland Beaver|De Havilland DHC-2 Beaver]] / 6
+| align="right" |5% of $830,367 {{nowrap|(year 1)}}
+----$861,052 {{nowrap|(year 2)}}
+----$892,850 {{nowrap|(year 3)}}
+----$925,805 {{nowrap|(year 4)}}
+----$959,960 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-6945 2000-6945]
+|[https://www.regulations.gov/document/DOT-OST-2000-6945-0180 2025-10-08]
+|{{dts|2030|Oct|31|format=mdy}}
+|-
+|[[Port Williams, Alaska|Port Williams]]
+|[[Port Williams Seaplane Base]]
+|[[Kodiak Airport|Kodiak]] (ADQ)*
+|Redemption Inc. d.b.a.Island Air Service
+|[[Cessna 206]] / 5 ''or''
+----[[De Havilland Beaver|De Havilland DHC-2 Beaver]] / 6
+| align="right" |5% of $830,367 {{nowrap|(year 1)}}
+----$861,052 {{nowrap|(year 2)}}
+----$892,850 {{nowrap|(year 3)}}
+----$925,805 {{nowrap|(year 4)}}
+----$959,960 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-6945 2000-6945]
+|[https://www.regulations.gov/document/DOT-OST-2000-6945-0180 2025-10-08]
+|{{dts|2030|Oct|31|format=mdy}}
+|-
+|[[St. George, Alaska|St. George]]
+|[[St. George Airport (Alaska)|St. George Airport]]
+|[[Unalaska Airport|Unalaska/Dutch Harbor]] (DUT)
+|[[Grant Aviation]]
+|[[Beechcraft King Air]] / 9
+| align="right" |$2,093,959 {{nowrap|(year 1)}}
+----$2,202,255 {{nowrap|(year 2)}}
+----$2,316,036 (year 3)
+|[https://www.regulations.gov/docket/DOT-OST-2017-0109 2017-0109]
+|[https://www.regulations.gov/document/DOT-OST-1995-363-0141 2025-10-05]
+|{{dts|2029|Sep|30|format=mdy}}
+|-
+|[[San Juan, Alaska|San Juan]] / [[Uganik, Alaska|Uganik]]
+|[[San Juan (Uganik) Seaplane Base]]
+|[[Kodiak Airport|Kodiak]] (ADQ)
+|Redemption Inc. d.b.a.Island Air Service
+|[[Cessna 206]] / 5 ''or''
+----[[De Havilland Beaver|De Havilland DHC-2 Beaver]] / 6
+| align="right" |10% of $830,367 {{nowrap|(year 1)}}
+----$861,052 {{nowrap|(year 2)}}
+----$892,850 {{nowrap|(year 3)}}
+----$925,805 {{nowrap|(year 4)}}
+----$959,960 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-6945 2000-6945]
+|[https://www.regulations.gov/document/DOT-OST-2000-6945-0180 2025-10-08]
+|{{dts|2030|Oct|31|format=mdy}}
+|-
+|[[Seal Bay, Alaska|Seal Bay]]
+|[[Seal Bay Seaplane Base]]
+|[[Kodiak Airport|Kodiak]] (ADQ)
+|Redemption Inc. d.b.a.Island Air Service
+|[[Cessna 206]] / 5 ''or''
+----[[De Havilland Beaver|De Havilland DHC-2 Beaver]] / 6
+| align="right" |10% of $830,367 {{nowrap|(year 1)}}
+----$861,052 {{nowrap|(year 2)}}
+----$892,850 {{nowrap|(year 3)}}
+----$925,805 {{nowrap|(year 4)}}
+----$959,960 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-6945 2000-6945]
+|[https://www.regulations.gov/document/DOT-OST-2000-6945-0180 2025-10-08]
+|{{dts|2030|Oct|31|format=mdy}}
+|-
+|[[Seward, Alaska|Seward]]
+|[[Seward Airport]]
+|[[Ted Stevens Anchorage International Airport|Anchorage]] (ANC)
+|Reeve Air Alaska d.b.a. Arctic Legacy Aviation
+|[[Beechcraft King Air]] / 9
+| align="right" |$778,647 {{nowrap|(year 1)}}
+----$792,516 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/document/DOT-OST-1997-2942-0011 2002-5-17]
+|[https://www.regulations.gov/document/DOT-OST-1997-2942-0122 2026-01-21]
+|{{dts|2028|Feb|29|format=mdy}}
+|-
+|[[Tatitlek]]
+|[[Tatitlek Airport]]
+|[[Merrill Field|Anchorage-Merrill Field]] (MRI)
+|J & M Alaska Air Tours d.b.a. Alaska Air Transit
+|[[Cessna 208 Caravan|Cessna 208 CaravanEX]] / 9
+| align="right" |$327,454 {{nowrap|(year 1)}}
+----$289,510 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-2013-0030 2013-0030]
+|[https://www.regulations.gov/document/DOT-OST-2013-0030-0116 2025-10-09]
+|{{dts|2027|Sep|30|format=mdy}}
+|-
+|[[Tenakee Springs]]
+|[[Tenakee Seaplane Base]]
+|[[Juneau International Airport|Juneau]] (JNU)
+|Alaska Seaplanes
+|[[Cessna 208 Caravan]] / 9
+----[[Cessna 206]] / 4
+----[[de Havilland Beaver]] / 6
+| align="right" |$157,447 {{nowrap|(year 1)}}
+----$200,011 {{nowrap|(year 2)}}
+----$252,340 {{nowrap|(year 3)}}
+----$316,645 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2006-25542 2006-25542]
+|[https://www.regulations.gov/document/DOT-OST-2006-25542-0067 2022-12-11]
+|{{dts|2027|Jan|31|format=mdy}}
+|-
+|[[West Point, Alaska|West Point]]
+|[[West Point Village Seaplane Base]]
+|[[Kodiak Airport|Kodiak]] (ADQ)
+|Redemption Inc. d.b.a.Island Air Service
+|[[Cessna 206]] / 5 ''or''
+----[[De Havilland Beaver|De Havilland DHC-2 Beaver]] / 6
+| align="right" |12.5% of $830,367 {{nowrap|(year 1)}}
+----$861,052 {{nowrap|(year 2)}}
+----$892,850 {{nowrap|(year 3)}}
+----$925,805 {{nowrap|(year 4)}}
+----$959,960 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-6945 2000-6945]
+|[https://www.regulations.gov/document/DOT-OST-2000-6945-0180 2025-10-08]
+|{{dts|2030|Oct|31|format=mdy}}
+|-
+|[[Wrangell, Alaska|Wrangell]]
+|[[Wrangell Airport]]
+|[[Ketchikan International Airport|Ketchikan]] (KTN)
+----[[Juneau International Airport|Juneau]] (JNU)
+----[[Seattle–Tacoma International Airport|Seattle]] (SEA) - ''Freighter''
+|[[Alaska Airlines]]
+|[[Boeing 737 Next Generation|Boeing 737-700]] / 124
+| align="right" |$2,709,315 (''passenger'')
+----$338,778 (''freighter'')
+|[https://www.regulations.gov/docket/DOT-OST-1998-4899 1998-4899]
+|[https://www.regulations.gov/document/DOT-OST-1998-4899-0331 2025-03-16]
+|{{dts|2027|Apr|30|format=mdy}}
+|-
+|[[Yakutat, Alaska|Yakutat]]
+|[[Yakutat Airport]]
+|[[Ted Stevens Anchorage International Airport|Anchorage]] (ANC)
+----[[Juneau International Airport|Juneau]] (JNU)
+|[[Alaska Airlines]]
+|[[Boeing 737 Next Generation|Boeing 737-700]] / 124
+| align="right" |$5,815,877 (''passenger'')
+----$24,076 (''freighter'')
+|[https://www.regulations.gov/docket/DOT-OST-1998-4899 1998-4899]
+|[https://www.regulations.gov/document/DOT-OST-1998-4899-0331 2025-03-16]
+|{{dts|2027|Apr|30|format=mdy}}
+|-
+|[[Zachar Bay, Alaska|Zachar Bay]]
+|[[Zachar Bay Seaplane Base]]
+|[[Kodiak Airport|Kodiak]] (ADQ)
+|Redemption Inc. d.b.a.Island Air Service
+|[[Cessna 206]] / 5 ''or''
+----[[De Havilland Beaver|De Havilland DHC-2 Beaver]] / 6
+| align="right" |12.5% of $830,367 {{nowrap|(year 1)}}
+----$861,052 {{nowrap|(year 2)}}
+----$892,850 {{nowrap|(year 3)}}
+----$925,805 {{nowrap|(year 4)}}
+----$959,960 {{nowrap|(year 5)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-6945 2000-6945]
+|[https://www.regulations.gov/document/DOT-OST-2000-6945-0180 2025-10-08]
+|{{dts|2030|Oct|31|format=mdy}}
+|}
+<nowiki>*</nowiki>Service includes flag stop(s)
+
+=== Alternate Essential Air Service ===
+The Alternate Essential Air Service program grants funds directly to the municipality or airport authority instead of the air carrier. This allows the community to recruit air service that would not otherwise meet EAS guidelines, such as more frequent service with smaller aircraft, less-than-daily service, flights to differing destinations at different times of the year or week, on-demand [[air taxi]] service, scheduled or on-demand ground surface transportation, regionalized air service, or even purchasing an aircraft. This alternative program has most often occurred as a public charter arrangement as prescribed by [[Federal Aviation Regulations|Title 14 of the Code of Federal Regulations, Part 380]]. The first airport to enter this program was [[Manistee County Blacker Airport]] in 2012.<ref>Kotler, Fred B. [https://web.archive.org/web/20150402102807/http://digitalcommons.ilr.cornell.edu/cgi/viewcontent.cgi?article=1041&context=reports Passenger Air Service in Michigan’s Upper Peninsula: Overview and Analysis], ''UPWard Initiative'', November 2012, Retrieved April 1, 2015</ref>
+{| class="wikitable sortable"
+!Jurisdiction
+!Community
+!Airport
+!Destinations
+!Air carrier
+!Aircraft / maximum seats
+!Annual grant
+!Docket
+!Order
+!Expires
+|-
+|[[Alabama|AL]]
+|[[Muscle Shoals]]
+|[[Northwest Alabama Regional Airport]]
+|[[Charlotte Douglas International Airport|Charlotte]] (CLT)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Regional Jet]] / 30
+| align="right" |$6,587,880 {{nowrap|(year 1)}}
+----$6,917,274 {{no wrap|(year 2)}}
+----$7,626,295 {{nowrap|(year 3)}}
+----$7,626,295 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2000-7856 2000-7856]
+|[https://www.regulations.gov/document/DOT-OST-2000-7856-0252 2022-08-15]
+|{{dts|2028|Sep|30|format=mdy}}
+|-
+|[[Arizona|AZ]]
+|[[Page, Arizona|Page]]
+|[[Page Municipal Airport]]
+|[[Harry Reid International Airport|Las Vegas]] (LAS)
+----[[Phoenix Sky Harbor International Airport|Phoenix]] (PHX)
+|Public Charter
+|[[Regional Jet]] / 30
+| align="right" |$5,492,029 {{nowrap|(year 1)}}
+----$5,766,631 {{no wrap|(year 2)}}
+----$6,054,962 {{nowrap|(year 3)}}
+----$6,357,710 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2694 1997-2694]
+|[https://www.regulations.gov/document/DOT-OST-1997-2694-0272 2026-08-08]
+|{{dts|2030|Sep|30|format=mdy}}
+|-
+|[[Arizona|AZ]]
+|[[Show Low]]
+|[[Show Low Regional Airport]]
+|[[Phoenix Sky Harbor International Airport|Phoenix]] (PHX)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Regional Jet]] / 30
+| align="right" |$5,640,760 {{nowrap|(year 1)}}
+----$5,922,798 {{no wrap|(year 2)}}
+----$6,218,938 {{nowrap|(year 3)}}
+----$6,529,885 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1998-4409 1998-4409]
+|[https://www.regulations.gov/document/DOT-OST-1998-4409-0164 2024-08-17]
+|{{dts|2028|Sep|30|format=mdy}}
+|-
+|[[Arkansas|AR]]
+|[[El Dorado, Arkansas|El Dorado]] / [[Camden, Arkansas|Camden]]
+|[[South Arkansas Regional Airport at Goodwin Field]]
+|[[Dallas Fort Worth International Airport|Dallas/Fort Worth]] (DFW)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Regional Jet]] / 30
+| align="right" |$6,598,335 {{nowrap|(year 1)}}
+----$6,829,277  {{no wrap|(year 2)}}
+----$7,068,301  {{nowrap|(year 3)}}
+----$7,315,692 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2935 1997-2935]
+|[https://www.regulations.gov/document/DOT-OST-1997-2935-0475 2025-08-15]
+|{{dts|2029|Aug|31|format=mdy}}
+|-
+|[[California|CA]]
+|[[Crescent City, California|Crescent City]]
+|[[Del Norte County Airport]]
+|[[Hawthorne Municipal Airport (California)|Los Angeles-Hawthorne]] (HHR)
+----[[Oakland International Airport|Oakland]] (OAK)
+|[[Advanced Air]]
+|[[Dornier 328JET]] / 30
+| align="right" |$4,161,287 {{nowrap|(year 1)}}
+----$4,577,415 {{nowrap|(year 2)}}
+----$5,035,157 {{nowrap|(year 3)}}
+----$5,538,673 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2649 1997-2649]
+|[https://www.regulations.gov/document/DOT-OST-1997-2649-0107 2024-05-25]
+|{{dts|2028|Sep|30|format=mdy}}
+|-
+|[[Georgia (U.S. state)|GA]]
+|[[Macon, Georgia|Macon]]
+|[[Middle Georgia Regional Airport]]
+|[[Baltimore/Washington International Airport|Baltimore]] (BWI)
+----[[Charlotte Douglas International Airport|Charlotte]] (CLT)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Regional Jet]] / 30
+| align="right" |$5,051,444
+|[https://www.regulations.gov/docket/DOT-OST-2007-28671 2007-28671]
+|[https://www.regulations.gov/document/DOT-OST-2007-28671-0137 2023-09-04]
+|{{dts|2027|Sep|30|format=mdy}}
+|-
+|[[Iowa|IA]]
+|[[Burlington, Iowa|Burlington]]
+|[[Southeast Iowa Regional Airport]]
+|[[Chicago-O'Hare]] (ORD)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Embraer ERJ-135]] / 30
+| align="right" |$6,637,685 {{nowrap|(year 1)}}
+----$6,969,569 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-2001-8731 2001-8731]
+|[https://www.regulations.gov/document/DOT-OST-2001-8731-0178 2025-04-09]
+|{{dts|2027|Jun|30|format=mdy}}
+|-
+|[[Illinois|IL]]
+|[[Quincy, IL]] / [[Hannibal, MO]]
+|[[Quincy Regional Airport]]
+|[[Chicago-O'Hare]] (ORD)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Embraer ERJ-135]] / 30
+| align="right" |$6,491,881 {{nowrap|(year 1)}}
+----$6,816,475 {{nowrap|(year 2)}}
+|[https://www.regulations.gov/docket/DOT-OST-2003-14492 2002-14492]
+|[https://www.regulations.gov/document/DOT-OST-2003-14492-0149 2025-08-14]
+|{{dts|2027|Oct|31|format=mdy}}
+|-
+|[[Michigan|MI]]
+|[[Manistee, Michigan|Manistee]] / [[Ludington, Michigan|Ludington]]
+|[[Manistee County Blacker Airport]]
+|[[Chicago-O'Hare]] (ORD)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Regional Jet]] / 30
+| align="right" |$6,849,260 {{nowrap|(year 1)}}
+----$7,191,723 {{nowrap|(year 2)}}
+----$7,551,309 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-1996-1711 1996-1711]
+|[https://www.regulations.gov/document/DOT-OST-1996-1711-0197 2024-09-10]
+|{{dts|2027|Sep|30|format=mdy}}
+|-
+|[[Mississippi|MS]]
+|[[Tupelo, Mississippi|Tupelo]]
+|[[Tupelo Regional Airport]]
+|[[Dallas Fort Worth International Airport|Dallas/Fort Worth]] (DFW)
+----[[Nashville International Airport|Nashville]] (BNA)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Regional Jet]] / 30
+| align="right" |$6,924,540 {{nowrap|(year 1)}}
+----$7,270,767 {{nowrap|(year 2)}}
+----$7,634,057 {{nowrap|(year 3)}}
+----$8,016,020 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2009-0305 2009-0305]
+|[https://www.regulations.gov/document/DOT-OST-2009-0305-0171 2024-08-16]
+|{{dts|2028|Sep|30|format=mdy}}
+|-
+|[[New York (state)|NY]]
+|[[Plattsburgh]]
+|[[Plattsburgh International Airport]]
+|[[Dulles International Airport|Washington-Dulles]] (IAD)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Regional Jet]] / 30
+| align="right" |$6,845,871 {{nowrap|(year 1)}}
+----$7,188,165 {{nowrap|(year 2)}}
+----$7,547,573 {{nowrap|(year 3)}}
+|[https://www.regulations.gov/docket/DOT-OST-2003-14783 2003-14783]
+|[https://www.regulations.gov/document/DOT-OST-2003-14783-0314 2024-08-21]
+|{{dts|2027|Sep|30|format=mdy}}
+|-
+|[[Pennsylvania|PA]]
+|[[Altoona, Pennsylvania|Altoona]]
+|[[Altoona–Blair County Airport]]
+|[[Charlotte Douglas International Airport|Charlotte]] (CLT)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Regional Jet]] / 30
+| align="right" |$6,492,990 {{nowrap|(year 1)}}
+----$6,817,640 {{nowrap|(year 2)}}
+----$7,158,522 {{nowrap|(year 3)}}
+----$7,516,448 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-2002-11446 2002-11446]
+|[https://www.regulations.gov/document/DOT-OST-2002-11446-0303 2024-07-03]
+|{{dts|2028|Sep|30|format=mdy}}
+|-
+|[[WV]]
+|[[Beckley, West Virginia|Beckley]]
+|[[Raleigh County Memorial Airport]]
+|[[Charlotte Douglas International Airport|Charlotte]] (CLT)
+|[[Corporate Flight Management]] d.b.a. [[Contour Airlines]]
+|[[Embraer ERJ-135]] / 30
+| align="right" |{{nowrap|$5,974,075 (year 1)}}
+----$6,272,800 {{nowrap|(year 2)}}
+----$6,586,440 {{nowrap|(year 3)}}
+----$6,915,762 {{nowrap|(year 4)}}
+|[https://www.regulations.gov/docket/DOT-OST-1997-2761 1997-2761]
+|[https://www.regulations.gov/document/DOT-OST-1997-2761-0150 2025-09-20]
+|{{dts|2029|Sep|30|format=mdy}}
+|}
+
+=== Community Flexibility Pilot Program ===
+Under the Community Flexibility Pilot Program, established in 2003, up to ten communities can receive a grant equal to two years' worth of subsidy in exchange for forgoing their EAS service for ten years.<ref>{{cite web |last1=Steinberg |first1=Andrew B. |date=June 15, 2017 |title=Improving Air Service to Small and Rural Communities |url=https://www.transportation.gov/content/improving-air-service-small-and-rural-communities-0 |url-status=dead |archive-url=https://web.archive.org/web/20171201031927/https://www.transportation.gov/content/improving-air-service-small-and-rural-communities-0 |archive-date=December 1, 2017 |access-date=November 18, 2017 |website=US Department of Transportation |language=en}}</ref><ref>{{cite web |date=17 May 2016 |title=Order Requesting Applications |url=http://cms.dot.gov/sites/dot.gov/files/docs/Community%20Flexibility%20Pilot%20Program%20Solicitation%20Order_2016-5-8.pdf |archive-url=https://web.archive.org/web/20161230130211/http://cms.dot.gov/sites/dot.gov/files/docs/Community%20Flexibility%20Pilot%20Program%20Solicitation%20Order_2016-5-8.pdf |archive-date=30 December 2016 |access-date=6 September 2026 |publisher=U.S. Department of Transportation |via=Regulations.gov |id=2016-5-8}}</ref> These grants must be used to fund projects that will improve the airport for general aviation. As of 2020, only one community has ever taken advantage of the program:
+{| class="wikitable sortable"
+!State
+!Community
+!Airport
+!Total grant
+!Docket
+!Order
+!Expires
+|-
+|[[California|CA]]
+|[[Visalia]]
+|[[Visalia Municipal Airport]]
+| align="right" |$3,703,368
+|[https://www.regulations.gov/docket/DOT-OST-2004-19916 2004-19916]
+|[https://www.regulations.gov/document/DOT-OST-2004-19916-0124 2017-1-2]
+|{{dts|2027|Jan|2|format=mdy}}
+|}
+
+== Communities formerly having subsidized EAS ==
+The following tables list airports which formerly had Essential Air Service subsidized routes.<ref>{{cite web |date=February 2018 |title=Essential Air Service Communities Terminated Since 1989 |url=http://cms.dot.gov/sites/dot.gov/files/docs/mission/office-policy/aviation-policy/304896/eas-communities-terminated-1989feb2018.pdf |archive-url=https://web.archive.org/web/20180823073928/http://cms.dot.gov/sites/dot.gov/files/docs/mission/office-policy/aviation-policy/304896/eas-communities-terminated-1989feb2018.pdf |archive-date=23 August 2018 |access-date=7 September 2026 |publisher=U.S. Department of Transportation}}</ref>
+
+=== Areas excluding Alaska ===
+{| class="wikitable sortable"
+!State
+!Community
+!Airport
+!Service to hub(s)
+!Carrier
+!Aircraft/seats
+!Docket
+!Order
+!Ended
+!Reason/notes
+|-
+|[[Georgia (U.S. state)|GA]]
+|[[Moultrie, Georgia|Moultrie]]/[[Thomasville, Georgia|Thomasville]]
+|[[Moultrie Municipal Airport]]
+|[[Hartsfield–Jackson Atlanta International Airport|Atlanta]] (ATL)<ref name="The_Times_News-1">{{Cite web |title=The Times News |url=https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TN470/PDF/1989_01_16.pdf |url-status=live |access-date=November 14, 2026}}</ref>
+|Eastern Atlantis Express<ref name="The_Times_News-1" />
+|[[Jetstream 31]]<ref name="The_Times_News-1" />
+|40437<ref>{{Cite web |title=Federal register |url=https://www.fws.gov/sites/default/files/federal_register_document/FR-1983-06-22.pdf?utm_source=chatgpt.com |url-status=live |access-date=November 14, 2026 |website=Fish and wildlife service}}</ref>
+|89-9-37<ref name="EASEliminated">{{cite web |date=July 2010 |title=Essential Air Service Communities Eliminated from Subsidy-Eligibility by Program-Wide Cuts |url=http://ostpxweb.dot.gov/aviation/X-50%20Role_files/easeliminated.htm |archive-url=https://web.archive.org/web/20120521123925/http://ostpxweb.dot.gov/aviation/x-50%20role_files/easeliminated.htm |archive-date=21 May 2012 |access-date=6 September 2026 |publisher=U.S. Department of Transportation |quote=Oshkosh, WI, by Order 2003-2-20, effective March 1, 2003}}</ref>
+|Oct 1, 1989
+|Community exceed the $300 per passenger subsidy cap<ref name="transportation.gov-2">{{Cite web |title=ESSENTIAL AIR SERVICE COMMUNITIES TERMINATED SINCE 1989 |url=https://www.transportation.gov/sites/dot.gov/files/docs/mission/office-policy/aviation-policy/304396/eas-communities-terminated-1989feb2018.pdf?utm_source=chatgpt.com |url-status=live |access-date=November 14, 2026 |website=transportation.gov}}</ref>
+|-
+|[[Kansas|KS]]
+|[[Independence, Kansas|Independence]]/[[Parsons, Kansas|Parsons]]/[[Coffeyville, Kansas|Coffeyville]]
+|[[Independence Municipal Airport (Kansas)]]
+|[[Tulsa International Airport|Tulsa]] (TUL)
+----[[Wichita Dwight D. Eisenhower National Airport|Wichita]] (ICT)<ref>{{Cite web |title=Air Midwest Image Gallery - 1980s-1990s |url=https://airtimes.com/cgat/usa/airmidwest/gal/zvgal80.htm |access-date=2026-11-15 |website=airtimes.com}}</ref>
+|[[Air Midwest]]
+|Metro<ref name="Website-1">{{Cite web |title=EAS Status Update 1987 |url=https://www.transportation.gov/office-policy/aviation-policy/eas-status-update-1987 |url-status=live |access-date=October 21, 2026 |website=Department of Transportation}}</ref>
+|41030<ref>{{Cite web |title=Federal register |url=https://upload.wikimedia.org/wikipedia/commons/7/71/Federal_Register_1983-08-09-_Vol_48_Iss_154_%28IA_sim_federal-register-find_1983-08-09_48_154%29.pdf? |url-status=live |access-date=November 14, 2026}}</ref>
+|89-9-37<ref name="EASEliminated" />
+|Oct 1, 1989
+|<ref name="Website-2">{{Cite web |title=EAS Status Report 1988 |url=https://www.transportation.gov/office-policy/aviation-policy/eas-status-report-1988 |url-status=live |access-date=October 21, 2026 |website=Department of Transportation}}</ref>Community exceed the $300 per passenger subsidy cap<ref name="transportation.gov-2" />
+|-
+|[[Indiana|IN]]
+|[[Kokomo, Indiana|Kokomo]]/[[Logansport, Indiana|Logansport]]/[[Peru, Indiana|Peru]]
+|[[Kokomo Municipal Airport]]
+|[[O'Hare International Airport|Chicago-O'Hare]] (ORD)<ref>{{Cite web |title=Michael J. “Mick” Pittard |url=https://inahof.org/members/2022-class/michael-j-mick-pittard/ |access-date=2026-11-15 |website=Indiana Aviation Hall of Fame |language=en-US}}</ref>
+|[[Direct Air (1980)|Direct Air]]
+|[[Piper Chieftain|Chieftain]]<ref name="Website-1" />
+|EAS-405<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1983-04-18/pdf/FR-1983-04-18.pdf |url-status=live |access-date=November 14, 2026 |website=govinfo.gov}}</ref>
+|89-9-37<ref name="EASEliminated" />
+|Oct 1, 1989
+|<ref name="Website-2" />Community exceed the $300 per passenger subsidy cap<ref name="transportation.gov-2" />
+|-
+|[[Maine|ME]]
+|[[Lewiston, Maine|Lewiston]]/[[Auburn, Maine|Auburn]]
+|[[Auburn/Lewiston Municipal Airport]]
+|[[Logan International Airport|Boston]] (BOS)<ref>{{Cite web |date=2021-09-23 |title=Timetables – Northeast Express / Valley Airlines - Northwest Airlines History Center |url=https://northwestairlineshistory.org/timetables-northeast-express-valley-airlines/ |access-date=2026-11-15 |language=en-US}}</ref>
+|[[Valley Airlines]]
+|Metro<ref>{{Cite web |date=2021-09-23 |title=Timetables – Northeast Express / Valley Airlines - Northwest Airlines History Center |url=https://northwestairlineshistory.org/timetables-northeast-express-valley-airlines/ |access-date=2026-11-15 |language=en-US}}</ref>
+|21350<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1972-09-16/pdf/FR-1972-09-16.pdf |url-status=live |access-date=November 14, 2026 |website=govinfo.gov}}</ref>
+|89-9-37<ref name="EASEliminated" />
+|Oct 1, 1989
+|<ref name="Website-2" />Community exceed the $300 per passenger subsidy cap<ref name="transportation.gov-2" />
+|-
+|[[Kansas|KS]]
+|[[Hutchinson, Kansas|Hutchinson]]
+|[[Hutchinson Municipal Airport (Kansas)]]
+|[[Wichita Dwight D. Eisenhower National Airport|Wichita]] (ICT)<ref>{{Cite web |title=Eastern Express Timetable |url=https://www.airtimes.com/cgat/usb/eastern/pdf/2c/airmidwest/zv880403eax.pdf |url-status=live |access-date=November 14, 2026 |website=airtimes.com}}</ref>
+|[[Air Midwest]]
+|Metro<ref name="Website-1" />
+|41030<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1982-12-07/pdf/FR-1982-12-07.pdf |url-status=live |access-date=November 14, 2026 |website=govinfo.gov}}</ref>
+|89-9-37<ref name="EASEliminated" />
+|Oct 1, 1989
+|<ref name="Website-2" />Community exceed the $300 per passenger subsidy cap<ref name="transportation.gov-2" />
+|-
+|[[Wisconsin|WI]]
+|[[Beloit, Wisconsin|Beloit]]/[[Janesville, Wisconsin|Janesville]]
+|[[Southern Wisconsin Regional Airport]]
+|[[Milwaukee Mitchell International Airport|Milwaukee]] (MKE)<ref>{{Cite web |date=2026-01-08 |title=Airlines Serving Milwaukee in August 1988 |url=https://departedflights2.com/airlines-serving-milwaukee-in-august-1988/ |access-date=2026-11-15 |website=departedflights2.com |language=en}}</ref>
+|MST Aviation
+|[[Piper Navajo Chieftain]]<ref name="Website-1" />
+|39162<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1984-02-22/pdf/FR-1984-02-22.pdf? |url-status=live |access-date=November 14, 2026 |website=govinfo.gov}}</ref>
+|89-9-37<ref name="EASEliminated" />
+|Oct 1, 1989
+|<ref name="Website-2" />Community exceed the $300 per passenger subsidy cap<ref name="transportation.gov-2" />
+|-
+|[[Arizona|AZ]]
+|[[Winslow, Arizona|Winslow]]
+|[[Winslow–Lindbergh Regional Airport]]
+| -
+| -
+| -
+|EAS-514<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1984-08-03/pdf/FR-1984-08-03.pdf? |url-status=live |access-date=November 14, 2026 |website=govinfo.gov}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Air service terminated prior to DOT termination of EAS eligibility<ref>{{Cite web |title=Flying through history: The Winslow-Lindbergh Regional Airport |url=https://www.oldtrailsmuseum.org/wp-content/uploads/2015/10/Flying-Through-History-Panel-5-Civil-Aviation-Comes-of-Age-1.pdf |access-date=November 14, 2026 |website=oldtrailsmuseum.com}}</ref>
+|-
+|[[North Carolina|NC]]
+|[[Rocky Mount, North Carolina|Rocky Mount]]/[[Wilson, North Carolina|Wilson]]
+|[[Rocky Mount–Wilson Regional Airport]]
+|[[Charlotte Douglas International Airport|Charlotte]] (CLT)<ref>{{Cite web |date=2025-11-18 |title=CCAir June 1, 1989 |url=https://departedflights2.com/ccair-june-1-1989/ |access-date=2026-11-15 |website=departedflights2.com |language=en}}</ref>
+|[[CCAir]]
+|[[Jetstream 31]]<ref name="Website-1" />
+|EAS-540<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1984-01-26/pdf/FR-1984-01-26.pdf |url-status=live |access-date=November 14, 2026 |website=govinfo.gov}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[California|CA]]
+|[[Blythe, California|Blythe]]
+|[[Blythe Airport]]
+|[[Ontario International Airport|Ontario]] (ONT)<ref>{{Cite web |title=Air LA Time Table |url=https://www.timetableimages.com/ttimages/ue/ue8910/ue8910-1.jpg |url-status=live |access-date=November 14, 2026 |website=timetableimages.com}}</ref>
+|[[Air L.A.]]
+|[[Piper Navajo Chieftain]]<ref name="Website-1" />
+|39374<ref>{{Cite web |title=Federal Register |url=https://www.govinfo.gov/content/pkg/FR-1982-08-04/pdf/FR-1982-08-04.pdf? |url-status=live |access-date=November 14, 2026 |website=govinfo.com}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[North Carolina|NC]]
+|[[Winston-Salem, North Carolina|Winston-Salem]]
+|[[Smith Reynolds Airport]]
+|[[Charlotte Douglas International Airport|Charlotte]] (CLT)
+|[[CCAir]]
+|Beech C-99<ref name="Website-1" />
+|41616<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1984-04-09/pdf/FR-1984-04-09.pdf? |url-status=live |access-date=November 14, 2026 |website=govinfo.gov}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[Indiana|IN]]
+|[[Elkhart, Indiana|Elkhart]]
+|[[Elkhart Municipal Airport]]
+|[[Midway International Airport|Chicago-Miday]] (MDW)<ref>{{Cite web |date=2026-01-11 |title=Airlines Serving Chicago Midway in August 1988 |url=https://departedflights2.com/airlines-serving-chicago-midway-in-august-1988/ |access-date=2026-11-15 |website=departedflights2.com |language=en}}</ref>
+|[[Iowa Airways]] d.b.a. [[Midway Connection]]
+|[[Embraer Bandeirante]]<ref name="1989_MICHIGAN_AIR_CARRIER_AIRPORT_STATISTICS-1" />
+|
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[Ohio|OH]]
+|[[Mansfield, Ohio|Mansfield]]
+|[[Mansfield Lahm Regional Airport]]
+|[[Cleveland Hopkins International Airport|Cleveland]] (CLE)<ref>{{Cite web |title=The Pampa News |url=https://newspapers.swco.ttu.edu/server/api/core/bitstreams/563457fa-c9fd-4ebf-bf31-e98845fec471/content?utm_source=chatgpt.com |url-status=live |access-date=November 7, 2026}}</ref>
+|GCS Air Service
+|[[Beechcraft]]<ref>{{Cite web |date=2025-12-20 |title=Airlines Serving Cleveland in August 1988 |url=https://departedflights2.com/airlines-serving-cleveland-in-august-1988/ |access-date=2026-11-08 |website=departedflights2.com |language=en}}</ref>
+|
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[Iowa|IA]]
+|[[Clinton, Iowa|Clinton]]
+|[[Clinton Airport]]
+|Chicago<ref>{{Cite web |date=April 25, 1987 |title=A STUDY OF THE ESSENTIAL AIR SERVICE PROGRAM IN THE STATE OF IOWA: PAST IMPLICATIONS AND FUTURE DIRECTIONS |url=https://publications.iowa.gov/45314/1/Essential_air_service_program_Iowa_1987_OCR_.pdf? |access-date=November 7, 2026}}</ref>
+|Propheter Aviation
+|[[Cessna 402]]<ref name="Website-1" />
+|38503<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1981-01-05/pdf/FR-1981-01-05.pdf |url-status=live |access-date=November 7, 2026}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[Oklahoma|OK]]
+|[[McAlester, Oklahoma|McAlester]]
+|[[McAlester Regional Airport]]
+|[[Dallas Fort Worth International Airport|Dallas-Ft. Worth]] (DFW) ''via'' [[Cox Field|Paris, TX]] (PRX)<ref>{{Cite web |title=Exec Express II Route Map |url=https://departedflights2.com/wp-content/uploads/2022/06/00ad110489map.jpg |url-status=live |access-date=November 7, 2026}}</ref><ref>{{Cite web |title=Search Results for “mcalester” |url=https://departedflights2.com/?s=mcalester |access-date=2026-11-08 |website=departedflights2.com |language=en}}</ref>
+|Exec Express II
+|[[Piper T-1020]]<ref name="Website-1" />
+|34544<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1979-02-28/pdf/FR-1979-02-28.pdf |url-status=live |access-date=November 7, 2026}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[Massachusetts|MA]]
+|[[New Bedford, Massachusetts|New Bedford]]/[[Fall River, Massachusetts|Fall River]]
+| -
+| -
+| -
+| -
+|34194<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1979-04-05/pdf/FR-1979-04-05.pdf?utm_source=openai |url-status=live |access-date=November 7, 2026}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Airline service was being provided free of subsidy.<ref>{{Cite web |title=More Flexible Eligibility Criteria Could Enhance The Small Communities Essential Air Service Subsidy Program |url=https://www.gao.gov/assets/rced-83-97.pdf?utm_source=openai |access-date=November 5, 2026 |website=gao.gov}}</ref><ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1989-12-22/pdf/FR-1989-12-22.pdf |url-status=live |access-date=November 7, 2026}}</ref>
+|-
+|[[Michigan|MI]]
+|[[Benton Harbor, Michigan|Benton Harbor]]/[[St. Joseph, Michigan|St. Joseph]]
+|[[Southwest Michigan Regional Airport]]
+|[[Elkhart Municipal Airport|Elkhart, IN]] (EKM)<ref name="1989_MICHIGAN_AIR_CARRIER_AIRPORT_STATISTICS-1">{{Cite web |title=1989 MICHIGAN AIR CARRIER AIRPORT STATISTICS |url=https://mdotjboss.state.mi.us/TSSD/getTSDocument.htm?docGuid=55b8061a-863f-4519-ab77-4a3cafee210c&fileName=RR-718-Report.pdf |url-status=live |access-date=November 5, 2026}}</ref>
+----[[Midway International Airport|Chicago-Midway]] (MDW)<ref name="1989_MICHIGAN_AIR_CARRIER_AIRPORT_STATISTICS-1" />
+|[[Iowa Airways]]
+|[[Embraer Bandeirante]]<ref name="1989_MICHIGAN_AIR_CARRIER_AIRPORT_STATISTICS-1" />
+|40810<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1982-09-22/pdf/FR-1982-09-22.pdf?utm_source=openai |url-status=live |access-date=November 7, 2026}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[Tennessee|TN]]/[[Kentucky|KY]]
+|[[Clarksville, Tennessee|Clarksville]]/[[Fort Campbell]]/[[Hopkinsville, Kentucky|Hopkinsville]]
+|[[Clarksville–Montgomery County Regional Airport]]
+| -
+| -
+| -
+|35307<ref>{{Cite web |title=Federal Register |url=https://www.fws.gov/sites/default/files/federal_register_document/FR-1980-05-01.pdf?utm_source=openai |url-status=live |access-date=November 7, 2026}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Air service terminated prior to DOT termination of EAS eligibility<ref>{{Cite web |date=September 7, 1989 |title=DEPARTMENT OF TRANSPORTATION AND RELATED AGENCIES APPROPRIATION BILL, 1990 |url=https://www.govinfo.gov/content/pkg/SERIALSET-13925_00_00-018-0121-0000/pdf/SERIALSET-13925_00_00-018-0121-0000.pdf?utm_source=openai |url-status=live |access-date=November 7, 2026 |website=govinfo.gov}}</ref>
+|-
+|[[Michigan|MI]]
+|[[Jackson, Michigan|Jackson]]
+|[[Jackson County Airport (Michigan)]]
+|[[Ann Arbor Municipal Airport|Ann Arbor]] (ARB)<ref name="1989_MICHIGAN_AIR_CARRIER_AIRPORT_STATISTICS-1" />
+----[[Detroit Metropolitan Airport|Detroit]] (DTW)<ref name="1989_MICHIGAN_AIR_CARRIER_AIRPORT_STATISTICS-1" />
+|[[Drummond Island Air]]<ref name="1989_MICHIGAN_AIR_CARRIER_AIRPORT_STATISTICS-1" />
+|[[Piper PA-46]]<ref name="1989_MICHIGAN_AIR_CARRIER_AIRPORT_STATISTICS-1" />
+|EAS-452<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1984-04-09/pdf/FR-1984-04-09.pdf? |url-status=live |access-date=November 5, 2026 |website=govinfo.gov}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[Texas|TX]]
+|[[Brownsville, Texas|Brownsville]]
+| [[Brownsville/South Padre Island International Airport]]
+| -
+| -
+| -
+| -
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />No service<ref name="govinfo.gov-2">{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1989-12-22/pdf/FR-1989-12-22.pdf |url-status=live |access-date=November 5, 2026 |website=govinfo.gov}}</ref>
+|-
+|[[Michigan|MI]]
+|[[Battle Creek, Michigan|Battle Creek]]
+| [[W. K. Kellogg Airport]]
+| -
+| -
+| -
+| -
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|No service<ref>{{Cite web |title=EAS Non-Alaska June 1989 {{!}} US Department of Transportation |url=https://www.transportation.gov/office-policy/aviation-policy/eas-non-alaska-june-1989 |archive-url=https://web.archive.org/web/20260508081913/https://www.transportation.gov/office-policy/aviation-policy/eas-non-alaska-june-1989 |archive-date=2026-05-08 |access-date=2026-10-22 |website=www.transportation.gov |language=en}}</ref><ref name="govinfo.gov-2" />
+|-
+|[[Texas|TX]]
+|[[Temple, Texas|Temple]]
+|[[Draughon–Miller Central Texas Regional Airport]]
+|[[Dallas Fort Worth International Airport|Dallas/Ft. Worth]]<ref>{{Cite web |title=The Pampa News |url=https://newspapers.swco.ttu.edu/bitstreams/71ea95ac-cd23-4f80-9b11-dc59bf046b3f/download |url-status=live |access-date=November 5, 2026}}</ref>
+|Exec Express II
+|[[Piper T-1020]]<ref name="Website-1" />
+|40875<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1982-11-16/pdf/FR-1982-11-16.pdf |url-status=live |access-date=November 5, 2026 |website=govinfo.gov}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[Nebraska|NE]]
+|[[Columbus, Nebraska|Columbus]]
+|[[Columbus Municipal Airport (Nebraska)]]
+|[[Eppley Airfield|Omaha]] (OMA)<ref>{{Cite web |title=Nebraska State Airline Authority Air Service Study |url=https://govdocs.nebraska.gov/epubs/L3000/B055-1990.pdf? |url-status=live |access-date=November 5, 2026 |website=govdocs.nebraska.gov}}</ref>
+|[[Midcontinent Airlines]]
+|[[Embraer Bandeirante]]<ref name="Website-1" />
+|36244<ref name="govinfo.gov-1">{{Cite web |title=federal register |url=https://www.govinfo.gov/content/pkg/FR-1981-08-13/pdf/FR-1981-08-13.pdf |url-status=live |access-date=November 5, 2026 |website=govinfo.gov}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[Vermont|VT]]
+|[[Montpelier, Vermont|Montpelier]]/[[Barre (city), Vermont|Barre]]
+|[[Edward F. Knapp State Airport]]
+|[[Logan International Airport|Boston]] (BOS) via [[Lebanon Municipal Airport (New Hampshire)|Lebanon, NH]] (LEB)
+----[[LaGuardia Airport|New York-LaGuardia]] (LGA) via [[Lebanon Municipal Airport (New Hampshire)|Lebanon, NH]] (LEB)
+|[[Precision Airlines]]
+|[[Beech 99]]<ref name="Website-1" />
+|38818<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1984-10-02/pdf/FR-1984-10-02.pdf?utm_source=openai |url-status=live |access-date=November 5, 2026 |website=govinfo.gov}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[Nebraska|NE]]
+|[[Sidney, Nebraska|Sidney]]
+|[[Sidney–Richland Municipal Airport]]
+|[[Alliance Municipal Airport|Alliance]] (AIA)
+----[[Denver International Airport|Denver]] (DEN)
+|[[GP Express Airlines|GP Express]]
+|[[Cessna 402]]<ref name="Website-1" />
+|35390<ref name="govinfo.gov-1" />
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[Wisconsin|WI]]
+|[[Manitowoc, Wisconsin|Manitowoc]]
+|[[Manitowoc County Airport]]
+|[[O'Hare International Airport|Chicago O'Hare]] (ORD)<ref name="departedflights2.com2026-1">{{Cite web |date=2026-05-19 |title=Airlines Serving Manitowoc in August 1988 |url=https://departedflights2.com/airlines-serving-manitowoc-in-august-1988/ |access-date=2026-11-05 |website=departedflights2.com |language=en}}</ref>
+----[[Manistee County Blacker Airport|Manistee]] (MBL)<ref name="Great_Lakes_Timetable-1">{{Cite web |title=Great Lakes Timetable |url=https://timetableimages.com/i-uz/zk8906a.jpg |url-status=live |access-date=November 5, 2026}}</ref>
+|[[Great Lakes Aviation]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19<ref name="Great_Lakes_Timetable-1" />
+|40205<ref>{{Cite web |title=Federal register |url=https://www.govinfo.gov/content/pkg/FR-1983-06-14/pdf/FR-1983-06-14.pdf |url-status=live |access-date=November 5, 2026 |website=govinfo.gov}}</ref>
+|89-12-52<ref name="EASEliminated" />
+|Jan 1, 1990
+|<ref name="Website-2" />Reduced funding to meet basic EAS under guidelines set by Public Law 100-223<ref name="transportation.gov2026-1" />
+|-
+|[[Alabama|AL]]
+|[[Gadsden, Alabama|Gadsen]]
+|[[Northeast Alabama Regional Airport]]
+|[[Hartsfield–Jackson Atlanta International Airport|Atlanta]] (ATL)
+|[[GP Express Airlines|GP Express]]
+|[[Beechcraft Model 99|Beech 99]] / 14
+|92-3-55<ref name="transportation.gov-1" />
+|93-11-44<ref name="EASEliminated" />
+|Dec 1, 1993
+|<ref>{{Cite web |title=EAS Non-Alaska February 1993 |url=https://www.transportation.gov/office-policy/aviation-policy/eas-non-alaska-february-1993 |url-status=live |access-date=October 21, 2026}}</ref>Exceeded $200 subsidy cap.
+|-
+|[[New Hampshire|NH]]
+|[[Laconia, New Hampshire|Laconia]]
+|[[Laconia Municipal Airport]]
+|[[Logan International Airport|Boston]] (BOS)
+|[[Atlantic North Airlines]]
+|[[Beechcraft Model 99|Beech 99]] / 15
+|87-5-83<ref name="transportation.gov-1" />
+|93-11-44<ref name="EASEliminated" />
+|Dec 1, 1993
+|<ref name="Website-3">{{Cite web |title=EAS Non-Alaska November 1993 {{!}} US Department of Transportation |url=https://www.transportation.gov/office-policy/aviation-policy/eas-non-alaska-november-1993-0 |archive-url=https://web.archive.org/web/20260508075145/https://www.transportation.gov/office-policy/aviation-policy/eas-non-alaska-november-1993-0 |archive-date=2026-05-08 |access-date=2026-10-22 |website=www.transportation.gov |language=en}}</ref>Exceeded $200 subsidy cap.
+|-
+|[[California|CA]]
+|[[Stockton, California|Stockton]]
+|[[Stockton Metropolitan Airport]]
+|[[Los Angeles International Airport|Los Angeles]] (LAX)
+|[[Mesa Airlines|Mesa]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19 ''or'' [[Embraer Brasilia]]
+|92-2-16<ref name="transportation.gov-1" />
+|93-11-44<ref name="EASEliminated" />
+|Dec 1, 1993
+|<ref name="Website-3" />Eliminated due to funding shortage, determined by factors set forth in Public Law 103-122<ref name="transportation.gov2026-1" />
+|-
+|[[Illinois|IL]]
+|[[Galesburg, Illinois|Galesburg]]
+|[[Galesburg Municipal Airport]]
+|[[Midway International Airport|Chicago-Midway]] (MDW)
+|[[Direct Air (1980)|Direct Air]]
+|[[Beechcraft 1300|Beecraft 1300]] / 13
+|EAS-395
+|93-11-44<ref name="EASEliminated" />
+|Dec 1, 1993
+|<ref name="Website-3" />Exceeded $200 subsidy cap.
+|-
+|[[Texas|TX]]
+|[[Paris, Texas|Paris]]
+|[[Cox Field]]
+|[[Dallas Fort Worth International Airport|Dallas/Ft. Worth]]<ref>{{Cite web |title=Lone Start Airlines Flight Schedule |url=https://www.airtimes.com/cgat/usb/misc/l/lonestar/930515lonestar.jpg |url-status=live |access-date=November 5, 2026 |website=airtimes.com}}</ref>
+|[[Lone Star Airlines|Lone Star]]
+|[[Metro III]] / 19
+|93-10-27<ref name="transportation.gov-1" />
+|93-11-44<ref name="EASEliminated" />
+|Dec 1, 1993
+|<ref name="Website-3" />Exceeded $200 subsidy cap.
+|-
+|[[Indiana|IN]]
+|[[Bloomington, Indiana|Bloomington]]
+|[[Central Illinois Regional Airport]]
+|[[Midway International Airport|Chicago-Midway]] (MDW)
+|[[Direct Air (1980)|Direct Air]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|EAS-391
+|93-11-44<ref name="EASEliminated" />
+|Dec 1, 1993
+|<ref name="Website-3" />Eliminated due to funding shortage, determined by factors set forth in Public Law 103-122<ref name="transportation.gov2026-1" />
+|-
+|[[Virginia|VA]]
+|[[Hot Springs, Virginia|Hot Springs]]
+|Ingalls Field Airport
+|[[Dulles International Airport|Washington-Dulles]] (IAD)
+|[[Colgan Air]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|91-10-8<ref name="transportation.gov-1" />
+|93-11-44<ref name="EASEliminated" />
+|Dec 1, 1993
+|<ref name="Website-3" />Exceeded $200 subsidy cap.
+|-
+|[[Indiana|IN]]
+|[[Muncie, Indiana|Muncie]]/[[Anderson, Indiana|Anderson]]/[[New Castle, Indiana|New Castle]]
+|[[Delaware County Regional Airport]]
+|[[Midway International Airport|Chicago-Midway]] (MDW)
+|[[Direct Air (1980)|Direct Air]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|91-2-17<ref name="transportation.gov-1" />
+|93-11-44<ref name="EASEliminated" />
+|Dec 1, 1993
+|<ref name="Website-3" />Eliminated due to funding shortage, determined by factors set forth in Public Law 103-122<ref name="transportation.gov2026-1" />
+|-
+|[[West Virginia|WV]]
+|[[Elkins, West Virginia|Elkins]]
+|[[Elkins-Randolph County Airport]]
+|[[Dulles International Airport|Washington-Dulles]] (IAD)
+|[[Colgan Air]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|87-1-38
+|93-11-44<ref name="EASEliminated" />
+|Dec 1, 1993
+|<ref name="Website-3" />Exceeded $200 subsidy cap.
+|-
+|[[New Jersey|NJ]]
+|[[Trenton, New Jersey|Trenton]]
+|[[Trenton–Mercer Airport]]
+|[[Baltimore/Washington International Airport|Baltimore]] (BWI)
+|[[Colgan Air]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|92-12-9<ref name="transportation.gov-1">{{Cite web |title=ESSENTIAL AIR SERVICE DETERMINATIONS |url=https://www.transportation.gov/sites/dot.gov/files/docs/Essential%20Air%20Service%20Determination.pdf |url-status=live |access-date=November 4, 2026 |website=transportation.gov}}</ref>
+|94-5-11<ref name="EASEliminated" />
+|Jun 8, 1994
+|<ref name="Website-3" />Public Law 103-122 reducing EAS program budget<ref name="transportation.gov2026-1">{{Cite web |date=November 4, 2026 |title=WHAT IS ESSENTIAL AIR SERVICE (EAS)? |url=https://www.transportation.gov/sites/dot.gov/files/docs/easwhat.pdf |url-status=live |access-date=November 4, 2026 |website=transportation.gov}}</ref>
+|-
+|[[Illinois|IL]]
+|[[Danville, Illinois|Danville]]
+|[[Vermilion Regional Airport]]
+|[[O'Hare International Airport|Chicago O'Hare]] (ORD)<ref>{{Cite web |title=Regulations.gov |url=https://www.regulations.gov/document/DOT-OST-1996-1954-0001 |access-date=2026-09-26 |website=www.regulations.gov}}</ref>
+|[[Great Lakes Aviation]] d.b.a. [[United Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|EAS-393<ref>{{Cite web |title=Regulations.gov |url=https://www.regulations.gov/document/DOT-OST-1996-1373-0014 |access-date=2026-09-26 |website=www.regulations.gov}}</ref>
+|94-10-20<ref name="EASEliminated" />
+|Nov 30, 1994
+|Exceeded $200 subsidy cap.
+|-
+|[[Virginia|VA]]
+|[[Danville, Virginia|Danville]]
+|[[Danville Regional Airport|Danville Airport]]
+|[[Charlotte Douglas International Airport|Charlotte]] (CLT)<ref>{{Cite web |title=EAS Non-Alaska July 1995 |url=https://www.transportation.gov/office-policy/aviation-policy/eas-non-alaska-july-1995 |url-status=live |access-date=October 21, 2026}}</ref>
+|[[CCAir]] d.b.a. [[USAir Express|U.S. Air Express]]<ref>{{Cite web |title=Regulations.gov |url=https://www.regulations.gov/document/DOT-OST-1998-20-0775 |access-date=2026-09-26 |website=www.regulations.gov}}</ref>
+|[[Jetstream 31]] / 19
+|49587
+|95-8-32<ref name="EASEliminated" />
+|Oct 1, 1995
+|Exceeded $200 subsidy cap.
+|-
+|[[Minnesota|MN]]
+|[[Worthington, Minnesota|Worthington]]
+|[[Worthington Municipal Airport]]
+|[[Minneapolis–Saint Paul International Airport|Minneapolis]] (MSP)<ref>{{Cite web |title=Regulations.gov |url=https://www.regulations.gov/document/DOT-OST-1998-20-0883 |access-date=2026-09-26 |website=www.regulations.gov}}</ref>
+|[[Great Lakes Aviation]] d.b.a. [[United Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|46794
+|[https://www.regulations.gov/document/DOT-OST-1996-1352-0016 95-11-28]<ref name="EASEliminated" />
+|Nov 27, 1995
+|Exceeded $200 subsidy cap.
+|-
+|[[Alabama|AL]]
+|[[Anniston, Alabama|Anniston]]
+|[[Anniston Regional Airport]]
+|[[Hartsfield–Jackson Atlanta International Airport|Atlanta]] (ATL)
+|[[Gulfstream International Airlines]]
+|[[Beechcraft C99|Beech C-99]] / 15
+|[https://www.regulations.gov/docket/DOT-OST-1995-889 1995-889]
+|[https://www.regulations.gov/document/DOT-OST-1995-889-0011 96-5-31]
+|Jun 1, 1996
+|Exceeded $200 subsidy cap. EAS funding shortages.
+|-
+|[[Illinois|IL]]
+|[[Sterling, Illinois|Sterling]]/[[Rock Falls, Illinois|Rock Falls]]
+|[[Whiteside County Airport]]
+|[[O'Hare International Airport|Chicago O'Hare]] (ORD)
+|[[Great Lakes Aviation]] d.b.a. [[United Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1996-1247 1996-1247]
+|[https://www.regulations.gov/document/DOT-OST-1996-1247-0025 99-2-21]
+|Apr 12, 1999
+|Exceeded $200 subsidy cap. EAS funding shortages.
+|-
+|[[Indiana|IN]]
+|[[Terre Haute, Indiana|Terre Haute]]
+|[[Terre Haute Regional Airport]]
+|[[O'Hare International Airport|Chicago O'Hare]] (ORD)
+|[[Great Lakes Aviation]] d.b.a. [[United Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1999-5174 1999-5174]
+|[https://www.regulations.gov/document/DOT-OST-1999-5174-0004 99-5-8]
+|Jun 2, 1999
+|Department allowed Great Lakes to exit. Community is within 70 miles from medium or large hub airport and/or exceeds $200 subsidy cap.<ref>{{Cite web |title=Airport Competition: Essential Air Service Slots at O'Hare International Airport |url=https://www.govinfo.gov/content/pkg/GAOREPORTS-RCED-94-118FS/html/GAOREPORTS-RCED-94-118FS.htm |access-date=2026-11-05 |website=www.govinfo.gov}}</ref>
+|-
+|[[Illinois|IL]]
+|[[Mt. Vernon, Illinois|Mt. Vernon]]
+|[[Mount Vernon Airport]]
+|[[O'Hare International Airport|Chicago O'Hare]] (ORD)
+|[[Great Lakes Aviation]] d.b.a. [[United Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1996-1265 1996-1265]
+|[https://www.regulations.gov/document/DOT-OST-1996-1265-0013 99-10-2]
+|Oct 30, 1999
+|Exceeded $200 subsidy cap and less than 210 miles from multiple medium or large hub airports.
+|-
+|[[Connecticut|CT]]
+|[[Bridgeport, Connecticut|Bridgeport]]
+|[[Sikorsky Memorial Airport]]
+|[[Baltimore/Washington International Airport|Baltimore]] (BWI)
+|[[Mesa Air Group]] operating as [[US Airways Express|U.S. Airways Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1999-6186 1999-6186]
+|[https://www.regulations.gov/document/DOT-OST-1999-6186-0002 99-10-12]
+|Nov 29, 1999
+|Airport is more than 70 miles from multiple medium or large hub airports. Community rejected proposal to terminal service with less than 90 days notice.
+|-
+|[[Minnesota|MN]]
+|[[Fairmont, Minnesota|Fairmont]]
+|[[Fairmont Municipal Airport (Minnesota)]]
+|[[Minneapolis–Saint Paul International Airport|Minneapolis]] (MSP)
+|[[Great Lakes Aviation]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1998-3843 1998-3843]
+|[https://www.regulations.gov/document/DOT-OST-1998-3843-0015 99-12-11]
+|Jan 6, 2000
+|Exceeded $200 subsidy cap.
+|-
+|[[Kansas|KS]]
+|[[Goodland, Kansas|Goodland]]
+|[[Goodland Municipal Airport]]
+|[[Kansas City International Airport|Kansas City]] (MCI)
+|[[Great Lakes Airlines]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1999-6590 1999-6590]
+|[https://www.regulations.gov/document/DOT-OST-1999-6590-0003 2000-2-18]
+|Apr 1, 2000
+|Exceeded $200 subsidy cap.
+|-
+|[[Colorado|CO]]
+|[[Lamar, Colorado|Lamar]]
+|[[Lamar Municipal Airport (Colorado)]]
+|[[Kansas City International Airport|Kansas City]] (MCI)
+|[[Great Lakes Airlines]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1999-6590 1999-6590]
+|[https://www.regulations.gov/document/DOT-OST-1999-6590-0003 2000-2-18]
+|Apr 1, 2000
+|Exceeded $200 subsidy cap.
+|-
+|[[Illinois|IL]]
+|[[Mattoon, Illinois|Mattoon]]/[[Charleston, Illinois|Charleston]]
+|[[Coles County Memorial Airport]]
+|[[O'Hare International Airport|Chicago O'Hare]] (ORD)
+|[[Great Lakes Airlines]] d.b.a. [[United Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-2000-8324 2000-8324]
+|[https://www.regulations.gov/document/DOT-OST-2000-8324-0002 2001-1-7]
+|Feb 13, 2001
+|Exceeded $200 subsidy cap and less than 210 miles from multiple medium or large hub airports.
+|-
+|[[South Dakota|SD]]
+|[[Yankton, South Dakota|Yankton]]
+|[[Chan Gurney Municipal Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[Great Lakes Airlines]] d.b.a. [[United Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-2000-8321 2000-8321]
+|[https://www.regulations.gov/document/DOT-OST-2000-8321-0008 2001-4-6]
+|Apr 30, 2001
+|Exceeded $200 subsidy cap and less than 210 miles from a medium hub airport (Omaha).
+|-
+|[[Iowa|IA]]
+|[[Ottumwa, Iowa|Ottumwa]]
+|[[Ottumwa Regional Airport]]
+|[[O'Hare International Airport|Chicago O'Hare]] (ORD)
+|[[Great Lakes Airlines]] d.b.a. [[United Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-2000-8323 2000-8323]
+|[https://www.regulations.gov/document/DOT-OST-2000-8323-0016 2001-9-1]
+|Oct 1, 2001
+|Exceeded $200 subsidy cap and less than 210 miles from a medium hub airport (Omaha).
+|-
+|[[California|CA]]
+|[[Santa Rosa, California|Santa Rosa]]
+|[[Charles M. Schulz–Sonoma County Airport]]
+|[[San Francisco International Airport|San Francisco]] (SFO)
+|[[SkyWest Airlines]] d.b.a. [[United Express]]
+|[[Embraer EMB 120 Brasilia|Embraer Brasilia 120]] / 30
+|[https://www.regulations.gov/docket/DOT-OST-2001-10439 2001-10439]
+|[https://www.regulations.gov/document/DOT-OST-2001-10439-0003 2001-10-5]
+|Nov 14, 2001
+|Airport does not meet subsidy criteria for EAS distance from large or medium hub airport. Department encourages air service due to high levels of demand.
+|-
+|[[New York (state)|NY]]
+|[[Utica, New York|Utica]]
+|[[Oneida County Airport]]
+|[[John F. Kennedy International Airport|New York City]] (JFK)
+|[[Champlain Enterprises|Champaign Enterprises]] d.b.a. [[Commutair (1978)|CommutAir]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-2000-7556 2000-7556]
+|[https://www.regulations.gov/document/DOT-OST-2000-7556-0028 2002-6-21]
+|Jun 30, 2002
+|Exceeded $200 subsidy cap.
+|-
+|[[New Mexico|NM]]
+|[[Gallup, New Mexico|Gallup]]
+|[[Gallup Municipal Airport]]
+|[[Albuquerque International Sunport|Albuquerque]] (ABQ) ''or''
+----[[Phoenix Sky Harbor International Airport|Phoenix]] (PHX)
+|[[Mesa Airlines]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1998-4706 1998-4706]
+|[https://www.regulations.gov/document/DOT-OST-1998-4706-0028-0001 2002-7-7]
+|Jul 29, 2002
+|Exceeded $200 subsidy cap and less than 210 miles from a medium hub airport (Albuquerque).
+|-
+|[[Ohio|OH]]
+|[[Youngstown, Ohio|Youngstown]]
+|[[Youngstown–Warren Regional Airport]]
+|[[Detroit Metropolitan Airport|Detroit]] (DTW)
+|[[Mesaba Aviation]] d.b.a. [[Mesaba Airlines]]
+|[[Saab 340|Saab SF340]] / 34
+|[https://www.regulations.gov/docket/DOT-OST-2002-12477 2002-12477]
+|[https://www.regulations.gov/document/DOT-OST-2002-12477-0002-0002 2002-9-12]
+|Sep 9, 2002
+|Airport does not meet subsidy criteria for EAS distance from large or medium hub airport. Department encourages air service due to high levels of demand.
+|-
+|[[Massachusetts|MA]]
+|[[Worcester, Massachusetts|Worcester]]
+|[[Worcester Regional Airport]]
+|[[Philadelphia International Airport|Philadelphia]] (PHL)
+|[[Allegheny Airlines]] d.b.a. [[US Airways Express|U.S. Airways Express]]
+|[[Dash-8]] / 37
+|[https://www.regulations.gov/docket/DOT-OST-2003-14333 2003-14333]
+|[https://www.regulations.gov/document/DOT-OST-2003-14333-0003 2003-2-6]
+|Feb 23, 2003
+|Exceeded $200 subsidy cap and less than 70 miles from multiple medium or large hub airports. Community was amenable to suspending service.
+|-
+|[[Wisconsin|WI]]
+|[[Oshkosh, Wisconsin|Oshkosh]]
+|[[Wittman Regional Airport]]
+|[[O'Hare International Airport|Chicago O'Hare]] (ORD)
+|[[Great Lakes Airlines]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1999-5712 1999-5712]
+|[https://www.regulations.gov/document/DOT-OST-1999-5712-0075 2003-2-20]
+|Mar 1, 2003
+|Exceeded $200 subsidy cap.
+|-
+|[[Kansas|KS]]
+|[[Topeka, Kansas|Topeka]]
+|[[Topeka Regional Airport]]
+|[[Kansas City International Airport|Kansas City]] (MCI)
+|[[Air Midwest]] d.b.a. [[US Airways Express|U.S. Airways Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1996-1352 1996-1352]
+|[https://www.regulations.gov/document/DOT-OST-1996-1352-0032 2003-4-16]
+|May 1, 2003
+|Exceeded $200 subsidy cap and less than 210 miles from a medium hub airport (Kansas City).
+|-
+|[[Mississippi|MS]]
+|[[Columbus, Mississippi|Columbus]]
+|[[Golden Triangle Regional Airport]]
+|[[Memphis, Tennessee|Memphis]] (MEM) ''including via'' [[Tupelo Regional Airport|Tupelo, MS]] (TUP)
+|[[Mesaba Aviation]] d.b.a. [[Northwest Airlink]]
+|[[Saab 340|Saab SF 340]] / 34
+|[https://www.regulations.gov/docket/DOT-OST-2003-15127 2003-15127]
+|[https://www.regulations.gov/document/DOT-OST-2003-15127-0002 2003-5-17]
+|Jun 6, 2003
+|Community agreed to service suspension. Remaining unsubsidized service exceeds capacity limits.
+|-
+|[[New Jersey|NJ]]
+|[[Atlantic City, New Jersey|Atlantic City]]
+|[[Atlantic City International Airport]]
+|[[Philadelphia International Airport|Philadelphia]] (PHL)
+|[[Air Midwest]] d.b.a. [[US Airways Express|U.S. Airways Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-2003-15413 2003-15413]
+|[https://www.regulations.gov/document/DOT-OST-2003-15415-0002 2003-7-15]
+|Sep 2, 2003
+|Airport does not meet subsidy criteria for EAS distance from large or medium hub airport
+|-
+|[[Connecticut|CT]]
+|[[New London, Connecticut|New London]]/[[Groton, Connecticut|Groton]]
+|[[Groton–New London Airport]]
+|[[Philadelphia International Airport|Philadelphia]] (PHL)
+|[[Air Midwest]] d.b.a. [[US Airways Express|U.S. Airways Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-2003-15415 2003-15415]
+|[https://www.regulations.gov/document/DOT-OST-2003-15415-0002 2003-7-15]
+|Sep 2, 2003
+|Airport does not meet subsidy criteria for EAS distance from large or medium hub airport
+|-
+|[[Indiana|IN]]
+|[[Lafayette, Indiana|Lafayette]]
+|[[Purdue University Airport]]
+|[[St. Louis Lambert International Airport|St. Louis]] (STL)
+|[[Corporate Airlines]] d.b.a. [[AmericanConnection|American Connection]]
+|[[Jetstream 32]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-2004-16915 2004-16915]
+|[https://www.regulations.gov/document/DOT-OST-2004-16915-0004 2004-1-24]
+|Feb 15, 2004
+|Airport does not meet subsidy criteria for EAS distance from large or medium hub airport
+|-
+|[[Nebraska|NE]]
+|[[Norfolk, Nebraska|Norfolk]]
+|[[Norfolk Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN) via [[North Platte Regional Airport|North Platte]] (LBF)
+|[[Great Lakes Airlines]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1998-3704 1998-3704]
+|[https://www.regulations.gov/document/DOT-OST-2003-14535-0038 2004-5-15]
+|May 25, 2004
+|Exceeded $200 subsidy cap and less than 210 miles from a medium hub airport (Omaha).
+|-
+|[[Massachusetts|MA]]
+|[[Bedford, Massachusetts|Bedford]]
+|[[Hanscom Field]]
+|[[Trenton–Mercer Airport|Trenton]] (TTN)
+|[[Shuttle America|Shuttle America Corporation]] d.b.a. [[US Airways Express|U.S. Airways Express]]
+|[[Saab 340]] / 34
+|[https://www.regulations.gov/docket/DOT-OST-2004-17009 2004-17009]
+|[https://www.regulations.gov/document/DOT-OST-2004-17009-0003 2004-3-8]
+|May 31, 2004
+|Airport does not meet subsidy criteria for EAS distance from large or medium hub airport
+|-
+|[[Pennsylvania|PA]]
+|[[Reading, Pennsylvania|Reading]]
+|[[Reading Regional Airport]]
+|[[Philadelphia International Airport|Philadelphia]] (PHL)
+|[[Air Midwest]] d.b.a. [[US Airways Express|U.S. Airways Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-2003-14942 2004-14942]
+|[https://www.regulations.gov/document/DOT-OST-2003-14942-0008 2004-6-11]
+|Aug 25, 2004
+|Airport does not meet subsidy criteria for EAS distance from large or medium hub airport. Department encourages air service due to high levels of demand.
+|-
+|[[New Mexico|NM]]
+|[[Santa Fe, New Mexico|Santa Fe]]
+|[[Santa Fe Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN)
+|[[Great Lakes Airlines]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-2004-19825 2004-19825]
+|[https://www.regulations.gov/document/DOT-OST-2004-19825-0002 2005-1-3]
+|Mar 1, 2005
+|Airport does not meet subsidy criteria for EAS distance from large or medium hub airport. Other non-subsidized air service commenced after 90-day notice. Department order confirms ineligibility for subsidy.
+|-
+|[[Texas|TX]]
+|[[Brownwood, Texas|Brownwood]]
+|[[Brownwood Regional Airport]]
+|[[Dallas Fort Worth International Airport|Dallas-Ft. Worth]] (DFW)
+|[[Air Midwest]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1997-2402 1997-2402]
+|[https://www.regulations.gov/document/DOT-OST-1997-2402-0068 2005-1-14]
+|Mar 13, 2005
+|Exceeded $200 subsidy cap.
+|-
+|[[California|CA]]
+|[[Palmdale, California|Palmdale]]/[[Lancaster, California|Lancaster]]
+|[[Palmdale Regional Airport]]
+|[[North Las Vegas Airport|North Las Vegas]] (LVT)
+|[[Scenic Airlines]]
+|[[Regional aircraft|Regional Aircraft]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-2005-23350 2005-23350]
+|[https://www.regulations.gov/document/DOT-OST-2005-23350-0004 2006-1-8]
+|Jan 14, 2006
+|Airport does not meet subsidy criteria for EAS distance from large or medium hub airport
+|-
+|[[North Carolina|NC]]
+|[[Hickory, North Carolina|Hickory]]
+|[[Hickory Regional Airport]]
+|[[Hartsfield–Jackson Atlanta International Airport|Atlanta]] (ATL)
+|[[Atlantic Southeast Airlines]]
+|[[Bombardier CRJ|CRJ Regional Aircraft]] / 40
+|[https://www.regulations.gov/docket/DOT-OST-2005-22835 2005-22835]
+|[https://www.regulations.gov/document/DOT-OST-2005-22835-0002 2005-11-10]
+|Jan 23, 2006
+|Airport does not meet subsidy criteria for EAS distance from large or medium hub airport. Department encourages air service due to high levels of demand.
+|-
+|[[West Virginia|WV]]
+|[[Bluefield, West Virginia|Bluefield]]/[[Princeton, West Virginia|Princeton]]
+|[[Mercer County Airport (West Virginia)]]
+|[[Dulles International Airport|Washington-Dulles]] (IAD)
+|[[Colgan Air]] d.b.a. [[US Airways Express|U.S. Airways Express]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1997-2761 1997-2761]
+|[https://www.regulations.gov/document/DOT-OST-1997-2761-0040 2006-6-22]
+|Aug 1, 2006
+|Exceeded $200 subsidy cap.
+|-
+|[[Oklahoma|OK]]
+|[[Enid, Oklahoma|Enid]]
+|[[Enid Woodring Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN) via [[Liberal Mid-America Regional Airport|Liberal, KS]] (LBL)
+|[[Great Lakes Airlines]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1997-2401 1997-2401]
+|[https://www.regulations.gov/document/DOT-OST-1997-2401-0182 2006-7-25]
+|Sep 1, 2006
+|Exceeded $200 subsidy cap.
+|-
+|[[Oklahoma|OK]]
+|[[Ponca City, Oklahoma|Ponca City]]
+|[[Ponca City Regional Airport]]
+|[[Denver International Airport|Denver]] (DEN) via [[Dodge City Regional Airport|Dodge City, KS]] (DDC)
+|[[Great Lakes Airlines]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1997-2401 1997-2401]
+|[https://www.regulations.gov/document/DOT-OST-1997-2401-0182 2006-7-25]
+|Sep 1, 2006
+|Exceeded $200 subsidy cap.
+|-
+|[[Washington (state)|WA]]
+|[[Ephrata, Washington|Ephrata]]/[[Moses Lake, Washington|Moses Lake]]
+|[[Grant County International Airport|Moses Lake Municipal Airport]]
+|[[Boise Airport|Boise]] (BOI)
+----[[Portland International Airport|Portland]] (PDX)
+|[[Big Sky Airlines]]
+|[[Fairchild Swearingen Metroliner|Fairchild Metro II/23]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1998-3344 1998-3344]
+|[https://www.regulations.gov/document/DOT-OST-1998-3344-0035 2006-8-16]
+|Sep 1, 2006
+|Exceeded $200 subsidy cap.
+|-
+|[[Oregon|OR]]
+|[[Salem, Oregon|Salem]]
+|[[McNary Field]]
+|[[Salt Lake City International Airport|Salt Lake City]] (SLC)
+|[[SkyWest Airlines]] d.b.a. [[Delta Connection]]
+|[[Regional jet|Regional jets]] / 50
+|[https://www.regulations.gov/docket/DOT-OST-2008-0221 2008-0221]
+|[https://www.regulations.gov/document/DOT-OST-2008-0221-0002 2008-8-10]
+|Oct 12, 2008
+|Airport does not meet subsidy criteria for EAS distance from large or medium hub airport
+|-
+|[[South Dakota|SD]]
+|[[Brookings, South Dakota|Brookings]]
+|[[Brookings Regional Airport]]
+|[[Minneapolis–Saint Paul International Airport|Minneapolis/St. Paul]] (MSP)
+|[[Great Lakes Airlines]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1997-2785 1997-2785]
+|[https://www.regulations.gov/document/DOT-OST-1997-2785-0115 2008-12-30]
+|Sep 30, 2009
+|Exceeded $200 subsidy cap<ref>{{Cite web |title=ESSENTIAL AIR SERVICE (EAS) COMMUNITIES ELIMINATED DUE TO PER-PASSENGER SUBSIDY CAPS |url=https://www.transportation.gov/sites/dot.gov/files/docs/EAS%20communities%20eliminated%20due%20to%20per%20passenger%20subsidy%20caps_Oct2016_0.pdf |url-status=live |access-date=November 4, 2026 |website=transportation.gov}}</ref>
+|-
+|[[California|CA]]
+|[[Oxnard, California|Oxnard]]/[[Ventura, California|Ventura]]
+|[[Oxnard Airport]]
+|[[Los Angeles International Airport|Los Angeles]] (LAX)
+|[[SkyWest Airlines]] d.b.a. [[United Express]]
+|[[Embraer EMB 120 Brasilia|Embraer EMB-120 Brasilia]] / 30
+|[https://www.regulations.gov/docket/DOT-OST-2010-0041 2010-0041]
+|[https://www.regulations.gov/document/DOT-OST-2010-0041-0002 2010-3-24]
+|Jun 8, 2010
+|Airport does not meet subsidy criteria for EAS distance from large or medium hub airport
+|-
+|[[New Mexico|NM]]
+|[[Alamogordo, New Mexico]]/[[Holloman AFB]]
+|[[Alamogordo–White Sands Regional Airport]]
+|[[Albuquerque International Sunport|Albuquerque]] (ABQ)
+|[[New Mexico Airlines]]
+|[[Cessna Grand Caravan]] / 9
+|[https://www.regulations.gov/docket/DOT-OST-1996-1901 1996-1901]
+|[https://www.regulations.gov/document/DOT-OST-1996-1901-0103 2012-2-14]
+|Apr 1, 2012
+|Exceeded $1,000 subsidy cap
+|-
+|[[Nevada|NV]]
+|[[Ely, Nevada|Ely]]
+|[[Ely Airport]]
+|[[Harry Reid International Airport|Las Vegas]] (LAS)
+|[[Great Lakes Airlines]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1995-361 1995-361]
+|[https://www.regulations.gov/document/DOT-OST-1995-361 2012-12-14]
+|{{dts|2013|Mar|31|format=mdy}}
+|Exceeded $1000 per passenger subsidy cap in effect at the time.<ref>{{cite web |date=14 December 2012 |title=Order to Show Cause Proposing Termination of Essential Air Service Eligibility |url=http://www.regulations.gov/document/DOT-OST-1995-361-0147 |access-date=6 September 2026 |publisher=U.S. Department of Transportation |via=Regulations.gov |id=2012-12-8}}</ref>
+|-
+|[[Montana|MT]]
+|[[Lewistown, Montana|Lewistown]]
+|[[Lewistown Municipal Airport]]
+|[[Billings Logan International Airport|Billings]] (BIL)
+|[[Silver Airways]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1997-2605 1997-2605]
+|[https://www.regulations.gov/document/DOT-OST-1997-2605-0202 2013-6-13]
+|Jul 16, 2013
+|Exceeded $1,000 subsidy cap
+|-
+|[[Montana|MT]]
+|[[Miles City, Montana|Miles City]]
+|[[Miles City Airport]]
+|[[Billings Logan International Airport|Billings]] (BIL)
+|[[Silver Airways]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1997-2605 1997-2605]
+|[https://www.regulations.gov/document/DOT-OST-1997-2605-0202 2013-6-13]
+|Jul 16, 2013
+|Exceeded $1,000 subsidy cap
+|-
+|[[Georgia (U.S. state)|GA]]
+|[[Athens, Georgia|Athens]]
+|[[Athens–Ben Epps Airport]]
+|[[Nashville International Airport|Nashville]] (BNA)
+|[[SeaPort Airlines (2008–2016)|Seaport Airlines]]
+|[[Cessna Grand Caravan]]
+|[https://www.regulations.gov/docket/DOT-OST-2002-11348 2002-11348]
+|[https://www.regulations.gov/document/DOT-OST-2008-0299-0072 2014-6-6]
+|Sep 30, 2014
+|Below 10 passenger enplanement requirement and did not submit an objection.
+|-
+|[[Arizona|AZ]]
+|[[Kingman, Arizona|Kingman]]
+|[[Kingman Airport (Arizona)]]
+|[[Los Angeles International Airport|Los Angeles]] (LAX) ''or''
+----[[Phoenix Sky Harbor International Airport|Phoenix]] (PHX)
+|[[Great Lakes Airlines]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1996-1899 1996-1899]
+|[https://www.regulations.gov/document/DOT-OST-1996-1899-0224 2015-3-6]
+|May 1, 2015
+|Exceeded $1,000 subsidy cap
+|-
+|[[Kansas|KS]]
+|[[Great Bend, Kansas|Great Bend]]
+|[[Great Bend Municipal Airport]]
+|[[Kansas City International Airport|Kansas City]] (MCI)
+|[[SeaPort Airlines (2008–2016)|Seaport Airlines]]
+|[[Cessna Grand Caravan]]
+|[https://www.regulations.gov/docket/DOT-OST-1998-3496 1998-3496]
+|[https://www.regulations.gov/document/DOT-OST-1998-3496-0080 2016-5-14]
+|May 20, 2016
+|Exceeded $1,000 subsidy cap
+|-
+|[[Wyoming|WY]]
+|[[Worland, Wyoming|Worland]]
+|[[Worland Municipal Airport]]
+|[[Denver International Airport|Denver]] (DEN) via [[Central Wyoming Regional Airport|Riverton, WY]] (RIV)
+|[[Great Lakes Airlines]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-1997-2981 1997-2981]
+|[https://www.regulations.gov/document/DOT-OST-1997-2981-0084 2016-5-16]
+|Sep 30, 2016
+|Exceeded $1,000 subsidy cap
+|-
+|[[South Dakota|SD]]
+|[[Huron, South Dakota|Huron]]
+|[[Huron Regional Airport]]
+|[[Minneapolis–Saint Paul International Airport|Minneapolis/St. Paul]] (MSP)
+|[[Great Lakes Airlines]]
+|[[Beechcraft 1900|Beechcraft 1900D]] / 19
+|[https://www.regulations.gov/docket/DOT-OST-2000-7138 2000-7138]
+|[https://www.regulations.gov/document/DOT-OST-2000-7138-0067 2014-7-10]
+|{{dts|2016|Sep|30|format=mdy}}
+|Exceeded $1,000 subsidy cap
+|-
+|[[New York (state)|NY]]
+|[[Jamestown, New York|Jamestown]]
+|[[Chautauqua County/Jamestown Airport]]
+|[[Pittsburgh International Airport|Pittsburgh]] (PIT)
+|[[Southern Airways Express]]
+|[[Cessna 208 Caravan]] / 9
+|[https://www.regulations.gov/docket/DOT-OST-2003-14950 2003-14950]
+|[https://www.regulations.gov/document/DOT-OST-2003-14950-0123 2017-12-2]
+|Jan 16, 2018
+|Not compliant with the Subsidy Cap and ten-enplanement requirement, and denies the community’s request for a waiver for these requirements. Numerous attempts to re-establish essential air service have failed.<ref>{{Cite web |last=Beam |first=Adam |date=2026-07-15 |title=DOT denies Chautauqua County's bid to restore Essential Air Service at Jamestown Airport |url=https://www.wkbw.com/chautauqua-county/dot-denies-chautauqua-countys-bid-to-restore-essential-air-service-at-jamestown-airport |access-date=2026-09-24 |website=WKBW 7 News Buffalo |language=en}}</ref>
+|-
+|[[Maryland|MD]]
+|[[Hagerstown]]
+|[[Hagerstown Regional Airport]]
+|[[Baltimore/Washington International Airport|Baltimore]] (BWI)
+----[[Pittsburgh International Airport|Pittsburgh]] (PIT)
+|[[Southern Airways Express]]
+|[[Cessna 208 Caravan]] / 9
+|[https://www.regulations.gov/docket/DOT-OST-2006-25228 2006-25228]
+|[https://www.regulations.gov/document/DOT-OST-2006-25228-0088 2019-8-17]
+|{{dts|2019|Oct|18|format=mdy}}
+|Below 10 passenger enplanement requirement and exceeded $200 subsidy cap.
+|-
+|[[Pennsylvania|PA]]
+|[[Franklin, Pennsylvania|Franklin]] / [[Oil City, Pennsylvania|Oil City]]
+|[[Venango Regional Airport]]
+|[[Pittsburgh International Airport|Pittsburgh]] (PIT)
+|[[Southern Airways Express]]
+|[[Cessna 208 Caravan]] / 9
+|[https://www.regulations.gov/docket/DOT-OST-1997-2523 1997-2523]
+|[https://www.regulations.gov/document/DOT-OST-1997-2523-0258 2019-8-17]
+|{{dts|2019|Oct|18|format=mdy}}
+|Below 10 passenger enplanement requirement and exceeded $200 subsidy cap.
+|}
+
+=== Alaska ===
+{| class="wikitable sortable"
+!Community
+!Airport
+!Service to hub(s)
+!Carrier
+!Aircraft
+!Docket
+!Order
+!Ended
+!Reason
+|-
+|[[Klawock, Alaska|Klawock]]
+|[[Klawock Airport]]
+|[[Ketchikan International Airport|Ketchikan]] (KTN)
+|[[L.A.B. Flying Service]]
+|[[Piper Cherokee]]
+|[https://www.regulations.gov/docket/DOT-OST-2006-26002 2006-26002]
+|[https://www.regulations.gov/document/DOT-OST-2006-26002-0003 2006-10-7]
+|Oct 7, 2006
+|Community agreed to suspending service with reliable alternative transportation.
+|-
+|[[Chatham, Alaska|Chatham]]
+|[[Chatham Seaplane Base]]
+|[[Juneau International Airport|Juneau]] (JNU)
+|[[Ward Air]]
+|[[Cessna 185]] / 3, ''or''
+[[Cessna 206]] / 4, ''or''
+[[de Havilland Beaver]] / 6
+|[https://www.regulations.gov/docket/DOT-OST-1997-3134 1997-3134]
+|[https://www.regulations.gov/document/DOT-OST-1997-3134-0043 2018-8-15]
+|{{dts|2018|Sep|30|format=mdy}}
+|Low resident count, no objections to terminating service
+|-
+|[[Rampart, Alaska|Rampart]]
+|[[Rampart Airport]]
+|[[Fairbanks International Airport|Fairbanks]] (FAI)
+|[[Warbelow's Air Ventures]]
+|[[Piper Navajo]] / 9
+|[https://www.regulations.gov/docket/DOT-OST-2008-0201 2008-0201]
+|[https://www.regulations.gov/document/DOT-OST-2008-0201-0038 2016-8-2]
+|{{dts|2016|Aug|02|format=mdy}}
+|Subsidy no longer required
+|-
+|[[Funter Bay]]
+|[[Funter Bay Seaplane Base]]
+|[[Juneau International Airport|Juneau]] (JNU)
+|[[Ward Air]]
+|[[Cessna 185]] / 3, ''or''
+[[Cessna 206]] / 4, ''or''
+[[de Havilland Beaver]] / 6
+|[https://www.regulations.gov/docket/DOT-OST-1997-3134 1997-3134]
+|[https://www.regulations.gov/document/DOT-OST-1997-3134-0043 2018-8-15]
+|{{dts|2018|Sep|30|format=mdy}}
+|Low resident count, no objections to terminating service
+|}
+
+== See also ==
+{{portal|Aviation
+}}
+
+* [[Surface and Air Transportation Programs Extension Act of 2011]]
+* [[Public service obligation]]
+
+== References ==
+<references responsive="0"></references>
+
+== External links ==
+
+* [https://www.transportation.gov/policy/aviation-policy/small-community-rural-air-service/essential-air-service US Department of Transportation: Policy – Essential Air Service]
+* [https://www.transportation.gov/office-policy/aviation-policy/essential-air-service-reports US Department of Transportation: Policy – Essential Air Service Reports]
+{{authority control}}
+
+[[Category:Essential Air Service| ]]
+[[Category:United States Department of Transportation]]
+[[Category:Aviation in Alaska]]
+[[Category:Aviation law]]

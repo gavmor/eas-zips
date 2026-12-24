@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+data/raw/airports.csv
+data/raw/gaz_zcta.zip

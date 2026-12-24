@@ -1,0 +1,57 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {"text": "Essential Air Service: 33,791 ZIP codes vs. current and former EAS airports",
+            "subtitle": "ZIPs within 50 mi of a current EAS airport / only of a former one / neither. Airports: ring = current, cross = former."},
+  "width": 1000,
+  "height": 620,
+  "projection": {"type": "albersUsa"},
+  "layer": [
+    {
+      "data": {"url": "../data/zcta_eas.csv"},
+      "mark": {"type": "square", "size": 2, "opacity": 0.8},
+      "transform": [{"filter": "datum.class == 'neither'"}],
+      "encoding": {
+        "longitude": {"field": "lon", "type": "quantitative"},
+        "latitude": {"field": "lat", "type": "quantitative"},
+        "color": {"value": "#d0d0d0"}
+      }
+    },
+    {
+      "data": {"url": "../data/zcta_eas.csv"},
+      "mark": {"type": "square", "size": 3, "opacity": 0.9},
+      "transform": [{"filter": "datum.class != 'neither'"}],
+      "encoding": {
+        "longitude": {"field": "lon", "type": "quantitative"},
+        "latitude": {"field": "lat", "type": "quantitative"},
+        "color": {
+          "field": "class", "type": "nominal", "title": "ZIP centroid within 50 mi of",
+          "scale": {"domain": ["served", "former"], "range": ["#1b9e77", "#d95f02"]},
+          "legend": {"values": ["served", "former"], "labelExpr": "datum.value == 'served' ? 'a current EAS airport' : 'a former EAS airport only'"}
+        },
+        "tooltip": [
+          {"field": "zcta", "title": "ZCTA"},
+          {"field": "near_current", "title": "Nearest current EAS"},
+          {"field": "near_current_mi", "title": "mi"},
+          {"field": "near_former", "title": "Nearest former EAS"},
+          {"field": "near_former_mi", "title": "mi "}
+        ]
+      }
+    },
+    {
+      "data": {"url": "../data/eas_airports.csv"},
+      "mark": {"type": "point", "size": 70, "filled": false, "strokeWidth": 1.5},
+      "encoding": {
+        "longitude": {"field": "lon", "type": "quantitative"},
+        "latitude": {"field": "lat", "type": "quantitative"},
+        "shape": {"field": "status", "type": "nominal",
+                  "scale": {"domain": ["current", "alternate", "former"], "range": ["circle", "circle", "cross"]},
+                  "legend": {"title": "EAS airport"}},
+        "color": {"field": "status", "type": "nominal",
+                  "scale": {"domain": ["current", "alternate", "former"], "range": ["#004d3a", "#004d3a", "#8a3a00"]},
+                  "legend": null},
+        "tooltip": [{"field": "community"}, {"field": "airport"}, {"field": "status"}, {"field": "ended"}]
+      }
+    }
+  ],
+  "config": {"view": {"stroke": null}}
+}

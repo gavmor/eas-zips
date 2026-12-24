@@ -1,0 +1,248 @@
+status,state,community,airport,ended,lat,lon,ident
+current,AZ,Prescott,Ernest A. Love Field,,34.653502,-112.419883,KPRC
+current,AR,Harrison,Boone County Airport,,36.26150131225586,-93.15470123291016,KHRO
+current,AR,Hot Springs,Memorial Field Airport,,34.4788,-93.096262,KHOT
+current,AR,Jonesboro,Jonesboro Municipal Airport,,35.83169937133789,-90.64640045166016,KJBR
+current,CA,El Centro,Imperial County Airport,,32.83539,-115.574026,KIPL
+current,CA,Merced,Merced Regional Airport,,37.284698,-120.514,KMCE
+current,CO,Alamosa,San Luis Valley Regional Airport,,37.434898,-105.866997,KALS
+current,CO,Cortez,Cortez Municipal Airport,,37.303001,-108.627998,KCEZ
+current,CO,Pueblo,Pueblo Memorial Airport,,38.289101,-104.497002,KPUB
+current,HI,Hana,Hana Airport,,20.795601,-156.014008,PHHN
+current,HI,Kamuela,Waimea-Kohala Airport,,20.001301,-155.667999,PHMU
+current,HI,Kalaupapa,Kalaupapa Airport,,21.211,-156.973999,PHLU
+current,HI,Lānaʻi,Lanai Airport,,20.785675,-156.951324,PHNY
+current,IA,Fort Dodge,Fort Dodge Regional Airport,,42.552624,-94.191237,KFOD
+current,IA,Mason City,Mason City Municipal Airport,,43.159801,-93.329716,KMCW
+current,IA,Sioux City,Sioux Gateway Airport,,42.397605,-96.382237,KSUX
+current,IA,Waterloo,Waterloo Regional Airport,,42.557098388671875,-92.40029907226562,KALO
+current,IL,Decatur,Decatur Airport,,39.834598541259766,-88.8656997680664,KDEC
+current,IL,Marion / Herrin,Veterans Airport of Southern Illinois,,37.751208,-89.016568,KMWA
+current,KS,Dodge City,Dodge City Regional Airport,,37.76340103149414,-99.9655990600586,KDDC
+current,KS,Garden City,Garden City Regional Airport,,37.9275016785,-100.723999023,KGCK
+current,KS,Hays,Hays Regional Airport,,38.844521,-99.273148,KHYS
+current,KS,"Liberal, KS / Guymon, OK",Liberal Mid-America Regional Airport,,37.0442009,-100.9599991,KLBL
+current,KS,Salina,Salina Regional Airport,,38.79100036621094,-97.6521987915039,KSLN
+current,KY,Owensboro,Owensboro–Daviess County Regional Airport,,37.74010086,-87.16680145,KOWB
+current,KY,Paducah,Barkley Regional Airport,,37.06079864501953,-88.7738037109375,KPAH
+current,ME,Augusta / Waterville,Augusta State Airport,,44.320598602299995,-69.7973022461,KAUG
+current,ME,Bar Harbor,Hancock County–Bar Harbor Airport,,44.45000076,-68.3615036,KBHB
+current,ME,Presque Isle,Presque Isle International Airport,,46.688999,-68.0448,KPQI
+current,ME,Rockland,Knox County Regional Airport,,44.060101,-69.099197,KRKD
+current,MI,Alpena,Alpena County Regional Airport,,45.0780983,-83.56030273,KAPN
+current,MI,Escanaba,Delta County Airport,,45.723199,-87.088623,KESC
+current,MI,Hancock / Houghton,Houghton County Memorial Airport,,47.168399810791016,-88.48909759521484,KCMX
+current,MI,Iron Mountain / Kingsford,Ford Airport,,45.81911,-88.114557,KIMT
+current,MI,"Ironwood, MI / Ashland, WI",Gogebic–Iron County Airport,,46.525298,-90.131578,KIWD
+current,MI,Muskegon,Muskegon County Airport,,43.169498,-86.238197,KMKG
+current,MI,Pellston,Pellston Regional Airport,,45.57089996,-84.79669952,KPLN
+current,MI,Sault Ste. Marie,Chippewa County International Airport,,46.242038,-84.462082,KCIU
+current,MN,Bemidji,Bemidji Regional Airport,,47.50939941,-94.93370056,KBJI
+current,MN,Brainerd,Brainerd Lakes Regional Airport,,46.402861,-94.129727,KBRD
+current,MN,Chisholm / Hibbing,Range Regional Airport,,47.384831,-92.836905,KHIB
+current,MN,International Falls,Falls International Airport,,48.566200256347656,-93.4030990600586,KINL
+current,MN,Thief River Falls,Thief River Falls Regional Airport,,48.065701,-96.184998,KTVF
+current,MO,Cape Girardeau / Sikeston,Cape Girardeau Regional Airport,,37.2253,-89.570801,KCGI
+current,MO,Fort Leonard Wood,Waynesville–St. Robert Regional Airport,,37.7416,-92.140701,KTBN
+current,MO,Joplin,Joplin Regional Airport,,37.151798,-94.498299,KJLN
+current,MO,Kirksville,Kirksville Regional Airport,,40.09349822998047,-92.5448989868164,KIRK
+current,MS,Greenville,Greenville Mid-Delta Airport,,33.482899,-90.985603,KGLH
+current,MS,Hattiesburg / Laurel,Hattiesburg–Laurel Regional Airport,,31.4671,-89.337097,KPIB
+current,MS,Meridian,Meridian Regional Airport,,32.3326,-88.7519,KMEI
+current,MT,Butte,Bert Mooney Airport,,45.95479965209961,-112.49700164794922,KBTM
+current,MT,Glasgow,Glasgow Valley County Airport,,48.212502,-106.614998,KGGW
+current,MT,Glendive,Dawson Community Airport,,47.137658,-104.80691,KGDV
+current,MT,Havre,Havre City–County Airport,,48.541387,-109.762859,KHVR
+current,MT,Sidney,Sidney–Richland Municipal Airport,,47.705141,-104.194422,KSDY
+current,MT,West Yellowstone,Yellowstone Airport,,44.6884,-111.117996,KWYS
+current,MT,Wolf Point,L. M. Clayton Airport,,48.094501,-105.574997,KOLF
+current,ND,Devils Lake,Devils Lake Regional Airport,,48.115454,-98.908796,KDVL
+current,ND,Dickinson,Dickinson Theodore Roosevelt Regional Airport,,46.797533,-102.801905,KDIK
+current,ND,Jamestown,Jamestown Regional Airport,,46.92969894,-98.67819977,KJMS
+current,NE,Alliance,Alliance Municipal Airport,,42.052543,-102.803965,KAIA
+current,NE,Chadron,Chadron Municipal Airport,,42.837601,-103.095001,KCDR
+current,NE,Grand Island,Central Nebraska Regional Airport,,40.967498779296875,-98.30960083007812,KGRI
+current,NE,Kearney,Kearney Regional Airport,,40.727001,-99.006798,KEAR
+current,NE,McCook,McCook Ben Nelson Regional Airport,,40.207787,-100.592794,KMCK
+current,NE,North Platte,North Platte Regional Airport,,41.12620163,-100.6839981,KLBF
+current,NE,Scottsbluff,Western Nebraska Regional Airport,,41.87400055,-103.5960007,KBFF
+current,NH,"Lebanon, NH / White River Junction, VT",Lebanon Municipal Airport,,43.626098632799994,-72.30419921880001,KLEB
+current,NM,Carlsbad,Cavern City Air Terminal,,32.337501525878906,-104.26300048828125,KCNM
+current,NM,Clovis,Clovis Regional Airport,,36.452494,-105.67749,KSKX
+current,NM,Silver City / Hurley / Deming,Grant County Airport,,32.636701,-108.154736,KSVC
+current,NY,Massena,Massena International Airport,,44.936157,-74.844304,KMSS
+current,NY,Ogdensburg,Ogdensburg International Airport,,44.6819,-75.4655,KOGS
+current,NY,Saranac Lake / Lake Placid,Adirondack Regional Airport,,44.38691,-74.204629,KSLK
+current,NY,Watertown,Watertown International Airport,,43.991901,-76.021698,KART
+current,OR,Pendleton,Eastern Oregon Regional Airport,,45.695099,-118.841003,KPDT
+current,PA,Bradford,Bradford Regional Airport,,41.8031005859375,-78.64009857177734,KBFD
+current,PA,DuBois,DuBois Regional Airport,,41.17829895,-78.8986969,KDUJ
+current,PA,Johnstown,Johnstown–Cambria County Airport,,40.31610107421875,-78.83390045166016,KJST
+current,PA,Lancaster,Lancaster Airport,,40.121700286865234,-76.29609680175781,KLNS
+current,PR,Mayagüez,Eugenio María de Hostos Airport,,18.255699,-67.148499,TJMZ
+current,SD,Aberdeen,Aberdeen Regional Airport,,45.449100494384766,-98.42179870605469,KABR
+current,SD,Pierre,Pierre Regional Airport,,44.38270187,-100.2860031,KPIR
+current,SD,Watertown,Watertown Regional Airport,,44.91400146,-97.15470123,KATY
+current,TN,Jackson,Jackson Regional Airport,,35.599899,-88.915604,KMKL
+current,TX,Victoria,Victoria Regional Airport,,28.85260009765625,-96.91850280761719,KVCT
+current,UT,Cedar City,Cedar City Regional Airport,,37.70100021362305,-113.0989990234375,KCDC
+current,UT,Moab,Canyonlands Regional Airport,,38.755001,-109.754997,KCNY
+current,UT,Vernal,Vernal Regional Airport,,40.436214,-109.511661,KVEL
+current,VT,Rutland,Rutland–Southern Vermont Regional Airport,,43.5294,-72.9496,KRUT
+current,VA,Staunton,Shenandoah Valley Regional Airport,,38.263802,-78.8964,KSHD
+current,WI,Eau Claire,Chippewa Valley Regional Airport,,44.86579895019531,-91.48429870605469,KEAU
+current,WI,Rhinelander,Rhinelander–Oneida County Airport,,45.63119888305664,-89.46749877929688,KRHI
+current,WV,Clarksburg / Fairmont,North Central West Virginia Airport,,39.2966,-80.228104,KCKB
+current,WV,Lewisburg,Greenbrier Valley Airport,,37.857914,-80.400438,KLWB
+current,WV,Morgantown,Morgantown Municipal Airport,,39.643305,-79.917598,KMGW
+current,WV,"Parkersburg, WV / Marietta, OH",Mid-Ohio Valley Regional Airport,,39.3451,-81.439201,KPKB
+current,WY,Cody,Yellowstone Regional Airport,,44.520199,-109.024002,KCOD
+current,WY,Laramie,Laramie Regional Airport,,41.31209945678711,-105.67500305175781,KLAR
+current,Adak,Adak Airport,Anchorage,,61.179004,-149.992561,PANC
+current,Akutan,"Grant Aviation Akutan Airport
+Maritime Helicopters
+Akutan Seplane Base",Unalaska/Dutch Harbor,,53.89881,-166.544996,PADU
+current,Alitak,Alitak Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
+current,Amook Bay,Amook Bay Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
+current,Angoon,Angoon Seaplane Base,Juneau,,58.354935,-134.574416,PAJN
+current,Atka,Atka Airport,Unalaska/Dutch Harbor,,53.89881,-166.544996,PADU
+current,Central,Central Airport,Fairbanks,,64.815102,-147.856003,PAFA
+current,Chisana,Chisana Airport,Tok,,63.32949829,-142.9539948,PFTO
+current,Circle,Circle City Airport,Fairbanks,,64.815102,-147.856003,PAFA
+current,Cordova,Merle K. (Mudhole) Smith Airport,Anchorage,,61.179004,-149.992561,PANC
+current,Diomede,Diomede Heliport,Nome,,64.51219940185547,-165.44500732421875,PAOM
+current,Elfin Cove,Elfin Cove Seaplane Base,Juneau,,58.354935,-134.574416,PAJN
+current,Excursion Inlet,Excursion Inlet Seaplane Base,Juneau,,58.354935,-134.574416,PAJN
+current,Gulkana,Gulkana Airport,Anchorage,,61.179004,-149.992561,PANC
+current,Gustavus,Gustavus Airport,Juneau,,58.354935,-134.574416,PAJN
+current,Healy Lake,Healy Lake Airport,Fairbanks,,64.815102,-147.856003,PAFA
+current,Hydaburg,Hydaburg Seaplane Base,Ketchikan Harbor,,55.349899,-131.677002,5KE
+current,Kake,Kake Seaplane Base,Juneau,,58.354935,-134.574416,PAJN
+current,Kitoi Bay,Kitoi Bay Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
+current,Lake Minchumina,Minchumina Airport,Fairbanks,,64.815102,-147.856003,PAFA
+current,Manley Hot Springs,Manley Hot Springs Airport,Fairbanks,,64.815102,-147.856003,PAFA
+current,May Creek,May Creek Airport,Gulkana,,62.155859,-145.454662,PAGK
+current,McCarthy,McCarthy Airport,Gulkana,,62.155859,-145.454662,PAGK
+current,McGrath,McGrath Airport,Anchorage-Merrill Field,,61.212792,-149.843988,PAMR
+current,Minto,Minto Al Wright Airport,Fairbanks,,64.815102,-147.856003,PAFA
+current,Moser Bay,Moser Bay Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
+current,Nikolski,Nikolski Air Station,Unalaska/Dutch Harbor,,53.89881,-166.544996,PADU
+current,Olga Bay,Olga Bay Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
+current,Pelican,Pelican Seaplane Base,Juneau,,58.354935,-134.574416,PAJN
+current,Petersburg,Petersburg James A. Johnson Airport,Juneau,,58.354935,-134.574416,PAJN
+current,Port Alexander,Port Alexander Seaplane Base,Sitka,,57.052101,-135.345993,A29
+current,Port Bailey,Port Bailey Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
+current,Port Williams,Port Williams Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
+current,St. George,St. George Airport,Unalaska/Dutch Harbor,,53.89881,-166.544996,PADU
+current,San Juan / Uganik,San Juan (Uganik) Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
+current,Seal Bay,Seal Bay Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
+current,Seward,Seward Airport,Anchorage,,61.179004,-149.992561,PANC
+current,Tatitlek,Tatitlek Airport,Anchorage-Merrill Field,,61.212792,-149.843988,PAMR
+current,Tenakee Springs,Tenakee Seaplane Base,Juneau,,58.354935,-134.574416,PAJN
+current,West Point,West Point Village Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
+current,Wrangell,Wrangell Airport,Ketchikan,,55.35559845,-131.7140045,PAKT
+current,Yakutat,Yakutat Airport,Anchorage,,61.179004,-149.992561,PANC
+current,Zachar Bay,Zachar Bay Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
+alternate,AL,Muscle Shoals,Northwest Alabama Regional Airport,,34.745123,-87.612981,KMSL
+alternate,AZ,Page,Page Municipal Airport,,36.924234,-111.447716,KPGA
+alternate,AZ,Show Low,Show Low Regional Airport,,34.264062,-110.007091,KSOW
+alternate,AR,El Dorado / Camden,South Arkansas Regional Airport at Goodwin Field,,33.221001,-92.813301,KELD
+alternate,CA,Crescent City,Del Norte County Airport,,41.778929,-124.236403,KCEC
+alternate,GA,Macon,Middle Georgia Regional Airport,,32.69279861450195,-83.64920043945312,KMCN
+alternate,IA,Burlington,Southeast Iowa Regional Airport,,40.783199310302734,-91.12550354003906,KBRL
+alternate,IL,"Quincy, IL / Hannibal, MO",Quincy Regional Airport,,39.942699,-91.194603,KUIN
+alternate,MI,Manistee / Ludington,Manistee County Blacker Airport,,44.272707,-86.246495,KMBL
+alternate,MS,Tupelo,Tupelo Regional Airport,,34.26810073852539,-88.7698974609375,KTUP
+alternate,NY,Plattsburgh,Plattsburgh International Airport,,44.650902,-73.468102,KPBG
+alternate,PA,Altoona,Altoona–Blair County Airport,,40.296398,-78.32,KAOO
+alternate,WV,Beckley,Raleigh County Memorial Airport,,37.7873,-81.124199,KBKW
+former,GA,Moultrie/Thomasville,Moultrie Municipal Airport,"Oct 1, 1989",31.084899902300002,-83.8032989502,KMGR
+former,KS,Independence/Parsons/Coffeyville,Independence Municipal Airport (Kansas),"Oct 1, 1989",37.1584014893,-95.77839660640001,KIDP
+former,IN,Kokomo/Logansport/Peru,Kokomo Municipal Airport,"Oct 1, 1989",40.528198242188,-86.05899810791,KOKK
+former,ME,Lewiston/Auburn,Auburn/Lewiston Municipal Airport,"Oct 1, 1989",44.048500061,-70.2835006714,KLEW
+former,KS,Hutchinson,Hutchinson Municipal Airport (Kansas),"Oct 1, 1989",38.0654983521,-97.86060333250002,KHUT
+former,WI,Beloit/Janesville,Southern Wisconsin Regional Airport,"Oct 1, 1989",42.620300293,-89.0416030884,KJVL
+former,AZ,Winslow,Winslow–Lindbergh Regional Airport,"Jan 1, 1990",35.021900177,-110.722999573,KINW
+former,NC,Rocky Mount/Wilson,Rocky Mount–Wilson Regional Airport,"Jan 1, 1990",35.8563,-77.891899,KRWI
+former,CA,Blythe,Blythe Airport,"Jan 1, 1990",33.6192016602,-114.717002869,KBLH
+former,NC,Winston-Salem,Smith Reynolds Airport,"Jan 1, 1990",36.13370132446289,-80.22200012207031,KINT
+former,IN,Elkhart,Elkhart Municipal Airport,Reduced funding to meet basic EAS under guidelines set by Public Law 100-223,41.7193984985,-86.00319671630001,KEKM
+former,OH,Mansfield,Mansfield Lahm Regional Airport,Reduced funding to meet basic EAS under guidelines set by Public Law 100-223,40.82139968869999,-82.5166015625,KMFD
+former,IA,Clinton,Clinton Airport,"Jan 1, 1990",41.8311004639,-90.3291015625,KCWI
+former,OK,McAlester,McAlester Regional Airport,"Jan 1, 1990",34.882401,-95.783501,KMLC
+former,MA,New Bedford/Fall River,-,"Jan 1, 1990",41.67610168457031,-70.95690155029297,KEWB
+former,MI,Benton Harbor/St. Joseph,Southwest Michigan Regional Airport,"Jan 1, 1990",42.128601074200006,-86.4284973145,KBEH
+former,TN/KY,Clarksville/Fort Campbell/Hopkinsville,Clarksville–Montgomery County Regional Airport,"Jan 1, 1990",36.6218986511,-87.4150009155,KCKV
+former,MI,Jackson,Jackson County Airport (Michigan),"Jan 1, 1990",42.260509,-84.463019,KJXN
+former,TX,Brownsville,Brownsville/South Padre Island International Airport,"Jan 1, 1990",25.907238,-97.425235,KBRO
+former,MI,Battle Creek,W. K. Kellogg Airport,"Jan 1, 1990",42.307301,-85.251503,KBTL
+former,TX,Temple,Draughon–Miller Central Texas Regional Airport,"Jan 1, 1990",31.1525,-97.407799,KTPL
+former,NE,Columbus,Columbus Municipal Airport (Nebraska),"Jan 1, 1990",41.448145,-97.340174,KOLU
+former,VT,Montpelier/Barre,Edward F. Knapp State Airport,"Jan 1, 1990",44.20349884,-72.56230164,KMPV
+former,NE,Sidney,Sidney–Richland Municipal Airport,"Jan 1, 1990",47.705141,-104.194422,KSDY
+former,WI,Manitowoc,Manitowoc County Airport,"Jan 1, 1990",44.127116,-87.681983,KMTW
+former,AL,Gadsen,Northeast Alabama Regional Airport,"Dec 1, 1993",33.972599,-86.088996,KGAD
+former,NH,Laconia,Laconia Municipal Airport,"Dec 1, 1993",43.572701,-71.4189,KLCI
+former,CA,Stockton,Stockton Metropolitan Airport,"Dec 1, 1993",37.893279,-121.238079,KSCK
+former,IL,Galesburg,Galesburg Municipal Airport,"Dec 1, 1993",40.938,-90.431099,KGBG
+former,TX,Paris,Cox Field,"Dec 1, 1993",33.636600494385,-95.450798034668,KPRX
+former,IN,Bloomington,Central Illinois Regional Airport,"Dec 1, 1993",40.4771,-88.915901,KBMI
+former,VA,Hot Springs,Ingalls Field Airport,"Dec 1, 1993",37.95140076,-79.83390045,KHSP
+former,IN,Muncie/Anderson/New Castle,Delaware County Regional Airport,"Dec 1, 1993",40.242298,-85.395897,KMIE
+former,WV,Elkins,Elkins-Randolph County Airport,"Dec 1, 1993",38.889759,-79.857651,KEKN
+former,NJ,Trenton,Trenton–Mercer Airport,"Jun 8, 1994",40.276699,-74.813499,KTTN
+former,IL,Danville,Vermilion Regional Airport,"Nov 30, 1994",40.199124,-87.59663,KDNV
+former,VA,Danville,Danville Airport,"Oct 1, 1995",36.572899,-79.336098,KDAN
+former,MN,Worthington,Worthington Municipal Airport,"Nov 27, 1995",43.65477,-95.577364,KOTG
+former,AL,Anniston,Anniston Regional Airport,"Jun 1, 1996",33.5882,-85.8581,KANB
+former,IL,Sterling/Rock Falls,Whiteside County Airport,"Apr 12, 1999",41.742175,-89.673629,KSQI
+former,IN,Terre Haute,Terre Haute Regional Airport,"Jun 2, 1999",39.4515,-87.307602,KHUF
+former,IL,Mt. Vernon,Mount Vernon Airport,"Oct 30, 1999",38.322774,-88.859257,KMVN
+former,CT,Bridgeport,Sikorsky Memorial Airport,"Nov 29, 1999",41.163502,-73.126198,KBDR
+former,MN,Fairmont,Fairmont Municipal Airport (Minnesota),"Jan 6, 2000",43.643901825,-94.4156036377,KFRM
+former,KS,Goodland,Goodland Municipal Airport,"Apr 1, 2000",39.370701,-101.699753,KGLD
+former,CO,Lamar,Lamar Municipal Airport (Colorado),"Apr 1, 2000",38.066407,-102.691373,KLAA
+former,IL,Mattoon/Charleston,Coles County Memorial Airport,"Feb 13, 2001",39.477901,-88.279198,KMTO
+former,SD,Yankton,Chan Gurney Municipal Airport,"Apr 30, 2001",42.916698455811,-97.385902404785,KYKN
+former,IA,Ottumwa,Ottumwa Regional Airport,"Oct 1, 2001",41.106368,-92.449837,KOTM
+former,CA,Santa Rosa,Charles M. Schulz–Sonoma County Airport,"Nov 14, 2001",38.50899887,-122.8130035,KSTS
+former,NY,Utica,Oneida County Airport,"Jun 30, 2002",43.143187,-75.379914,US-9350
+former,NM,Gallup,Gallup Municipal Airport,"Jul 29, 2002",35.511653,-108.788166,KGUP
+former,OH,Youngstown,Youngstown–Warren Regional Airport,"Sep 9, 2002",41.26070023,-80.67910004,KYNG
+former,MA,Worcester,Worcester Regional Airport,"Feb 23, 2003",42.2673,-71.875702,KORH
+former,WI,Oshkosh,Wittman Regional Airport,"Mar 1, 2003",43.98440170288086,-88.55699920654297,KOSH
+former,KS,Topeka,Topeka Regional Airport,"May 1, 2003",38.950901,-95.663597,KFOE
+former,MS,Columbus,Golden Triangle Regional Airport,"Jun 6, 2003",33.450298,-88.5914,KGTR
+former,NJ,Atlantic City,Atlantic City International Airport,"Sep 2, 2003",39.456201,-74.577511,KACY
+former,CT,New London/Groton,Groton–New London Airport,"Sep 2, 2003",41.330101,-72.045097,KGON
+former,IN,Lafayette,Purdue University Airport,"Feb 15, 2004",40.412875,-86.939363,KLAF
+former,NE,Norfolk,Norfolk Regional Airport,"May 25, 2004",41.985500335693,-97.435096740723,KOFK
+former,MA,Bedford,Hanscom Field,"May 31, 2004",42.470001,-71.289001,KBED
+former,PA,Reading,Reading Regional Airport,"Aug 25, 2004",40.378502,-75.965202,KRDG
+former,NM,Santa Fe,Santa Fe Regional Airport,"Mar 1, 2005",35.6171,-106.088997,KSAF
+former,TX,Brownwood,Brownwood Regional Airport,"Mar 13, 2005",31.793600082399998,-98.9564971924,KBWD
+former,CA,Palmdale/Lancaster,Palmdale Regional Airport,"Jan 14, 2006",34.629398,-118.084999,KPMD
+former,NC,Hickory,Hickory Regional Airport,"Jan 23, 2006",35.74110031,-81.38950348,KHKY
+former,WV,Bluefield/Princeton,Mercer County Airport (West Virginia),"Aug 1, 2006",37.295799,-81.207703,KBLF
+former,OK,Enid,Enid Woodring Regional Airport,"Sep 1, 2006",36.3791999817,-97.7910995483,KWDG
+former,OK,Ponca City,Ponca City Regional Airport,"Sep 1, 2006",36.73199844,-97.09980011,KPNC
+former,WA,Ephrata/Moses Lake,Moses Lake Municipal Airport,"Sep 1, 2006",47.20769882,-119.3199997,KMWH
+former,OR,Salem,McNary Field,"Oct 12, 2008",44.9095,-123.002998,KSLE
+former,SD,Brookings,Brookings Regional Airport,"Sep 30, 2009",44.304798,-96.816902,KBKX
+former,CA,Oxnard/Ventura,Oxnard Airport,"Jun 8, 2010",34.200801849365,-119.20700073242,KOXR
+former,NM,"Alamogordo, New Mexico/Holloman AFB",Alamogordo–White Sands Regional Airport,"Apr 1, 2012",32.837818,-105.993149,KALM
+former,NV,Ely,Ely Airport,,39.29970169,-114.8420029,KELY
+former,MT,Lewistown,Lewistown Municipal Airport,"Jul 16, 2013",47.048429,-109.466143,KLWT
+former,MT,Miles City,Miles City Airport,"Jul 16, 2013",46.427268,-105.885372,KMLS
+former,GA,Athens,Athens–Ben Epps Airport,"Sep 30, 2014",33.948842,-83.325634,KAHN
+former,AZ,Kingman,Kingman Airport (Arizona),"May 1, 2015",35.259499,-113.938004,KIGM
+former,KS,Great Bend,Great Bend Municipal Airport,"May 20, 2016",38.344299,-98.8592,KGBD
+former,WY,Worland,Worland Municipal Airport,"Sep 30, 2016",43.965698,-107.950996,KWRL
+former,SD,Huron,Huron Regional Airport,,44.385201,-98.2285,KHON
+former,NY,Jamestown,Chautauqua County/Jamestown Airport,"Jan 16, 2018",42.15425,-79.254008,KJHW
+former,MD,Hagerstown,Hagerstown Regional Airport,,39.708771,-77.728014,KHGR
+former,PA,Franklin / Oil City,Venango Regional Airport,,41.3778991699,-79.8603973389,KFKL
+former,Klawock,Klawock Airport,Ketchikan,Community agreed to suspending service with reliable alternative transportation.,55.35559845,-131.7140045,PAKT
+former,Chatham,Chatham Seaplane Base,Juneau,"Low resident count, no objections to terminating service",58.354935,-134.574416,PAJN
+former,Rampart,Rampart Airport,Fairbanks,Subsidy no longer required,64.815102,-147.856003,PAFA
+former,Funter Bay,Funter Bay Seaplane Base,Juneau,"Low resident count, no objections to terminating service",58.354935,-134.574416,PAJN

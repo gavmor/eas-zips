@@ -1,0 +1,11 @@
+[project]
+name = "eas-zips"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "mwparserfromhell",
+    "pandas",
+    "scipy",
+    "pytest",
+    "vl-convert-python>=1.9.0.post1",
+]
