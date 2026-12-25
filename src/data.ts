@@ -2,8 +2,12 @@ import { autoType, csvParse } from "d3-dsv";
 import { useEffect, useMemo, useState } from "preact/hooks";
 import type { Airport, Route, ZctaRow } from "./schema";
 
+declare const BUILD_TOKEN: string | undefined;
+
 export async function loadCsv<T extends object>(name: string): Promise<T[]> {
-  const text = await (await fetch(`${import.meta.env.BASE_URL}data/${name}`)).text();
+  // undefined under vitest, where nothing is served over HTTP anyway
+  const v = typeof BUILD_TOKEN === "string" ? `?v=${BUILD_TOKEN}` : "";
+  const text = await (await fetch(`${import.meta.env.BASE_URL}data/${name}${v}`)).text();
   return csvParse(text, (d) => {
     const row = autoType(d) as Record<string, unknown>;
     // ZCTAs are strings with significant leading zeros; autoType read them as numbers.
