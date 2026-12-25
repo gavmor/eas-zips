@@ -7,9 +7,7 @@ import { resolve } from "node:path";
 import { geoDistance } from "d3-geo";
 import { tsvParse } from "d3-dsv";
 import { DATA, EARTH_MI, RAW, readCsv, writeCsv } from "./lib";
-
-export const THRESHOLD_MI = 50;
-export type EasClass = "served" | "former" | "neither";
+import { THRESHOLD_MI, type EasClass } from "../src/schema";
 
 export interface Site {
   ident: string;

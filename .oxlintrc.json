@@ -4,7 +4,6 @@
   "categories": { "correctness": "error", "suspicious": "warn" },
   "rules": {
     "react/react-in-jsx-scope": "off",
-    "react/immutability": "off",
     "import/no-unassigned-import": "off",
     "import/no-named-as-default": "off"
   },

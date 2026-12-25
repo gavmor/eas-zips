@@ -4,8 +4,9 @@ import initGoCart from "go-cart-wasm";
 import { compile } from "vega-lite";
 import { describe, expect, it } from "vitest";
 import { buildMesh, project, warpPoints, type Pt } from "./diffusion";
-import { airportKey, buildSpec, type Airport } from "./spec";
-import { summarize, type ZctaRow } from "./zips";
+import { buildSpec } from "./spec";
+import { aptKey, type Airport, type ZctaRow } from "./schema";
+import { summarize } from "./zips";
 
 const load = (f: string) =>
   csvParse(readFileSync(`data/${f}`, "utf8"), (d) => {
@@ -25,7 +26,7 @@ describe("diffusion warp", () => {
     }
     for (const a of airports) {
       const p = project(a.lon, a.lat);
-      if (p) pts.push({ id: airportKey(a), x: p[0], y: p[1] });
+      if (p) pts.push({ id: aptKey(a.ident), x: p[0], y: p[1] });
     }
     // 17k people: half in the Boston area (ZIPs 021xx), half spread over every 20th ZCTA
     const zips = rows.filter((_, i) => i % 20 === 0).map((r) => r.zcta);

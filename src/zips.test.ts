@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { extractZips, summarize, type ZctaRow } from "./zips";
+import type { ZctaRow } from "./schema";
+import { extractZips, summarize } from "./zips";
 
 const row = (zcta: string, cls: ZctaRow["class"], mi: number): ZctaRow => ({
   zcta,

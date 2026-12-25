@@ -1,45 +1,17 @@
 import type { TopLevelSpec } from "vega-lite";
 import { project } from "./diffusion";
-import type { ZctaRow } from "./zips";
-
-export interface Airport {
-  status: "current" | "alternate" | "former";
-  ident: string;
-  community: string;
-  airport: string;
-  ended: string;
-  lat: number;
-  lon: number;
-}
+import { aptKey, type Airport, type Positions, type Route, type ZctaRow } from "./schema";
 
 const COLORS = { served: "#1b9e77", former: "#d95f02", neither: "#7570b3" };
-
-export type Positions = Map<string, [number, number]>;
-
-export interface Route {
-  status: "current" | "alternate" | "former";
-  community: string;
-  origin: string;
-  hub: string;
-  hub_ident: string;
-  olat: number;
-  olon: number;
-  hlat: number;
-  hlon: number;
-  ended: string;
-  pax_2024: number;
-}
 
 export interface SpecOpts {
   width: number;
   dark: boolean;
-  /** warped positions keyed by ZCTA / "apt:<ident>"; absent = plain Albers USA */
+  /** warped positions keyed by ZCTA / aptKey(ident); absent = plain Albers USA */
   pos?: Positions;
   routes?: Route[];
   show?: { current: boolean; former: boolean };
 }
-
-export const airportKey = (a: Airport) => `apt:${a.ident}`;
 
 /** counts: pasted individuals per ZCTA. Background = every ZCTA, faint.
  *  Everything is drawn in Albers-USA pixel space (x, y) so a diffusion warp
@@ -61,7 +33,7 @@ export function buildSpec(
     return p ? [{ ...r, x: p[0], y: p[1] }] : [];
   });
   const airports = allAirports.flatMap((a) => {
-    const p = place(airportKey(a), a.lon, a.lat);
+    const p = place(aptKey(a.ident), a.lon, a.lat);
     return p ? [{ ...a, x: p[0], y: p[1] }] : [];
   });
   const mine = rows
@@ -71,8 +43,8 @@ export function buildSpec(
   const routeRows = routes.flatMap((r) => {
     const isFormer = r.status === "former";
     if (isFormer ? !show.former : !show.current) return [];
-    const a = place(`apt:${r.origin}`, r.olon, r.olat);
-    const b = place(`apt:${r.hub_ident}`, r.hlon, r.hlat);
+    const a = place(aptKey(r.origin), r.olon, r.olat);
+    const b = place(aptKey(r.hub_ident), r.hlon, r.hlat);
     if (!a || !b) return [];
     return [
       {
@@ -92,8 +64,8 @@ export function buildSpec(
   const hubs = [
     ...new Map(
       routes.flatMap((r) => {
-        const p = place(`apt:${r.hub_ident}`, r.hlon, r.hlat);
-        return p ? [[r.hub, { hub: r.hub, x: p[0], y: p[1] }] as const] : [];
+        const p = place(aptKey(r.hub_ident), r.hlon, r.hlat);
+        return p ? [[r.hub_ident, { hub: r.hub, x: p[0], y: p[1] }] as const] : [];
       }),
     ).values(),
   ];

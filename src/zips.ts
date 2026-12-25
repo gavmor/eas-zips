@@ -1,15 +1,4 @@
-export type EasClass = "served" | "former" | "neither";
-
-export interface ZctaRow {
-  zcta: string;
-  lat: number;
-  lon: number;
-  near_current_mi: number;
-  near_former_mi: number;
-  near_current: string;
-  near_former: string;
-  class: EasClass;
-}
+import type { EasClass, ZctaRow } from "./schema";
 
 /** Pull 5-digit ZIPs out of arbitrary pasted text (ZIP+4 truncated to 5).
  *  With padShort, a lone 4-digit token is read as a ZIP whose leading zero a

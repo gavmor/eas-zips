@@ -3,8 +3,9 @@ import { autoType, csvParse } from "d3-dsv";
 import { View, parse } from "vega";
 import { compile } from "vega-lite";
 import { describe, expect, it } from "vitest";
-import { buildSpec, type Airport, type Route } from "./spec";
-import { summarize, type ZctaRow } from "./zips";
+import { buildSpec } from "./spec";
+import type { Airport, Route, ZctaRow } from "./schema";
+import { summarize } from "./zips";
 
 const load = (f: string) =>
   csvParse(readFileSync(`data/${f}`, "utf8"), (d) => {
