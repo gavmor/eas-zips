@@ -4,8 +4,13 @@
   "version": "0.2.0",
   "type": "module",
   "pnpm": {
-    "onlyBuiltDependencies": ["esbuild"],
-    "ignoredBuiltDependencies": ["wtf_wikipedia"]
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "lefthook"
+    ],
+    "ignoredBuiltDependencies": [
+      "wtf_wikipedia"
+    ]
   },
   "scripts": {
     "data": "tsx pipeline/cli.ts all",
@@ -17,7 +22,11 @@
     "predev": "pnpm data:sync",
     "dev": "vite",
     "prebuild": "pnpm data:sync",
-    "build": "tsc --noEmit && vite build",
+    "lint": "oxlint --deny-warnings",
+    "typecheck": "tsc --noEmit",
+    "check": "pnpm run lint && pnpm run typecheck",
+    "prepare": "lefthook install",
+    "build": "pnpm run typecheck && vite build",
     "preview": "vite preview",
     "test": "vitest run"
   },
@@ -41,6 +50,8 @@
     "@types/node": "^26.6.12",
     "@types/string-similarity": "^4.0.2",
     "fflate": "^0.8.4",
+    "lefthook": "^2.3.3",
+    "oxlint": "^1.99.0",
     "string-similarity": "^4.0.4",
     "tsx": "^4.23.16",
     "typescript": "^5.6.0",

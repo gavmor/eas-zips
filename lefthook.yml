@@ -1,0 +1,14 @@
+pre-commit:
+  parallel: true
+  commands:
+    oxlint:
+      glob: "*.{ts,tsx}"
+      run: pnpm exec oxlint --deny-warnings {staged_files}
+    tsc:
+      glob: "*.{ts,tsx}"
+      run: pnpm run typecheck
+
+pre-push:
+  commands:
+    test:
+      run: pnpm test
