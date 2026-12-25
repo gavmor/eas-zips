@@ -50,7 +50,7 @@ export function parseEas(text: string): EasRecord[] {
     else if (h.startsWith("alternate")) status = "alternate";
     else if (h.startsWith("community flexibility") || h === "see also" || h === "references") status = null;
     if (!status) continue;
-    for (const t of s.tables()) {
+    for (const t of s.tables() as unknown as { json(): unknown }[]) {
       for (const row of t.json() as unknown as Record<string, Cell>[]) {
         const airport = cell(row, "airport");
         const link = airport.links?.[0];
