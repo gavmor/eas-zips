@@ -100,12 +100,11 @@ export function App() {
                 />
               </Card>
               <Text size="xs" c="dimmed" mt="xs">
-                Scroll to zoom, drag to pan. Pasting or editing ZIPs, or switching diffusion, resets
-                the view. Routes are hub links: each EAS community to its subsidized hub(s), drawn
-                as straight lines. Current-route thickness is 2024 passengers (both directions) from
-                BTS T-100 Domestic Market; former routes are dashed and thin. EAS lists come from
-                Wikipedia's article, so the former list is likely incomplete, and T-100 shows 0 for
-                routes that are new or not yet reported.
+                Routes are hub links: each EAS community to its subsidized hub(s), drawn as straight
+                lines. Current-route thickness is 2024 passengers (both directions) from BTS T-100
+                Domestic Market; former routes are dashed and thin. EAS lists come from Wikipedia's
+                article, so the former list is likely incomplete, and T-100 shows 0 for routes that
+                are new or not yet reported.
               </Text>
             </Grid.Col>
 
