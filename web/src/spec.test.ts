@@ -3,7 +3,7 @@ import { autoType, csvParse } from "d3-dsv";
 import { View, parse } from "vega";
 import { compile } from "vega-lite";
 import { describe, expect, it } from "vitest";
-import { buildSpec, type Airport } from "./spec";
+import { buildSpec, type Airport, type Route } from "./spec";
 import { summarize, type ZctaRow } from "./zips";
 
 const load = (f: string) =>
@@ -23,8 +23,13 @@ describe("buildSpec", () => {
     expect(s.matched).toBe(sample.length);
     expect(sample.length).toBeGreaterThan(16000);
 
-    const vg = compile(buildSpec(rows, airports, s.counts, { width: 900, dark: false })).spec;
+    const routes = load("eas_routes.csv") as unknown as Route[];
+    const vg = compile(buildSpec(rows, airports, s.counts, { width: 900, dark: false, routes })).spec;
     if (process.env.DUMP_VEGA) writeFileSync(process.env.DUMP_VEGA, JSON.stringify(vg));
+    if (process.env.DUMP_ROUTES) {
+      const bare = compile(buildSpec(rows, airports, new Map(), { width: 900, dark: false, routes })).spec;
+      writeFileSync(process.env.DUMP_ROUTES, JSON.stringify(bare));
+    }
     const svg = await new View(parse(vg), { renderer: "none" }).toSVG();
     expect(svg).toContain("<svg");
     expect(svg.length).toBeGreaterThan(100000);

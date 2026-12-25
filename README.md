@@ -10,6 +10,7 @@ airport), **neither**.
 
 ```sh
 uv sync
+scripts/build_data.sh                      # EAS tables, ZCTA distances, T-100 route passengers
 uv run python pipeline/parse_eas.py        # EAS tables -> data/eas_airports.csv
 uv run python -m pipeline.zip_distances    # -> data/zcta_eas.csv
 uv run python -m pipeline.render_preview   # -> docs/preview.png

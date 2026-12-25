@@ -98,51 +98,49 @@ current,WV,Morgantown,Morgantown Municipal Airport,,39.643305,-79.917598,KMGW
 current,WV,"Parkersburg, WV / Marietta, OH",Mid-Ohio Valley Regional Airport,,39.3451,-81.439201,KPKB
 current,WY,Cody,Yellowstone Regional Airport,,44.520199,-109.024002,KCOD
 current,WY,Laramie,Laramie Regional Airport,,41.31209945678711,-105.67500305175781,KLAR
-current,Adak,Adak Airport,Anchorage,,61.179004,-149.992561,PANC
-current,Akutan,"Grant Aviation Akutan Airport
-Maritime Helicopters
-Akutan Seplane Base",Unalaska/Dutch Harbor,,53.89881,-166.544996,PADU
-current,Alitak,Alitak Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
-current,Amook Bay,Amook Bay Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
-current,Angoon,Angoon Seaplane Base,Juneau,,58.354935,-134.574416,PAJN
-current,Atka,Atka Airport,Unalaska/Dutch Harbor,,53.89881,-166.544996,PADU
-current,Central,Central Airport,Fairbanks,,64.815102,-147.856003,PAFA
-current,Chisana,Chisana Airport,Tok,,63.32949829,-142.9539948,PFTO
-current,Circle,Circle City Airport,Fairbanks,,64.815102,-147.856003,PAFA
-current,Cordova,Merle K. (Mudhole) Smith Airport,Anchorage,,61.179004,-149.992561,PANC
-current,Diomede,Diomede Heliport,Nome,,64.51219940185547,-165.44500732421875,PAOM
-current,Elfin Cove,Elfin Cove Seaplane Base,Juneau,,58.354935,-134.574416,PAJN
-current,Excursion Inlet,Excursion Inlet Seaplane Base,Juneau,,58.354935,-134.574416,PAJN
-current,Gulkana,Gulkana Airport,Anchorage,,61.179004,-149.992561,PANC
-current,Gustavus,Gustavus Airport,Juneau,,58.354935,-134.574416,PAJN
-current,Healy Lake,Healy Lake Airport,Fairbanks,,64.815102,-147.856003,PAFA
-current,Hydaburg,Hydaburg Seaplane Base,Ketchikan Harbor,,55.349899,-131.677002,5KE
-current,Kake,Kake Seaplane Base,Juneau,,58.354935,-134.574416,PAJN
-current,Kitoi Bay,Kitoi Bay Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
-current,Lake Minchumina,Minchumina Airport,Fairbanks,,64.815102,-147.856003,PAFA
-current,Manley Hot Springs,Manley Hot Springs Airport,Fairbanks,,64.815102,-147.856003,PAFA
-current,May Creek,May Creek Airport,Gulkana,,62.155859,-145.454662,PAGK
-current,McCarthy,McCarthy Airport,Gulkana,,62.155859,-145.454662,PAGK
-current,McGrath,McGrath Airport,Anchorage-Merrill Field,,61.212792,-149.843988,PAMR
-current,Minto,Minto Al Wright Airport,Fairbanks,,64.815102,-147.856003,PAFA
-current,Moser Bay,Moser Bay Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
-current,Nikolski,Nikolski Air Station,Unalaska/Dutch Harbor,,53.89881,-166.544996,PADU
-current,Olga Bay,Olga Bay Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
-current,Pelican,Pelican Seaplane Base,Juneau,,58.354935,-134.574416,PAJN
-current,Petersburg,Petersburg James A. Johnson Airport,Juneau,,58.354935,-134.574416,PAJN
-current,Port Alexander,Port Alexander Seaplane Base,Sitka,,57.052101,-135.345993,A29
-current,Port Bailey,Port Bailey Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
-current,Port Williams,Port Williams Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
-current,St. George,St. George Airport,Unalaska/Dutch Harbor,,53.89881,-166.544996,PADU
-current,San Juan / Uganik,San Juan (Uganik) Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
-current,Seal Bay,Seal Bay Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
-current,Seward,Seward Airport,Anchorage,,61.179004,-149.992561,PANC
-current,Tatitlek,Tatitlek Airport,Anchorage-Merrill Field,,61.212792,-149.843988,PAMR
-current,Tenakee Springs,Tenakee Seaplane Base,Juneau,,58.354935,-134.574416,PAJN
-current,West Point,West Point Village Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
-current,Wrangell,Wrangell Airport,Ketchikan,,55.35559845,-131.7140045,PAKT
-current,Yakutat,Yakutat Airport,Anchorage,,61.179004,-149.992561,PANC
-current,Zachar Bay,Zachar Bay Seaplane Base,Kodiak,,57.75,-152.4940033,PADQ
+current,AK,Adak,Adak Airport,,51.883564,-176.642783,PADK
+current,AK,Akutan,Akutan Airport,,54.14459,-165.604332,PAUT
+current,AK,Alitak,Alitak Seaplane Base,,56.897294,-154.249692,ALZ
+current,AK,Amook Bay,Amook Bay Seaplane Base,,57.4715003967,-153.815002441,AK81
+current,AK,Angoon,Angoon Seaplane Base,,57.497097,-134.56722,PAGN
+current,AK,Atka,Atka Airport,,52.220299,-174.205994,PAAK
+current,AK,Central,Central Airport,,65.573815,-144.780707,PACE
+current,AK,Chisana,Chisana Airport,,62.071201,-142.048004,CZN
+current,AK,Circle,Circle City Airport,,65.827673,-144.076195,PACR
+current,AK,Cordova,Merle K. (Mudhole) Smith Airport,,60.491798,-145.477997,PACV
+current,AK,Diomede,Diomede Heliport,,65.758367,-168.953676,DM2
+current,AK,Elfin Cove,Elfin Cove Seaplane Base,,58.195201873799995,-136.347000122,PAEL
+current,AK,Excursion Inlet,Excursion Inlet Seaplane Base,,58.420502,-135.449005,EXI
+current,AK,Gulkana,Gulkana Airport,,62.155859,-145.454662,PAGK
+current,AK,Gustavus,Gustavus Airport,,58.4253006,-135.7070007,PAGS
+current,AK,Healy Lake,Healy Lake Airport,,63.9958,-144.6926,HKB
+current,AK,Hydaburg,Hydaburg Seaplane Base,,55.205227,-132.830286,PAHY
+current,AK,Kake,Kake Seaplane Base,,56.973,-133.945999,KAE
+current,AK,Kitoi Bay,Kitoi Bay Seaplane Base,,58.190899,-152.369995,KKB
+current,AK,Lake Minchumina,Minchumina Airport,,63.886002,-152.302002,PAMH
+current,AK,Manley Hot Springs,Manley Hot Springs Airport,,64.99188,-150.644102,PAML
+current,AK,May Creek,May Creek Airport,,61.335701,-142.686996,MYK
+current,AK,McCarthy,McCarthy Airport,,61.4370994568,-142.904006958,PAMX
+current,AK,McGrath,McGrath Airport,,62.95289993,-155.6060028,PAMC
+current,AK,Minto,Minto Al Wright Airport,,65.147991,-149.368658,51Z
+current,AK,Moser Bay,Moser Bay Seaplane Base,,57.0256,-154.145996,KMY
+current,AK,Nikolski,Nikolski Air Station,,52.941552,-168.849478,PAKO
+current,AK,Olga Bay,Olga Bay Seaplane Base,,57.161499,-154.229996,KOY
+current,AK,Pelican,Pelican Seaplane Base,,57.9552,-136.235992,PEC
+current,AK,Petersburg,Petersburg James A. Johnson Airport,,56.80170059,-132.9450073,PAPG
+current,AK,Port Alexander,Port Alexander Seaplane Base,,56.246799,-134.647995,PAAP
+current,AK,Port Bailey,Port Bailey Seaplane Base,,57.931257,-153.040838,KPY
+current,AK,Port Williams,Port Williams Seaplane Base,,58.490101,-152.582001,KPR
+current,AK,St. George,St. George Airport,,56.577345,-169.663823,PAPB
+current,AK,San Juan / Uganik,San Juan (Uganik) Seaplane Base,,57.7304,-153.320999,WSJ
+current,AK,Seal Bay,Seal Bay Seaplane Base,,58.373291,-152.201797,SYB
+current,AK,Seward,Seward Airport,,60.130478,-149.418612,PAWD
+current,AK,Tatitlek,Tatitlek Airport,,60.871449,-146.690297,7KA
+current,AK,Tenakee Springs,Tenakee Seaplane Base,,57.779701,-135.218002,TKE
+current,AK,West Point,West Point Village Seaplane Base,,57.770099639899996,-153.548995972,KWP
+current,AK,Wrangell,Wrangell Airport,,56.48429871,-132.3699951,PAWG
+current,AK,Yakutat,Yakutat Airport,,59.508717,-139.660435,PAYA
+current,AK,Zachar Bay,Zachar Bay Seaplane Base,,57.553001,-153.746052,KZB
 alternate,AL,Muscle Shoals,Northwest Alabama Regional Airport,,34.745123,-87.612981,KMSL
 alternate,AZ,Page,Page Municipal Airport,,36.924234,-111.447716,KPGA
 alternate,AZ,Show Low,Show Low Regional Airport,,34.264062,-110.007091,KSOW
@@ -242,7 +240,7 @@ former,SD,Huron,Huron Regional Airport,,44.385201,-98.2285,KHON
 former,NY,Jamestown,Chautauqua County/Jamestown Airport,"Jan 16, 2018",42.15425,-79.254008,KJHW
 former,MD,Hagerstown,Hagerstown Regional Airport,,39.708771,-77.728014,KHGR
 former,PA,Franklin / Oil City,Venango Regional Airport,,41.3778991699,-79.8603973389,KFKL
-former,Klawock,Klawock Airport,Ketchikan,Community agreed to suspending service with reliable alternative transportation.,55.35559845,-131.7140045,PAKT
-former,Chatham,Chatham Seaplane Base,Juneau,"Low resident count, no objections to terminating service",58.354935,-134.574416,PAJN
-former,Rampart,Rampart Airport,Fairbanks,Subsidy no longer required,64.815102,-147.856003,PAFA
-former,Funter Bay,Funter Bay Seaplane Base,Juneau,"Low resident count, no objections to terminating service",58.354935,-134.574416,PAJN
+former,AK,Klawock,Klawock Airport,"Oct 7, 2006",55.579201,-133.076004,PAKW
+former,AK,Chatham,Chatham Seaplane Base,,57.5149,-134.945999,CYM
+former,AK,Rampart,Rampart Airport,,65.507896,-150.141007,RMP
+former,AK,Funter Bay,Funter Bay Seaplane Base,,58.2543983459,-134.897994995,PANR

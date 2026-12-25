@@ -28,12 +28,14 @@ def split_sections(text):
 
 
 def table_rows(body):
-    """Yield each wikitable row as a list of raw cell strings."""
+    """Yield (first header cell, row cells) for each wikitable row."""
     for tbl in re.findall(r"\{\|.*?\n\|\}", body, flags=re.S):
+        hdr = re.search(r"\n!\s*([^\n]*)", tbl)
+        first = hdr.group(1) if hdr else ""
         for row in re.split(r"\n\|-[^\n]*\n", tbl)[1:]:
             cells = re.split(r"\n\|(?!\|)", "\n" + row.strip())
             cells = [c for c in cells if c.strip()]
-            yield cells
+            yield first, cells
 
 
 def first_link(cell):
@@ -82,15 +84,18 @@ def parse(text):
             status = None
         if status is None or "{|" not in body:
             continue
-        for cells in table_rows(body):
+        for first, cells in table_rows(body):
+            if first.strip().lower().startswith("community"):
+                cells = ["AK"] + cells  # Alaska tables omit the state column
             if len(cells) < 3:
                 continue
             state = plain(cells[0])
             community = plain(cells[1])
             target, airport = first_link(cells[2])
             ended = plain(cells[8]) if status == "former" and len(cells) > 8 else ""
+            hubs = sorted(set(re.findall(r"\(([A-Z]{3})\)", plain(cells[3])))) if len(cells) > 3 else []
             recs.append(dict(status=status, state=state, community=community,
-                             airport=airport, wiki=target or "", ended=ended))
+                             airport=airport, wiki=target or "", ended=ended, hubs=hubs))
     return recs
 
 
@@ -141,10 +146,44 @@ def geocode(recs):
     return out, missing
 
 
+def hub_index():
+    """IATA -> OurAirports row, preferring airports with scheduled service."""
+    idx = {}
+    with open(RAW / "airports.csv", newline="") as f:
+        for r in csv.DictReader(f):
+            code = r["iata_code"]
+            if r["iso_country"] != "US" or not code or r["type"] == "closed":
+                continue
+            if code not in idx or r["scheduled_service"] == "yes":
+                idx[code] = r
+    return idx
+
+
+def routes(recs):
+    """One row per (EAS airport, hub). Returns (rows, unresolved hub codes)."""
+    hubs, rows, bad = hub_index(), [], set()
+    for r in recs:
+        for code in r["hubs"]:
+            h = hubs.get(code)
+            if h is None:
+                bad.add(code)
+            elif h["ident"] != r["ident"]:
+                rows.append(dict(status=r["status"], community=r["community"], origin=r["ident"],
+                                 olat=r["lat"], olon=r["lon"], hub=code, hub_ident=h["ident"],
+                                 hlat=h["latitude_deg"], hlon=h["longitude_deg"], ended=r["ended"]))
+    return rows, bad
+
+
 def main():
     text = (RAW / "eas_wikipedia.wikitext").read_text()
     recs = parse(text)
     ok, missing = geocode(recs)
+    rrows, bad = routes(ok)
+    with open(ROOT / "data" / "eas_routes.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, list(rrows[0]))
+        w.writeheader()
+        w.writerows(rrows)
+    print("routes", len(rrows), "unresolved hub codes", sorted(bad), file=sys.stderr)
     cols = ["status", "state", "community", "airport", "ended", "lat", "lon", "ident"]
     with open(ROOT / "data" / "eas_airports.csv", "w", newline="") as f:
         w = csv.DictWriter(f, cols, extrasaction="ignore")
