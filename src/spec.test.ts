@@ -53,4 +53,23 @@ describe("buildSpec", () => {
     );
     expect(current.length).toBeGreaterThanOrEqual(150);
   }, 120000);
+
+  it("binds pan/zoom to the shared x and y scales", async () => {
+    const rows = load("zcta_eas.csv") as unknown as ZctaRow[];
+    const airports = load("eas_airports.csv") as unknown as Airport[];
+    const routes = load("eas_routes.csv") as unknown as Route[];
+    const vg = compile(
+      buildSpec(rows, airports, new Map(), { width: 900, dark: false, routes }),
+    ).spec;
+    const view = new View(parse(vg), { renderer: "none" });
+    await view.runAsync();
+    const [a0, a1] = view.scale("x").domain() as number[];
+    // what a wheel event sets: zoom about an anchor, delta > 1 widens the window
+    view.signal("viewport_zoom_anchor", { x: 400, y: 250 }).signal("viewport_zoom_delta", 0.5);
+    await view.runAsync();
+    const [b0, b1] = view.scale("x").domain() as number[];
+    expect(b1 - b0).toBeCloseTo((a1 - a0) / 2, 0);
+    // every layer is clipped so panned-out marks do not spill over the legend
+    for (const m of vg.marks ?? []) expect((m as { clip?: boolean }).clip).toBe(true);
+  }, 60000);
 });

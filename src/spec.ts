@@ -67,6 +67,11 @@ function xyEncoding(rows: Layout["rows"]): { xy: XY; plotAspect: number } {
 
 const backgroundLayer = (t: Theme, xy: XY): Layer => ({
   data: { name: "all" },
+  // Wheel zooms around the cursor and dragging pans, by rebinding the shared x/y scales.
+  // The selection lives on this layer only; the other layers follow through shared scales.
+  params: [
+    { name: "viewport", select: { type: "interval", encodings: ["x", "y"] }, bind: "scales" },
+  ],
   mark: { type: "square", size: 1.5, color: t.faint },
   encoding: { ...xy },
 });
