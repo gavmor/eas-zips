@@ -28,6 +28,11 @@ describe("buildSpec", () => {
     expect(sample.length).toBeGreaterThan(16000);
 
     const routes = load("eas_routes.csv") as unknown as Route[];
+    // A routes file without the passenger step (or with NaN weights) draws current routes
+    // invisibly, so the data contract is checked here, on the committed CSV.
+    expect(routes.length).toBeGreaterThan(250);
+    for (const r of routes)
+      expect(Number.isFinite(r.pax_2024), `${r.community}-${r.hub}`).toBe(true);
     const vg = compile(
       buildSpec(rows, airports, s.counts, { width: 900, dark: false, routes }),
     ).spec;
@@ -41,5 +46,11 @@ describe("buildSpec", () => {
     const svg = await new View(parse(vg), { renderer: "none" }).toSVG();
     expect(svg).toContain("<svg");
     expect(svg.length).toBeGreaterThan(100000);
+    // current routes must actually draw: a finite stroke width, in the current-route colour
+    const paths = svg.match(/<(?:path|line)[^>]*>/g) ?? [];
+    const current = paths.filter(
+      (p) => p.includes('stroke="#0b6b53"') && /stroke-width="[\d.]+"/.test(p),
+    );
+    expect(current.length).toBeGreaterThanOrEqual(150);
   }, 120000);
 });

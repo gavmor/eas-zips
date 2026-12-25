@@ -19,7 +19,10 @@ function sync(): void {
 
 const steps: Record<string, () => void | Promise<void>> = {
   fetch: () => fetchRaw(YEAR),
-  eas: runEas,
+  eas: async () => {
+    runEas();
+    runPax(YEAR); // runEas rewrites eas_routes.csv without passengers; always re-add them
+  },
   zips: runZips,
   pax: () => runPax(YEAR),
   sync,
