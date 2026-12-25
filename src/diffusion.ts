@@ -31,19 +31,29 @@ export function buildMesh(points: Pt[], weight: Map<string, number>, cell = 10):
   const cellOf = new Map<string, number>();
   const people: number[] = [];
   for (const p of points) {
-    const i = Math.floor(p.x / cell), j = Math.floor(p.y / cell);
+    const i = Math.floor(p.x / cell),
+      j = Math.floor(p.y / cell);
     const k = key(i, j);
     let c = index.get(k);
     if (c === undefined) {
       c = feats.length;
       index.set(k, c);
-      const x0 = i * cell, y0 = j * cell;
+      const x0 = i * cell,
+        y0 = j * cell;
       feats.push({
         type: "Feature",
         properties: { v: 0 },
         geometry: {
           type: "Polygon",
-          coordinates: [[[x0, y0], [x0, y0 + cell], [x0 + cell, y0 + cell], [x0 + cell, y0], [x0, y0]]],
+          coordinates: [
+            [
+              [x0, y0],
+              [x0, y0 + cell],
+              [x0 + cell, y0 + cell],
+              [x0 + cell, y0],
+              [x0, y0],
+            ],
+          ],
         },
       });
       people.push(0);

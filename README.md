@@ -36,7 +36,7 @@ Pipeline steps (`pnpm run data:<step>`; each is one function in `pipeline/`):
 ## Data and caveats
 
 - ZIP centroids are Census ZCTAs (33,791), which approximate ZIPs; PO-box-only ZIPs have none.
-- EAS lists come from Wikipedia's *Essential Air Service* article (snapshot in
+- EAS lists come from Wikipedia's _Essential Air Service_ article (snapshot in
   `data/raw/eas_wikipedia.wikitext`; 142 current, 13 alternate, 90 former). transportation.gov blocks
   scripted access, so the DOT primary lists are not used; the former list is likely incomplete.
 - 12 airports need manual matching to OurAirports (`data/airport_overrides.csv`).

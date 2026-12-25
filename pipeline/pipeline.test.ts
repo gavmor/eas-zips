@@ -65,7 +65,9 @@ describe("parseEas", () => {
     expect(recs[2].hubs).toEqual(["TUL"]);
   });
   it("normalizes airport names for matching", () => {
-    expect(norm("Hancock County\u2013Bar Harbor Airport (Maine)")).toBe("hancock county-bar harbor airport".replace("-", " "));
+    expect(norm("Hancock County\u2013Bar Harbor Airport (Maine)")).toBe(
+      "hancock county-bar harbor airport".replace("-", " "),
+    );
   });
 });
 
@@ -74,10 +76,17 @@ describe("zips", () => {
     expect(geoDistance([-100, 40], [-100, 41]) * EARTH_MI).toBeCloseTo(69.09, 1);
   });
   it("classifies by 50-mile threshold", () => {
-    expect([classify(10, 5), classify(80, 20), classify(80, 90)]).toEqual(["served", "former", "neither"]);
+    expect([classify(10, 5), classify(80, 20), classify(80, 90)]).toEqual([
+      "served",
+      "former",
+      "neither",
+    ]);
   });
   it("finds the nearest site", () => {
-    const sites = [{ ident: "A", lon: -100, lat: 40 }, { ident: "B", lon: -90, lat: 40 }];
+    const sites = [
+      { ident: "A", lon: -100, lat: 40 },
+      { ident: "B", lon: -90, lat: 40 },
+    ];
     expect(nearest([-99, 40], sites).ident).toBe("A");
   });
 });

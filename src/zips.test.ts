@@ -2,14 +2,23 @@ import { describe, expect, it } from "vitest";
 import { extractZips, summarize, type ZctaRow } from "./zips";
 
 const row = (zcta: string, cls: ZctaRow["class"], mi: number): ZctaRow => ({
-  zcta, lat: 0, lon: 0, near_current_mi: mi, near_former_mi: 0,
-  near_current: "", near_former: "", class: cls,
+  zcta,
+  lat: 0,
+  lon: 0,
+  near_current_mi: mi,
+  near_former_mi: 0,
+  near_current: "",
+  near_former: "",
+  class: cls,
 });
 
 describe("extractZips", () => {
   it("handles newlines, commas, quotes and ZIP+4", () => {
     expect(extractZips('94041\n"02139", 10001-1234;60601')).toEqual([
-      "94041", "02139", "10001", "60601",
+      "94041",
+      "02139",
+      "10001",
+      "60601",
     ]);
   });
   it("ignores longer numbers and 4-digit tokens unless padShort", () => {

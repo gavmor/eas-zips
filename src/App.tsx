@@ -1,8 +1,26 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import {
-  Accordion, ActionIcon, AppShell, Badge, Button, Card, Container, FileButton, Grid, Group,
-  Loader, LoadingOverlay, Progress, Stack, Switch, Text, Textarea, Title, Tooltip,
-  useComputedColorScheme, useMantineColorScheme,
+  Accordion,
+  ActionIcon,
+  AppShell,
+  Badge,
+  Button,
+  Card,
+  Container,
+  FileButton,
+  Grid,
+  Group,
+  Loader,
+  LoadingOverlay,
+  Progress,
+  Stack,
+  Switch,
+  Text,
+  Textarea,
+  Title,
+  Tooltip,
+  useComputedColorScheme,
+  useMantineColorScheme,
 } from "@mantine/core";
 import { useDebouncedValue, useElementSize } from "@mantine/hooks";
 import { IconDice5, IconFileUpload, IconMoon, IconSun, IconTrash } from "@tabler/icons-react";
@@ -56,7 +74,11 @@ export function App() {
       loadCsv<Airport>("eas_airports.csv"),
       loadCsv<Route>("eas_routes.csv"),
     ])
-      .then(([r, a, rt]) => { setRows(r); setAirports(a); setRoutes(rt); })
+      .then(([r, a, rt]) => {
+        setRows(r);
+        setAirports(a);
+        setRoutes(rt);
+      })
       .catch((e) => setErr(String(e)));
   }, []);
 
@@ -111,7 +133,10 @@ export function App() {
       if (ev.data.ok) setWarp(new Map(ev.data.pos.map(([id, x, y]) => [id, [x, y]])));
       else setErr(ev.data.error);
     };
-    wk.onerror = (e) => { setWarping(false); setErr(e.message); };
+    wk.onerror = (e) => {
+      setWarping(false);
+      setErr(e.message);
+    };
     const req: WarpRequest = { pts, weight: [...summary.counts], cell: CELL };
     wk.postMessage(req);
     return () => wk.terminate();
@@ -120,17 +145,23 @@ export function App() {
   useEffect(() => {
     if (!el.current || !rows.length || w < 200) return;
     const spec = buildSpec(rows, airports, summary.counts, {
-      width: Math.round(w), dark: scheme === "dark", pos: diffuse && warp ? warp : undefined,
-      routes, show: { current: showCurrent, former: showFormer },
+      width: Math.round(w),
+      dark: scheme === "dark",
+      pos: diffuse && warp ? warp : undefined,
+      routes,
+      show: { current: showCurrent, former: showFormer },
     });
-    embed(el.current, spec as never, { actions: false, renderer: "canvas" })
-      .catch((e) => setErr(String(e)));
+    embed(el.current, spec as never, { actions: false, renderer: "canvas" }).catch((e) =>
+      setErr(String(e)),
+    );
   }, [rows, airports, routes, summary, w, scheme, warp, diffuse, showCurrent, showFormer]);
 
   const pct = (n: number) => (summary.matched ? (100 * n) / summary.matched : 0);
   const sample = () =>
     setText(
-      Array.from({ length: 5000 }, () => rows[Math.floor(Math.random() * rows.length)].zcta).join("\n"),
+      Array.from({ length: 5000 }, () => rows[Math.floor(Math.random() * rows.length)].zcta).join(
+        "\n",
+      ),
     );
 
   return (
@@ -141,8 +172,12 @@ export function App() {
             <Title order={3} fz={{ base: "md", sm: "xl" }} lineClamp={1}>
               Essential Air Service routes
             </Title>
-            <ActionIcon variant="default" size="lg" aria-label="Toggle color scheme"
-              onClick={() => toggleColorScheme()}>
+            <ActionIcon
+              variant="default"
+              size="lg"
+              aria-label="Toggle color scheme"
+              onClick={() => toggleColorScheme()}
+            >
               {scheme === "dark" ? <IconSun size={18} /> : <IconMoon size={18} />}
             </ActionIcon>
           </Group>
@@ -155,16 +190,38 @@ export function App() {
             <Grid.Col span={{ base: 12, md: 8 }}>
               <Card withBorder p="xs">
                 <Group px="xs" pb="xs" gap="lg" wrap="wrap">
-                  <Switch checked={showCurrent} onChange={(e) => setShowCurrent(e.currentTarget.checked)}
-                    label={`Current routes (${routeStats.current})`} />
-                  <Switch checked={showFormer} onChange={(e) => setShowFormer(e.currentTarget.checked)}
-                    label={`Former routes (${routeStats.former})`} />
-                  {warping && <Group gap="xs"><Loader size="xs" /><Text size="xs" c="dimmed">warping, ~30 s</Text></Group>}
+                  <Switch
+                    checked={showCurrent}
+                    onChange={(e) => setShowCurrent(e.currentTarget.checked)}
+                    label={`Current routes (${routeStats.current})`}
+                  />
+                  <Switch
+                    checked={showFormer}
+                    onChange={(e) => setShowFormer(e.currentTarget.checked)}
+                    label={`Former routes (${routeStats.former})`}
+                  />
+                  {warping && (
+                    <Group gap="xs">
+                      <Loader size="xs" />
+                      <Text size="xs" c="dimmed">
+                        warping, ~30 s
+                      </Text>
+                    </Group>
+                  )}
                 </Group>
                 <div ref={boxRef} style={{ width: "100%", minHeight: 240, position: "relative" }}>
-                  <LoadingOverlay visible={warping} zIndex={5} overlayProps={{ blur: 1, opacity: 0.3 }} loaderProps={{ type: "dots" }} />
+                  <LoadingOverlay
+                    visible={warping}
+                    zIndex={5}
+                    overlayProps={{ blur: 1, opacity: 0.3 }}
+                    loaderProps={{ type: "dots" }}
+                  />
                   {err && <Text c="red">{err}</Text>}
-                  {!rows.length && !err && <Group justify="center" p="xl"><Loader /></Group>}
+                  {!rows.length && !err && (
+                    <Group justify="center" p="xl">
+                      <Loader />
+                    </Group>
+                  )}
                   <div ref={el} />
                 </div>
               </Card>
@@ -192,7 +249,9 @@ export function App() {
                     <Accordion.Control>
                       <Group gap="xs">
                         <Text fw={600}>Overlay your ZIP codes</Text>
-                        <Badge variant="light" size="sm">optional</Badge>
+                        <Badge variant="light" size="sm">
+                          optional
+                        </Badge>
                         {summary.matched > 0 && (
                           <Badge variant="light" color="teal" size="sm">
                             {summary.matched.toLocaleString()} mapped
@@ -203,12 +262,14 @@ export function App() {
                     <Accordion.Panel>
                       <Stack gap="sm">
                         <Text size="sm" c="dimmed">
-                          One per person, any separators; ZIP+4 is fine. Processed in your
-                          browser; nothing is uploaded.
+                          One per person, any separators; ZIP+4 is fine. Processed in your browser;
+                          nothing is uploaded.
                         </Text>
                         <Textarea
                           value={text}
-                          autosize minRows={5} maxRows={10}
+                          autosize
+                          minRows={5}
+                          maxRows={10}
                           placeholder={"94041\n02139\n83001, 59301-1234"}
                           styles={{ input: { fontFamily: "monospace" } }}
                           onChange={(e) => setText(e.currentTarget.value)}
@@ -219,18 +280,46 @@ export function App() {
                           label="Restore dropped leading zero on 4-digit codes"
                         />
                         <Group gap="xs">
-                          <FileButton accept=".csv,.txt,text/*" onChange={(f) => f?.text().then(setText)}>
-                            {(p) => <Button {...p} variant="light" leftSection={<IconFileUpload size={16} />}>Load file</Button>}
+                          <FileButton
+                            accept=".csv,.txt,text/*"
+                            onChange={(f) => f?.text().then(setText)}
+                          >
+                            {(p) => (
+                              <Button
+                                {...p}
+                                variant="light"
+                                leftSection={<IconFileUpload size={16} />}
+                              >
+                                Load file
+                              </Button>
+                            )}
                           </FileButton>
-                          <Button variant="subtle" leftSection={<IconDice5 size={16} />}
-                            disabled={!rows.length} onClick={sample}>Try sample</Button>
-                          <Button variant="subtle" color="gray" leftSection={<IconTrash size={16} />}
-                            disabled={!text} onClick={() => setText("")}>Clear</Button>
+                          <Button
+                            variant="subtle"
+                            leftSection={<IconDice5 size={16} />}
+                            disabled={!rows.length}
+                            onClick={sample}
+                          >
+                            Try sample
+                          </Button>
+                          <Button
+                            variant="subtle"
+                            color="gray"
+                            leftSection={<IconTrash size={16} />}
+                            disabled={!text}
+                            onClick={() => setText("")}
+                          >
+                            Clear
+                          </Button>
                         </Group>
                         <Group gap="xs">
                           <Badge variant="light">{summary.total.toLocaleString()} read</Badge>
                           {summary.unmatched.length > 0 && (
-                            <Tooltip multiline w={260} label={summary.unmatched.slice(0, 40).join(", ")}>
+                            <Tooltip
+                              multiline
+                              w={260}
+                              label={summary.unmatched.slice(0, 40).join(", ")}
+                            >
                               <Badge variant="light" color="yellow">
                                 {summary.unmatched.length} unmatched (e.g. PO-box ZIPs)
                               </Badge>
@@ -260,10 +349,16 @@ export function App() {
                                   <Group justify="space-between" wrap="nowrap" gap="xs">
                                     <Text size="sm">{c.label}</Text>
                                     <Text size="sm" fw={600}>
-                                      {t.individuals.toLocaleString()} ({pct(t.individuals).toFixed(1)}%)
+                                      {t.individuals.toLocaleString()} (
+                                      {pct(t.individuals).toFixed(1)}%)
                                     </Text>
                                   </Group>
-                                  <Progress value={pct(t.individuals)} color={c.color} size="md" my={4} />
+                                  <Progress
+                                    value={pct(t.individuals)}
+                                    color={c.color}
+                                    size="md"
+                                    my={4}
+                                  />
                                   <Text size="xs" c="dimmed">
                                     {t.individuals
                                       ? `median ${t.medianMilesToCurrent.toFixed(0)} mi to a current EAS airport`
@@ -273,9 +368,10 @@ export function App() {
                               );
                             })}
                             <Text size="xs" c="dimmed">
-                              Distance is straight-line from ZIP centroid to airport, 50 mi threshold.
-                              Diffusion uses the flow-based method of Gastner, Seguy &amp; More (2018) on a
-                              coarse grid; dots are interpolated inside their warped cell.
+                              Distance is straight-line from ZIP centroid to airport, 50 mi
+                              threshold. Diffusion uses the flow-based method of Gastner, Seguy
+                              &amp; More (2018) on a coarse grid; dots are interpolated inside their
+                              warped cell.
                             </Text>
                           </Stack>
                         )}

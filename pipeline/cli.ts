@@ -13,7 +13,8 @@ const YEAR = 2024;
 function sync(): void {
   const dst = resolve(ROOT, "public/data");
   mkdirSync(dst, { recursive: true });
-  for (const f of ["zcta_eas.csv", "eas_airports.csv", "eas_routes.csv"]) cpSync(resolve(DATA, f), resolve(dst, f));
+  for (const f of ["zcta_eas.csv", "eas_airports.csv", "eas_routes.csv"])
+    cpSync(resolve(DATA, f), resolve(dst, f));
 }
 
 const steps: Record<string, () => void | Promise<void>> = {

@@ -64,7 +64,9 @@ export function buildSpec(
     const p = place(airportKey(a), a.lon, a.lat);
     return p ? [{ ...a, x: p[0], y: p[1] }] : [];
   });
-  const mine = rows.filter((r) => counts.has(r.zcta)).map((r) => ({ ...r, n: counts.get(r.zcta)! }));
+  const mine = rows
+    .filter((r) => counts.has(r.zcta))
+    .map((r) => ({ ...r, n: counts.get(r.zcta)! }));
 
   const routeRows = routes.flatMap((r) => {
     const isFormer = r.status === "former";
@@ -72,19 +74,32 @@ export function buildSpec(
     const a = place(`apt:${r.origin}`, r.olon, r.olat);
     const b = place(`apt:${r.hub_ident}`, r.hlon, r.hlat);
     if (!a || !b) return [];
-    return [{
-      kind: isFormer ? "former route" : "current route",
-      community: r.community, hub: r.hub, ended: r.ended, pax: r.pax_2024,
-      w: isFormer ? 0 : r.pax_2024,
-      x: a[0], y: a[1], x2: b[0], y2: b[1],
-    }];
+    return [
+      {
+        kind: isFormer ? "former route" : "current route",
+        community: r.community,
+        hub: r.hub,
+        ended: r.ended,
+        pax: r.pax_2024,
+        w: isFormer ? 0 : r.pax_2024,
+        x: a[0],
+        y: a[1],
+        x2: b[0],
+        y2: b[1],
+      },
+    ];
   });
-  const hubs = [...new Map(routes.flatMap((r) => {
-    const p = place(`apt:${r.hub_ident}`, r.hlon, r.hlat);
-    return p ? [[r.hub, { hub: r.hub, x: p[0], y: p[1] }] as const] : [];
-  })).values()];
+  const hubs = [
+    ...new Map(
+      routes.flatMap((r) => {
+        const p = place(`apt:${r.hub_ident}`, r.hlon, r.hlat);
+        return p ? [[r.hub, { hub: r.hub, x: p[0], y: p[1] }] as const] : [];
+      }),
+    ).values(),
+  ];
 
-  const xs = rows.map((r) => r.x), ys = rows.map((r) => r.y);
+  const xs = rows.map((r) => r.x),
+    ys = rows.map((r) => r.y);
   const [x0, x1] = [Math.min(...xs), Math.max(...xs)];
   const [y0, y1] = [Math.min(...ys), Math.max(...ys)];
   const plotW = narrow ? width : Math.max(200, width - 190);
@@ -93,8 +108,18 @@ export function buildSpec(
   const pad = 6;
 
   const xy: { x: object; y: object } = {
-    x: { field: "x", type: "quantitative", axis: null, scale: { domain: [x0 - pad, x1 + pad], nice: false } },
-    y: { field: "y", type: "quantitative", axis: null, scale: { domain: [y0 - pad, y1 + pad], reverse: true, nice: false } },
+    x: {
+      field: "x",
+      type: "quantitative",
+      axis: null,
+      scale: { domain: [x0 - pad, x1 + pad], nice: false },
+    },
+    y: {
+      field: "y",
+      type: "quantitative",
+      axis: null,
+      scale: { domain: [y0 - pad, y1 + pad], reverse: true, nice: false },
+    },
   };
 
   return {
@@ -113,24 +138,47 @@ export function buildSpec(
         data: { name: "routes" },
         mark: { type: "rule", opacity: 0.75, strokeCap: "round" },
         encoding: {
-          x: xy.x, y: xy.y,
-          x2: { field: "x2" }, y2: { field: "y2" },
+          x: xy.x,
+          y: xy.y,
+          x2: { field: "x2" },
+          y2: { field: "y2" },
           color: {
-            field: "kind", type: "nominal",
-            scale: { domain: ["current route", "former route"], range: dark ? ["#4fd1a5", "#ff9a52"] : ["#0b6b53", "#d95f02"] },
+            field: "kind",
+            type: "nominal",
+            scale: {
+              domain: ["current route", "former route"],
+              range: dark ? ["#4fd1a5", "#ff9a52"] : ["#0b6b53", "#d95f02"],
+            },
             legend: { title: "Routes (hub links)" },
           },
           strokeDash: {
-            field: "kind", type: "nominal", legend: null,
-            scale: { domain: ["current route", "former route"], range: [[1, 0], [5, 4]] },
+            field: "kind",
+            type: "nominal",
+            legend: null,
+            scale: {
+              domain: ["current route", "former route"],
+              range: [
+                [1, 0],
+                [5, 4],
+              ],
+            },
           },
           strokeWidth: {
-            field: "w", type: "quantitative", legend: null,
-            scale: { type: "sqrt", domain: [0, Math.max(1, ...routeRows.map((r) => r.w))], range: [1, 4.5] },
+            field: "w",
+            type: "quantitative",
+            legend: null,
+            scale: {
+              type: "sqrt",
+              domain: [0, Math.max(1, ...routeRows.map((r) => r.w))],
+              range: [1, 4.5],
+            },
           },
           tooltip: [
-            { field: "community" }, { field: "hub", title: "Hub" }, { field: "kind", title: "Route" },
-            { field: "pax", title: "2024 passengers (T-100)", format: "," }, { field: "ended", title: "Ended" },
+            { field: "community" },
+            { field: "hub", title: "Hub" },
+            { field: "kind", title: "Route" },
+            { field: "pax", title: "2024 passengers (T-100)", format: "," },
+            { field: "ended", title: "Ended" },
           ],
         },
       },
@@ -145,17 +193,26 @@ export function buildSpec(
         encoding: {
           ...xy,
           size: {
-            field: "n", type: "quantitative",
-            scale: { type: "sqrt", domain: [0, Math.max(10, ...mine.map((r) => r.n))], range: [0, narrow ? 220 : 400] },
+            field: "n",
+            type: "quantitative",
+            scale: {
+              type: "sqrt",
+              domain: [0, Math.max(10, ...mine.map((r) => r.n))],
+              range: [0, narrow ? 220 : 400],
+            },
             legend: counts.size ? { title: "Individuals", format: "d", tickCount: 4 } : null,
           },
           color: {
-            field: "class", type: "nominal", title: "Your ZIPs, within 50 mi of",
+            field: "class",
+            type: "nominal",
+            title: "Your ZIPs, within 50 mi of",
             scale: { domain: ["served", "former", "neither"], range: Object.values(COLORS) },
-            legend: counts.size ? {
-              labelExpr:
-                "datum.value == 'served' ? 'a current EAS airport' : datum.value == 'former' ? 'a former EAS airport only' : 'no EAS airport'",
-            } : null,
+            legend: counts.size
+              ? {
+                  labelExpr:
+                    "datum.value == 'served' ? 'a current EAS airport' : datum.value == 'former' ? 'a former EAS airport only' : 'no EAS airport'",
+                }
+              : null,
           },
           tooltip: [
             { field: "zcta", title: "ZIP" },
@@ -173,10 +230,20 @@ export function buildSpec(
         encoding: {
           ...xy,
           shape: {
-            field: "status", type: "nominal", legend: { title: "EAS airport" },
-            scale: { domain: ["current", "alternate", "former"], range: ["circle", "circle", "cross"] },
+            field: "status",
+            type: "nominal",
+            legend: { title: "EAS airport" },
+            scale: {
+              domain: ["current", "alternate", "former"],
+              range: ["circle", "circle", "cross"],
+            },
           },
-          tooltip: [{ field: "community" }, { field: "airport" }, { field: "status" }, { field: "ended" }],
+          tooltip: [
+            { field: "community" },
+            { field: "airport" },
+            { field: "status" },
+            { field: "ended" },
+          ],
         },
       },
     ],
@@ -185,8 +252,11 @@ export function buildSpec(
       view: { stroke: null },
       legend: {
         orient: narrow ? "bottom" : "right",
-        labelColor: ink, titleColor: ink, symbolStrokeColor: ink,
-        labelFontSize: 12, titleFontSize: 12,
+        labelColor: ink,
+        titleColor: ink,
+        symbolStrokeColor: ink,
+        labelFontSize: 12,
+        titleFontSize: 12,
       },
     },
     resolve: { scale: { color: "independent" }, legend: { color: "independent" } },

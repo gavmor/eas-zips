@@ -20,14 +20,24 @@ export function pairPassengers(t100: { ORIGIN: string; DEST: string; PASSENGERS:
 
 export function runPax(year = 2024): void {
   const routes = readCsv(resolve(DATA, "eas_routes.csv"));
-  const iata = new Map(readCsv(resolve(RAW, "airports.csv")).map((a: Row) => [a.ident, a.iata_code]));
-  const t100 = csvParse(readFileSync(resolve(RAW, `t100_${year}.csv`), "utf8")) as unknown as Parameters<typeof pairPassengers>[0];
+  const iata = new Map(
+    readCsv(resolve(RAW, "airports.csv")).map((a: Row) => [a.ident, a.iata_code]),
+  );
+  const t100 = csvParse(
+    readFileSync(resolve(RAW, `t100_${year}.csv`), "utf8"),
+  ) as unknown as Parameters<typeof pairPassengers>[0];
   const totals = pairPassengers(t100);
   const out = routes.map((r) => {
     const origin_iata = iata.get(r.origin) ?? "";
-    return { ...r, origin_iata, [`pax_${year}`]: Math.round(totals.get(pairKey(origin_iata, r.hub)) ?? 0) };
+    return {
+      ...r,
+      origin_iata,
+      [`pax_${year}`]: Math.round(totals.get(pairKey(origin_iata, r.hub)) ?? 0),
+    };
   });
   writeCsv(resolve(DATA, "eas_routes.csv"), out);
   const cur = out.filter((r) => r.status !== "former");
-  console.log(`${cur.length} current/alternate routes, ${cur.filter((r) => Number(r[`pax_${year}`]) > 0).length} with ${year} passengers`);
+  console.log(
+    `${cur.length} current/alternate routes, ${cur.filter((r) => Number(r[`pax_${year}`]) > 0).length} with ${year} passengers`,
+  );
 }

@@ -18,16 +18,23 @@ describe("buildSpec", () => {
     const rows = load("zcta_eas.csv") as unknown as ZctaRow[];
     const airports = load("eas_airports.csv") as unknown as Airport[];
     const table = new Map(rows.map((r) => [r.zcta, r]));
-    const sample = rows.filter((_, i) => i % 2 === 0).slice(0, 17000).map((r) => r.zcta);
+    const sample = rows
+      .filter((_, i) => i % 2 === 0)
+      .slice(0, 17000)
+      .map((r) => r.zcta);
     const s = summarize(sample, table);
     expect(s.matched).toBe(sample.length);
     expect(sample.length).toBeGreaterThan(16000);
 
     const routes = load("eas_routes.csv") as unknown as Route[];
-    const vg = compile(buildSpec(rows, airports, s.counts, { width: 900, dark: false, routes })).spec;
+    const vg = compile(
+      buildSpec(rows, airports, s.counts, { width: 900, dark: false, routes }),
+    ).spec;
     if (process.env.DUMP_VEGA) writeFileSync(process.env.DUMP_VEGA, JSON.stringify(vg));
     if (process.env.DUMP_ROUTES) {
-      const bare = compile(buildSpec(rows, airports, new Map(), { width: 900, dark: false, routes })).spec;
+      const bare = compile(
+        buildSpec(rows, airports, new Map(), { width: 900, dark: false, routes }),
+      ).spec;
       writeFileSync(process.env.DUMP_ROUTES, JSON.stringify(bare));
     }
     const svg = await new View(parse(vg), { renderer: "none" }).toSVG();

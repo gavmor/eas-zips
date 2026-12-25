@@ -9,8 +9,10 @@ import { unzipSync } from "fflate";
 import { RAW } from "./lib";
 
 const AIRPORTS = "https://davidmegginson.github.io/ourairports-data/airports.csv";
-const GAZ = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_zcta_national.zip";
-const T100 = "https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FIL&QO_fu146_anzr=Nv4%20Pn44vr45";
+const GAZ =
+  "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_zcta_national.zip";
+const T100 =
+  "https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FIL&QO_fu146_anzr=Nv4%20Pn44vr45";
 const T100_FIELDS = ["PASSENGERS", "ORIGIN", "DEST", "YEAR", "MONTH", "UNIQUE_CARRIER_NAME"];
 
 const HEADERS = { "user-agent": "Mozilla/5.0 (X11; Linux x86_64) eas-zips-research" };
@@ -18,7 +20,10 @@ const HEADERS = { "user-agent": "Mozilla/5.0 (X11; Linux x86_64) eas-zips-resear
 async function get(url: string): Promise<{ buf: Uint8Array; cookie: string }> {
   const r = await fetch(url, { headers: HEADERS });
   if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
-  const cookie = r.headers.getSetCookie().map((c) => c.split(";")[0]).join("; ");
+  const cookie = r.headers
+    .getSetCookie()
+    .map((c) => c.split(";")[0])
+    .join("; ");
   return { buf: new Uint8Array(await r.arrayBuffer()), cookie };
 }
 
@@ -48,10 +53,16 @@ export async function fetchT100(year: number): Promise<void> {
     btnDownload: "Download",
   });
   for (const f of T100_FIELDS) body.set(f, "on");
-  const r = await fetch(T100, { method: "POST", body, headers: { ...HEADERS, cookie: page.cookie } });
+  const r = await fetch(T100, {
+    method: "POST",
+    body,
+    headers: { ...HEADERS, cookie: page.cookie },
+  });
   const buf = new Uint8Array(await r.arrayBuffer());
   if (buf[0] !== 0x50 || buf[1] !== 0x4b) {
-    throw new Error(`T-100: no zip returned (HTTP ${r.status}, ${r.headers.get("content-type")}): ${new TextDecoder().decode(buf.slice(0, 200))}`);
+    throw new Error(
+      `T-100: no zip returned (HTTP ${r.status}, ${r.headers.get("content-type")}): ${new TextDecoder().decode(buf.slice(0, 200))}`,
+    );
   }
   writeFileSync(resolve(RAW, `t100_${year}.csv`), largestEntry(buf));
 }

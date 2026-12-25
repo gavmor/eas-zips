@@ -48,7 +48,8 @@ export function parseEas(text: string): EasRecord[] {
     if (h.includes("formerly")) status = "former";
     else if (h.startsWith("subsidized eas")) status = "current";
     else if (h.startsWith("alternate")) status = "alternate";
-    else if (h.startsWith("community flexibility") || h === "see also" || h === "references") status = null;
+    else if (h.startsWith("community flexibility") || h === "see also" || h === "references")
+      status = null;
     if (!status) continue;
     for (const t of s.tables() as unknown as { json(): unknown }[]) {
       for (const row of t.json() as unknown as Record<string, Cell>[]) {
@@ -86,7 +87,9 @@ const wikiTitle = (url: string) => decodeURIComponent(url.split("/").pop()!).rep
 export function geocode(recs: EasRecord[], airports: Row[], overrides: Row[]) {
   const us = airports.filter((r) => r.iso_country === "US");
   const byIdent = new Map(airports.map((r) => [r.ident, r]));
-  const byWiki = new Map(us.filter((r) => r.wikipedia_link).map((r) => [wikiTitle(r.wikipedia_link), r]));
+  const byWiki = new Map(
+    us.filter((r) => r.wikipedia_link).map((r) => [wikiTitle(r.wikipedia_link), r]),
+  );
   const byNormWiki = new Map([...byWiki].map(([k, v]) => [norm(k), v]));
   const over = new Map(overrides.map((o) => [`${o.state}|${o.airport}`, byIdent.get(o.ident)!]));
   const byState = new Map<string, Row[]>();
@@ -111,7 +114,11 @@ export function geocode(recs: EasRecord[], airports: Row[], overrides: Row[]) {
   const ok: Geocoded[] = [];
   const missing: EasRecord[] = [];
   for (const r of recs) {
-    const a = over.get(`${r.state}|${r.airport}`) ?? byWiki.get(r.wiki) ?? byNormWiki.get(norm(r.wiki)) ?? fuzzy(r);
+    const a =
+      over.get(`${r.state}|${r.airport}`) ??
+      byWiki.get(r.wiki) ??
+      byNormWiki.get(norm(r.wiki)) ??
+      fuzzy(r);
     if (a) ok.push({ ...r, lat: a.latitude_deg, lon: a.longitude_deg, ident: a.ident });
     else missing.push(r);
   }
@@ -140,8 +147,16 @@ export function routesFrom(recs: Geocoded[], airports: Row[]) {
       if (!h) unresolved.add(code);
       else if (h.ident !== r.ident) {
         rows.push({
-          status: r.status, community: r.community, origin: r.ident, olat: r.lat, olon: r.lon,
-          hub: code, hub_ident: h.ident, hlat: h.latitude_deg, hlon: h.longitude_deg, ended: r.ended,
+          status: r.status,
+          community: r.community,
+          origin: r.ident,
+          olat: r.lat,
+          olon: r.lon,
+          hub: code,
+          hub_ident: h.ident,
+          hlat: h.latitude_deg,
+          hlon: h.longitude_deg,
+          ended: r.ended,
         });
       }
     }
@@ -155,10 +170,28 @@ export function runEas(): void {
   const recs = parseEas(text);
   const { ok, missing } = geocode(recs, airports, readCsv(resolve(DATA, "airport_overrides.csv")));
   const { rows, unresolved } = routesFrom(ok, airports);
-  writeCsv(resolve(DATA, "eas_airports.csv"), ok, ["status", "state", "community", "airport", "ended", "lat", "lon", "ident"]);
+  writeCsv(resolve(DATA, "eas_airports.csv"), ok, [
+    "status",
+    "state",
+    "community",
+    "airport",
+    "ended",
+    "lat",
+    "lon",
+    "ident",
+  ]);
   writeCsv(resolve(DATA, "eas_routes.csv"), rows);
-  writeCsv(resolve(DATA, "eas_unmatched.csv"), missing, ["status", "state", "community", "airport", "wiki", "ended"]);
+  writeCsv(resolve(DATA, "eas_unmatched.csv"), missing, [
+    "status",
+    "state",
+    "community",
+    "airport",
+    "wiki",
+    "ended",
+  ]);
   const n = (s: Status) => recs.filter((r) => r.status === s).length;
-  console.log(`parsed current=${n("current")} alternate=${n("alternate")} former=${n("former")}; ` +
-    `${ok.length} geocoded, ${missing.length} unmatched; ${rows.length} routes; unresolved hubs: ${unresolved.join(",")}`);
+  console.log(
+    `parsed current=${n("current")} alternate=${n("alternate")} former=${n("former")}; ` +
+      `${ok.length} geocoded, ${missing.length} unmatched; ${rows.length} routes; unresolved hubs: ${unresolved.join(",")}`,
+  );
 }

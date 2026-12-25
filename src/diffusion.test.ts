@@ -30,8 +30,10 @@ describe("diffusion warp", () => {
     // 17k people: half in the Boston area (ZIPs 021xx), half spread over every 20th ZCTA
     const zips = rows.filter((_, i) => i % 20 === 0).map((r) => r.zcta);
     const boston = rows.filter((r) => r.zcta.startsWith("021")).map((r) => r.zcta);
-    const list = [...boston.flatMap((z) => Array(Math.ceil(8500 / boston.length)).fill(z)),
-      ...zips.flatMap((z) => Array(Math.ceil(8500 / zips.length)).fill(z))];
+    const list = [
+      ...boston.flatMap((z) => Array(Math.ceil(8500 / boston.length)).fill(z)),
+      ...zips.flatMap((z) => Array(Math.ceil(8500 / zips.length)).fill(z)),
+    ];
     const table = new Map(rows.map((r) => [r.zcta, r]));
     const s = summarize(list, table);
 
@@ -43,10 +45,12 @@ describe("diffusion warp", () => {
     expect(pos.size).toBe(new Set(pts.map((p) => p.id)).size);
 
     const area = (ring: number[][]) =>
-      Math.abs(ring.slice(0, -1).reduce((acc, [x, y], i) => {
-        const [x2, y2] = ring[(i + 1) % (ring.length - 1)];
-        return acc + x * y2 - x2 * y;
-      }, 0)) / 2;
+      Math.abs(
+        ring.slice(0, -1).reduce((acc, [x, y], i) => {
+          const [x2, y2] = ring[(i + 1) % (ring.length - 1)];
+          return acc + x * y2 - x2 * y;
+        }, 0),
+      ) / 2;
     const heavy = new Set(boston.map((z) => mesh.cellOf.get(z)!));
     const grown = [...heavy].map((c) => area(warped.features[c].geometry.coordinates[0]));
     expect(Math.min(...grown)).toBeGreaterThan(28 * 28);

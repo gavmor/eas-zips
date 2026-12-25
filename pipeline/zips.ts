@@ -42,7 +42,9 @@ export function runZips(): void {
   const airports = readCsv(resolve(DATA, "eas_airports.csv"));
   const sites = (pred: (s: string) => boolean): Site[] => [
     ...new Map(
-      airports.filter((a) => pred(a.status)).map((a) => [a.ident, { ident: a.ident, lon: +a.lon, lat: +a.lat }]),
+      airports
+        .filter((a) => pred(a.status))
+        .map((a) => [a.ident, { ident: a.ident, lon: +a.lon, lat: +a.lat }]),
     ).values(),
   ];
   const current = sites((s) => s === "current" || s === "alternate");

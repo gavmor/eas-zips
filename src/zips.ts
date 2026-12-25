@@ -50,7 +50,9 @@ export function summarize(zips: string[], table: Map<string, ZctaRow>): Summary 
   const unmatched = new Set<string>();
   const dists: Record<EasClass, number[]> = { served: [], former: [], neither: [] };
   const zipSets: Record<EasClass, Set<string>> = {
-    served: new Set(), former: new Set(), neither: new Set(),
+    served: new Set(),
+    former: new Set(),
+    neither: new Set(),
   };
   let matched = 0;
   for (const z of zips) {
