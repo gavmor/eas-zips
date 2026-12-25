@@ -1,39 +1,43 @@
 # eas-zips
 
-All ~33.8k ZIP Code Tabulation Areas overlaid on a map with current and former
-Essential Air Service (EAS) airports, in the vein of
-[us-cartograms](https://github.com/gavmor/us-cartograms) (Vega-Lite, static page).
-
-Each ZCTA centroid is classed by great-circle distance (50 mi threshold):
-**served** (a current/alternate EAS airport), **former** (only a former EAS
-airport), **neither**.
+Essential Air Service (EAS) hub links, current and former, on a map of the US, with an
+optional overlay of your own ZIP codes. Live at https://www.gavmor.com/eas-zips/.
+Everything is TypeScript: pnpm + Vite + Preact + Mantine 8 + Vega-Lite for the app, and
+tsx for the data pipeline.
 
 ```sh
-uv sync
-scripts/build_data.sh                      # EAS tables, ZCTA distances, T-100 route passengers
-uv run python pipeline/parse_eas.py        # EAS tables -> data/eas_airports.csv
-uv run python -m pipeline.zip_distances    # -> data/zcta_eas.csv
-uv run python -m pipeline.render_preview   # -> docs/preview.png
-python3 -m http.server 8000                # open /pages/index.html
-uv run python -m pytest
+pnpm install
+pnpm run data          # fetch raw inputs, rebuild every CSV in data/, sync to public/data
+pnpm dev               # app (predev syncs data)
+pnpm test
+pnpm build             # deployed by .github/workflows/pages.yml on push to main
 ```
+
+Pipeline steps (`pnpm run data:<step>`; each is one function in `pipeline/`):
+
+- `fetch`: OurAirports, Census 2024 Gazetteer ZCTAs, BTS T-100 Domestic Market 2024 (into `data/raw`, cached)
+- `eas`: parse Wikipedia's EAS tables (wtf_wikipedia), geocode airports, derive hub links
+  -> `data/eas_airports.csv`, `data/eas_routes.csv`
+- `zips`: nearest current / former EAS airport per ZCTA -> `data/zcta_eas.csv`
+- `pax`: 2024 T-100 passengers per route (both directions) -> `eas_routes.csv`
+- `sync`: copy the CSVs the app loads into `public/data`
+
+## What the map shows
+
+- Hub links: each EAS community to its subsidized hub(s), straight lines. Current-route thickness is
+  2024 passengers; former routes are thin and dashed.
+- Optional ZIP overlay: paste ZIPs (one per person; runs in your browser, nothing uploaded). Each ZCTA
+  centroid is classed by great-circle distance (50 mi): within reach of a current EAS airport, only a
+  former one, or neither.
+- "Contiguous diffusion" warps the map so area follows your headcount: it tiles the map in 28 px
+  cells, runs go-cart-wasm (Gastner-Seguy-More flow-based cartogram) in a Web Worker (~25 s), and
+  places each dot by bilinear interpolation inside its warped cell.
 
 ## Data and caveats
 
-- ZIP centroids: Census 2024 Gazetteer ZCTAs (ZCTAs approximate ZIPs; 33,791, not the 42k ZIP list).
-- Airport coordinates: OurAirports. 10 airports needed manual matching (`data/airport_overrides.csv`).
-- EAS lists: Wikipedia's *Essential Air Service* article (142 current, 13 alternate, 90 former),
-  scraped from `data/raw/eas_wikipedia.wikitext`. transportation.gov blocks scripted
-  access, so the DOT primary lists are not yet used. **The former list is likely
-  incomplete** against DOT's "terminated since 1989" PDF, and the page contains unsourced-looking rows; verify before publishing.
-- The map shows airports and proximity, not actual route lines or driving distance.
-
-## Web app (`web/`)
-
-pnpm + Vite + Preact + Mantine 8 + Vega-Lite. Paste a list of ZIPs (one per person); they are
-parsed, joined to `data/zcta_eas.csv`, and drawn in the browser. Nothing is uploaded.
-The "Contiguous diffusion" switch warps the map so area follows your headcount: it tiles
-the map in 28 px cells, runs go-cart-wasm (Gastner–Seguy–More flow-based cartogram) in a
-Web Worker (~25 s), and places each dot by bilinear interpolation inside its warped cell.
-`pnpm install && pnpm dev` / `pnpm test` / `pnpm build`. Pushes to `main` deploy via
-`.github/workflows/pages.yml`.
+- ZIP centroids are Census ZCTAs (33,791), which approximate ZIPs; PO-box-only ZIPs have none.
+- EAS lists come from Wikipedia's *Essential Air Service* article (snapshot in
+  `data/raw/eas_wikipedia.wikitext`; 142 current, 13 alternate, 90 former). transportation.gov blocks
+  scripted access, so the DOT primary lists are not used; the former list is likely incomplete.
+- 12 airports need manual matching to OurAirports (`data/airport_overrides.csv`).
+- T-100 shows 0 passengers for routes that are new or unreported. Distances are straight-line.

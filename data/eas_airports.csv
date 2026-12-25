@@ -68,7 +68,7 @@ current,NE,North Platte,North Platte Regional Airport,,41.12620163,-100.6839981,
 current,NE,Scottsbluff,Western Nebraska Regional Airport,,41.87400055,-103.5960007,KBFF
 current,NH,"Lebanon, NH / White River Junction, VT",Lebanon Municipal Airport,,43.626098632799994,-72.30419921880001,KLEB
 current,NM,Carlsbad,Cavern City Air Terminal,,32.337501525878906,-104.26300048828125,KCNM
-current,NM,Clovis,Clovis Regional Airport,,36.452494,-105.67749,KSKX
+current,NM,Clovis,Clovis Regional Airport,,34.426594,-103.078794,KCVN
 current,NM,Silver City / Hurley / Deming,Grant County Airport,,32.636701,-108.154736,KSVC
 current,NY,Massena,Massena International Airport,,44.936157,-74.844304,KMSS
 current,NY,Ogdensburg,Ogdensburg International Airport,,44.6819,-75.4655,KOGS
@@ -164,8 +164,8 @@ former,AZ,Winslow,Winslow–Lindbergh Regional Airport,"Jan 1, 1990",35.02190017
 former,NC,Rocky Mount/Wilson,Rocky Mount–Wilson Regional Airport,"Jan 1, 1990",35.8563,-77.891899,KRWI
 former,CA,Blythe,Blythe Airport,"Jan 1, 1990",33.6192016602,-114.717002869,KBLH
 former,NC,Winston-Salem,Smith Reynolds Airport,"Jan 1, 1990",36.13370132446289,-80.22200012207031,KINT
-former,IN,Elkhart,Elkhart Municipal Airport,Reduced funding to meet basic EAS under guidelines set by Public Law 100-223,41.7193984985,-86.00319671630001,KEKM
-former,OH,Mansfield,Mansfield Lahm Regional Airport,Reduced funding to meet basic EAS under guidelines set by Public Law 100-223,40.82139968869999,-82.5166015625,KMFD
+former,IN,Elkhart,Elkhart Municipal Airport,"Jan 1, 1990",41.7193984985,-86.00319671630001,KEKM
+former,OH,Mansfield,Mansfield Lahm Regional Airport,"Jan 1, 1990",40.82139968869999,-82.5166015625,KMFD
 former,IA,Clinton,Clinton Airport,"Jan 1, 1990",41.8311004639,-90.3291015625,KCWI
 former,OK,McAlester,McAlester Regional Airport,"Jan 1, 1990",34.882401,-95.783501,KMLC
 former,MA,New Bedford/Fall River,-,"Jan 1, 1990",41.67610168457031,-70.95690155029297,KEWB
@@ -229,18 +229,18 @@ former,OR,Salem,McNary Field,"Oct 12, 2008",44.9095,-123.002998,KSLE
 former,SD,Brookings,Brookings Regional Airport,"Sep 30, 2009",44.304798,-96.816902,KBKX
 former,CA,Oxnard/Ventura,Oxnard Airport,"Jun 8, 2010",34.200801849365,-119.20700073242,KOXR
 former,NM,"Alamogordo, New Mexico/Holloman AFB",Alamogordo–White Sands Regional Airport,"Apr 1, 2012",32.837818,-105.993149,KALM
-former,NV,Ely,Ely Airport,,39.29970169,-114.8420029,KELY
+former,NV,Ely,Ely Airport,Mar 31 2013,39.29970169,-114.8420029,KELY
 former,MT,Lewistown,Lewistown Municipal Airport,"Jul 16, 2013",47.048429,-109.466143,KLWT
 former,MT,Miles City,Miles City Airport,"Jul 16, 2013",46.427268,-105.885372,KMLS
 former,GA,Athens,Athens–Ben Epps Airport,"Sep 30, 2014",33.948842,-83.325634,KAHN
 former,AZ,Kingman,Kingman Airport (Arizona),"May 1, 2015",35.259499,-113.938004,KIGM
 former,KS,Great Bend,Great Bend Municipal Airport,"May 20, 2016",38.344299,-98.8592,KGBD
 former,WY,Worland,Worland Municipal Airport,"Sep 30, 2016",43.965698,-107.950996,KWRL
-former,SD,Huron,Huron Regional Airport,,44.385201,-98.2285,KHON
+former,SD,Huron,Huron Regional Airport,Sep 30 2016,44.385201,-98.2285,KHON
 former,NY,Jamestown,Chautauqua County/Jamestown Airport,"Jan 16, 2018",42.15425,-79.254008,KJHW
-former,MD,Hagerstown,Hagerstown Regional Airport,,39.708771,-77.728014,KHGR
-former,PA,Franklin / Oil City,Venango Regional Airport,,41.3778991699,-79.8603973389,KFKL
+former,MD,Hagerstown,Hagerstown Regional Airport,Oct 18 2019,39.708771,-77.728014,KHGR
+former,PA,Franklin / Oil City,Venango Regional Airport,Oct 18 2019,41.3778991699,-79.8603973389,KFKL
 former,AK,Klawock,Klawock Airport,"Oct 7, 2006",55.579201,-133.076004,PAKW
-former,AK,Chatham,Chatham Seaplane Base,,57.5149,-134.945999,CYM
-former,AK,Rampart,Rampart Airport,,65.507896,-150.141007,RMP
-former,AK,Funter Bay,Funter Bay Seaplane Base,,58.2543983459,-134.897994995,PANR
+former,AK,Chatham,Chatham Seaplane Base,Sep 30 2018,57.5149,-134.945999,CYM
+former,AK,Rampart,Rampart Airport,Aug 02 2016,65.507896,-150.141007,RMP
+former,AK,Funter Bay,Funter Bay Seaplane Base,Sep 30 2018,58.2543983459,-134.897994995,PANR

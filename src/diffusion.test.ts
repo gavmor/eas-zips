@@ -8,7 +8,7 @@ import { airportKey, buildSpec, type Airport } from "./spec";
 import { summarize, type ZctaRow } from "./zips";
 
 const load = (f: string) =>
-  csvParse(readFileSync(`../data/${f}`, "utf8"), (d) => {
+  csvParse(readFileSync(`data/${f}`, "utf8"), (d) => {
     const r = autoType(d) as Record<string, unknown>;
     if ("zcta" in r) r.zcta = String(d.zcta).padStart(5, "0");
     return r;
